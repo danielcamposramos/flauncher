@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "O FLauncher",
+    "addCategory": "Dodaj kategorijo",
+    "addSection": "Dodaj odsek",
+    "alphabetical": "Abecedno",
+    "appCardHighlightAnimation": "Animacija poudarjanja kartice aplikacije",
+    "appInfo": "Informacije o aplikaciji",
+    "appKeyClick": "Zvok klika ob pritisku tipke",
+    "applications": "Aplikacije",
+    "autoHideAppBar": "Samodejno skrij statusno vrstico",
+    "backButtonAction": "Dejanje gumba za nazaj",
+    "category": "Kategorija",
+    "categories": "Kategorije",
+    "columnCount": "Število stolpcev",
+    "date": "Datum",
+    "dateAndTimeFormat": "Format datuma in časa",
+    "delete": "Izbriši",
+    "dialogOptionBackButtonActionDoNothing": "Ne naredi ničesar",
+    "dialogOptionBackButtonActionShowScreensaver": "Pokaži ohranjevalnik zaslona",
+    "dialogOptionBackButtonActionShowClock": "Pokaži uro",
+    "dialogTextNoFileExplorer": "Prosimo, namestite raziskovalca datotek, da izberete sliko.",
+    "dialogTitleBackButtonAction": "Izberite dejanje gumba za nazaj",
+    "disambiguateCategoryTitle": "{title} (Kategorija)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Oblikovan datum: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Oblikovan čas: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Prehod",
+    "grid": "Mreža",
+    "height": "Višina",
+    "hide": "Skrij",
+    "hiddenApplications": "Skrite aplikacije",
+    "launcherSections": "Odseki",
+    "layout": "Postavitev",
+    "loading": "Nalaganje",
+    "manual": "Ročno",
+    "modifySection": "Spremeni odsek",
+    "mustNotBeEmpty": "Ne sme biti prazno",
+    "name": "Ime",
+    "newSection": "Nov odsek",
+    "noDateFormatSpecified": "Ni določenega formata datuma",
+    "noTimeFormatSpecified": "Ni določenega formata časa",
+    "nonTvApplications": "Ne-TV aplikacije",
+    "open": "Odpri",
+    "orSelectFormatSpecifiers": "Ali izberite določila formata",
+    "picture": "Slika",
+    "removeFrom": "Odstrani iz {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Preimenuj kategorijo",
+    "reorder": "Preuredi",
+    "row": "Vrstica",
+    "rowHeight": "Višina vrstice",
+    "save": "Shrani",
+    "spacer": "Razmik",
+    "spacerMaxHeightRequirement": "Mora biti večje od 0 in manjše ali enako 500",
+    "statusBar": "Statusna vrstica",
+    "settings": "Nastavitve",
+    "show": "Pokaži",
+    "showCategoryTitles": "Pokaži naslove kategorij",
+    "sort": "Razvrsti",
+    "systemSettings": "Sistemske nastavitve",
+    "textAboutDialog": "FLauncher je odprtokodni alternativni zaganjalnik za Android TV.\nIzvorna koda je na voljo na {repoUrl}.\n\nLogotip: Katie (@fureturoe), oblikovanje: @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Ta kategorija je prazna.",
+    "time": "Čas",
+    "titleStatusBarSettingsPage": "Izberite, kaj naj se prikaže v statusni vrstici",
+    "tvApplications": "TV aplikacije",
+    "type": "Vrsta",
+    "typeInTheDateFormat": "Vnesite format datuma",
+    "typeInTheHourFormat": "Vnesite format ure",
+    "uninstall": "Odstrani",
+    "wallpaper": "Ozadje",
+    "withEllipsisAddTo": "Dodaj v..."
+}

@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "ስለ FLauncher",
+    "addCategory": "ምድብ ጨምር",
+    "addSection": "ክፍል ጨምር",
+    "alphabetical": "በፊደል ቅደም ተከተል",
+    "appCardHighlightAnimation": "የመተግበሪያ ካርድ ድምቀት አኒሜሽን",
+    "appInfo": "የመተግበሪያ መረጃ",
+    "appKeyClick": "ቁልፍ ሲጫኑ የጠቅታ ድምጽ",
+    "applications": "መተግበሪያዎች",
+    "autoHideAppBar": "የሁኔታ አሞሌን በራስ-ሰር ደብቅ",
+    "backButtonAction": "የኋላ ቁልፍ ተግባር",
+    "category": "ምድብ",
+    "categories": "ምድቦች",
+    "columnCount": "የአምዶች ብዛት",
+    "date": "ቀን",
+    "dateAndTimeFormat": "የቀን እና ሰዓት ቅርጸት",
+    "delete": "ሰርዝ",
+    "dialogOptionBackButtonActionDoNothing": "ምንም አታድርግ",
+    "dialogOptionBackButtonActionShowScreensaver": "የስክሪን ጠባቂ አሳይ",
+    "dialogOptionBackButtonActionShowClock": "ሰዓት አሳይ",
+    "dialogTextNoFileExplorer": "እባክዎ ምስል ለመምረጥ የፋይል አሳሽ ይጫኑ።",
+    "dialogTitleBackButtonAction": "የኋላ ቁልፍ ተግባር ምረጥ",
+    "disambiguateCategoryTitle": "{title} (ምድብ)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "የተቀረጸ ቀን: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "የተቀረጸ ሰዓት: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "ግራዲየንት",
+    "grid": "ፍርግርግ",
+    "height": "ቁመት",
+    "hide": "ደብቅ",
+    "hiddenApplications": "የተደበቁ መተግበሪያዎች",
+    "launcherSections": "ክፍሎች",
+    "layout": "አቀማመጥ",
+    "loading": "በመጫን ላይ",
+    "manual": "በእጅ",
+    "modifySection": "ክፍል አስተካክል",
+    "mustNotBeEmpty": "ባዶ መሆን የለበትም",
+    "name": "ስም",
+    "newSection": "አዲስ ክፍል",
+    "noDateFormatSpecified": "ምንም የቀን ቅርጸት አልተገለጸም",
+    "noTimeFormatSpecified": "ምንም የሰዓት ቅርጸት አልተገለጸም",
+    "nonTvApplications": "የቴሌቪዥን ያልሆኑ መተግበሪያዎች",
+    "open": "ክፈት",
+    "orSelectFormatSpecifiers": "ወይም የቅርጸት ገላጮችን ምረጥ",
+    "picture": "ምስል",
+    "removeFrom": "ከ {name} አስወግድ",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "ምድብ ሰይም",
+    "reorder": "እንደገና አስተካክል",
+    "row": "ረድፍ",
+    "rowHeight": "የረድፍ ቁመት",
+    "save": "አስቀምጥ",
+    "spacer": "ስፔሰር",
+    "spacerMaxHeightRequirement": "ከ0 በላይ እና ከ500 ያነሰ ወይም እኩል መሆን አለበት",
+    "statusBar": "የሁኔታ አሞሌ",
+    "settings": "ቅንብሮች",
+    "show": "አሳይ",
+    "showCategoryTitles": "የምድብ ርዕሶችን አሳይ",
+    "sort": "ደርድር",
+    "systemSettings": "የስርዓት ቅንብሮች",
+    "textAboutDialog": "FLauncher ለ Android TV ክፍት ምንጭ አማራጭ አስጀማሪ ነው.\nምንጭ ኮድ በ {repoUrl} ላይ ይገኛል.\n\nሎጎ በ Katie (@fureturoe), ንድፍ በ @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "ይህ ምድብ ባዶ ነው።",
+    "time": "ሰዓት",
+    "titleStatusBarSettingsPage": "በሁኔታ አሞሌ ውስጥ ምን እንደሚታይ ምረጥ",
+    "tvApplications": "የቴሌቪዥን መተግበሪያዎች",
+    "type": "አይነት",
+    "typeInTheDateFormat": "የቀን ቅርጸቱን ይተይቡ",
+    "typeInTheHourFormat": "የሰዓት ቅርጸቱን ይተይቡ",
+    "uninstall": "አራግፍ",
+    "wallpaper": "የግድግዳ ወረቀት",
+    "withEllipsisAddTo": "ወደ... ጨምር"
+}

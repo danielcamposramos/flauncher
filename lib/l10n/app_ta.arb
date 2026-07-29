@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "FLauncher பற்றி",
+    "addCategory": "வகையைச் சேர்",
+    "addSection": "பகுதியைச் சேர்",
+    "alphabetical": "அகரவரிசை",
+    "appCardHighlightAnimation": "பயன்பாட்டு அட்டை உயர்த்தி அசைவூட்டம்",
+    "appInfo": "பயன்பாட்டுத் தகவல்",
+    "appKeyClick": "விசை அழுத்தத்தில் கிளிக் ஒலி",
+    "applications": "பயன்பாடுகள்",
+    "autoHideAppBar": "நிலைப் பட்டியை தானாக மறை",
+    "backButtonAction": "பின் பொத்தான் செயல்",
+    "category": "வகை",
+    "categories": "வகைகள்",
+    "columnCount": "நெடுவரிசை எண்ணிக்கை",
+    "date": "தேதி",
+    "dateAndTimeFormat": "தேதி மற்றும் நேர வடிவம்",
+    "delete": "நீக்கு",
+    "dialogOptionBackButtonActionDoNothing": "எதுவும் செய்யாதே",
+    "dialogOptionBackButtonActionShowScreensaver": "திரைச் சேமிப்பியைக் காட்டு",
+    "dialogOptionBackButtonActionShowClock": "கடிகாரத்தைக் காட்டு",
+    "dialogTextNoFileExplorer": "படத்தைத் தேர்வுசெய்ய கோப்பு உலாவியை நிறுவவும்.",
+    "dialogTitleBackButtonAction": "பின் பொத்தான் செயலைத் தேர்வுசெய்",
+    "disambiguateCategoryTitle": "{title} (வகை)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "வடிவமைக்கப்பட்ட தேதி: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "வடிவமைக்கப்பட்ட நேரம்: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "சாய்வு",
+    "grid": "கட்டம்",
+    "height": "உயரம்",
+    "hide": "மறை",
+    "hiddenApplications": "மறைக்கப்பட்ட பயன்பாடுகள்",
+    "launcherSections": "பகுதிகள்",
+    "layout": "அமைப்பு",
+    "loading": "ஏற்றுகிறது",
+    "manual": "கைமுறை",
+    "modifySection": "பகுதியை மாற்று",
+    "mustNotBeEmpty": "காலியாக இருக்கக்கூடாது",
+    "name": "பெயர்",
+    "newSection": "புதிய பகுதி",
+    "noDateFormatSpecified": "தேதி வடிவம் குறிப்பிடப்படவில்லை",
+    "noTimeFormatSpecified": "நேர வடிவம் குறிப்பிடப்படவில்லை",
+    "nonTvApplications": "தொலைக்காட்சி அல்லாத பயன்பாடுகள்",
+    "open": "திற",
+    "orSelectFormatSpecifiers": "அல்லது வடிவ குறிப்புகளைத் தேர்வுசெய்",
+    "picture": "படம்",
+    "removeFrom": "{name} இலிருந்து அகற்று",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "வகையை மறுபெயரிடு",
+    "reorder": "மறுவரிசைப்படுத்து",
+    "row": "வரிசை",
+    "rowHeight": "வரிசை உயரம்",
+    "save": "சேமி",
+    "spacer": "இடைவெளி",
+    "spacerMaxHeightRequirement": "0 விட அதிகமாகவும் 500 க்கு சமமாகவோ அல்லது குறைவாகவோ இருக்க வேண்டும்",
+    "statusBar": "நிலைப் பட்டி",
+    "settings": "அமைப்புகள்",
+    "show": "காட்டு",
+    "showCategoryTitles": "வகை தலைப்புகளைக் காட்டு",
+    "sort": "வரிசைப்படுத்து",
+    "systemSettings": "கணினி அமைப்புகள்",
+    "textAboutDialog": "FLauncher என்பது Android TV க்கான திறந்த மூல மாற்று லாஞ்சர் ஆகும்.\nமூலக் குறியீடு {repoUrl} இல் கிடைக்கிறது.\n\nலோகோ கேட்டி (@fureturoe), வடிவமைப்பு @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "இந்த வகை காலியாக உள்ளது.",
+    "time": "நேரம்",
+    "titleStatusBarSettingsPage": "நிலைப் பட்டியில் காண்பிக்க வேண்டியதைத் தேர்வுசெய்",
+    "tvApplications": "தொலைக்காட்சி பயன்பாடுகள்",
+    "type": "வகை",
+    "typeInTheDateFormat": "தேதி வடிவத்தை உள்ளிடுக",
+    "typeInTheHourFormat": "மணி வடிவத்தை உள்ளிடுக",
+    "uninstall": "நிறுவல் நீக்கு",
+    "wallpaper": "வால்பேப்பர்",
+    "withEllipsisAddTo": "இதில் சேர்..."
+}

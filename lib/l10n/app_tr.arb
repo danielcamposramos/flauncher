@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "FLauncher Hakkında",
+    "addCategory": "Kategori Ekle",
+    "addSection": "Bölüm Ekle",
+    "alphabetical": "Alfabetik",
+    "appCardHighlightAnimation": "Uygulama Kartı Vurgu Animasyonu",
+    "appInfo": "Uygulama Bilgisi",
+    "appKeyClick": "Tuşa basıldığında tıklama sesi",
+    "applications": "Uygulamalar",
+    "autoHideAppBar": "Durum çubuğunu otomatik gizle",
+    "backButtonAction": "Geri tuşu eylemi",
+    "category": "Kategori",
+    "categories": "Kategoriler",
+    "columnCount": "Sütun sayısı",
+    "date": "Tarih",
+    "dateAndTimeFormat": "Tarih ve saat biçimi",
+    "delete": "Sil",
+    "dialogOptionBackButtonActionDoNothing": "Hiçbir şey yapma",
+    "dialogOptionBackButtonActionShowScreensaver": "Ekran koruyucuyu göster",
+    "dialogOptionBackButtonActionShowClock": "Saati göster",
+    "dialogTextNoFileExplorer": "Lütfen bir resim seçmek için bir dosya gezgini yükleyin.",
+    "dialogTitleBackButtonAction": "Geri tuşu eylemini seç",
+    "disambiguateCategoryTitle": "{title} (Kategori)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Biçimlendirilmiş tarih: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Biçimlendirilmiş saat: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Gradyan",
+    "grid": "Izgara",
+    "height": "Yükseklik",
+    "hide": "Gizle",
+    "hiddenApplications": "Gizli uygulamalar",
+    "launcherSections": "Bölümler",
+    "layout": "Düzen",
+    "loading": "Yükleniyor",
+    "manual": "Manuel",
+    "modifySection": "Bölümü değiştir",
+    "mustNotBeEmpty": "Boş olmamalı",
+    "name": "Ad",
+    "newSection": "Yeni bölüm",
+    "noDateFormatSpecified": "Tarih biçimi belirtilmemiş",
+    "noTimeFormatSpecified": "Saat biçimi belirtilmemiş",
+    "nonTvApplications": "TV dışı uygulamalar",
+    "open": "Aç",
+    "orSelectFormatSpecifiers": "Veya biçim belirleyicileri seçin",
+    "picture": "Resim",
+    "removeFrom": "{name}'den kaldır",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Kategoriyi yeniden adlandır",
+    "reorder": "Yeniden sırala",
+    "row": "Satır",
+    "rowHeight": "Satır yüksekliği",
+    "save": "Kaydet",
+    "spacer": "Ara boşluk",
+    "spacerMaxHeightRequirement": "0'dan büyük ve 500'e eşit veya küçük olmalı",
+    "statusBar": "Durum çubuğu",
+    "settings": "Ayarlar",
+    "show": "Göster",
+    "showCategoryTitles": "Kategori başlıklarını göster",
+    "sort": "Sırala",
+    "systemSettings": "Sistem ayarları",
+    "textAboutDialog": "FLauncher, Android TV için açık kaynaklı alternatif bir başlatıcıdır.\nKaynak kodu {repoUrl} adresinde mevcuttur.\n\nLogo Katie (@fureturoe) tarafından, tasarım @FXCostanzo tarafından.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Bu kategori boş.",
+    "time": "Saat",
+    "titleStatusBarSettingsPage": "Durum çubuğunda ne gösterileceğini seçin",
+    "tvApplications": "TV uygulamaları",
+    "type": "Tür",
+    "typeInTheDateFormat": "Tarih biçimini yazın",
+    "typeInTheHourFormat": "Saat biçimini yazın",
+    "uninstall": "Kaldır",
+    "wallpaper": "Duvar kağıdı",
+    "withEllipsisAddTo": "Ekle..."
+}

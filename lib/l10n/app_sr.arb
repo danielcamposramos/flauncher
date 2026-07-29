@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "О FLauncher",
+    "addCategory": "Додај категорију",
+    "addSection": "Додај секцију",
+    "alphabetical": "Азбучно",
+    "appCardHighlightAnimation": "Анимација истицања картице апликације",
+    "appInfo": "Информације о апликацији",
+    "appKeyClick": "Звук клика при притиску тастера",
+    "applications": "Апликације",
+    "autoHideAppBar": "Аутоматски сакриј статусну траку",
+    "backButtonAction": "Радња дугмета за назад",
+    "category": "Категорија",
+    "categories": "Категорије",
+    "columnCount": "Број колона",
+    "date": "Датум",
+    "dateAndTimeFormat": "Формат датума и времена",
+    "delete": "Избриши",
+    "dialogOptionBackButtonActionDoNothing": "Не ради ништа",
+    "dialogOptionBackButtonActionShowScreensaver": "Прикажи чувар екрана",
+    "dialogOptionBackButtonActionShowClock": "Прикажи сат",
+    "dialogTextNoFileExplorer": "Молимо вас да инсталирате истраживач датотека да бисте изабрали слику.",
+    "dialogTitleBackButtonAction": "Изаберите радњу дугмета за назад",
+    "disambiguateCategoryTitle": "{title} (Категорија)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Форматирани датум: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Форматирано време: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Градијент",
+    "grid": "Мрежа",
+    "height": "Висина",
+    "hide": "Сакриј",
+    "hiddenApplications": "Сакривене апликације",
+    "launcherSections": "Секције",
+    "layout": "Распоред",
+    "loading": "Учитавање",
+    "manual": "Ручно",
+    "modifySection": "Измени секцију",
+    "mustNotBeEmpty": "Не сме бити празно",
+    "name": "Назив",
+    "newSection": "Нова секција",
+    "noDateFormatSpecified": "Није наведен формат датума",
+    "noTimeFormatSpecified": "Није наведен формат времена",
+    "nonTvApplications": "Апликације које нису за ТВ",
+    "open": "Отвори",
+    "orSelectFormatSpecifiers": "Или изаберите спецификаторе формата",
+    "picture": "Слика",
+    "removeFrom": "Уклони из {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Преименуј категорију",
+    "reorder": "Преуреди",
+    "row": "Ред",
+    "rowHeight": "Висина реда",
+    "save": "Сачувај",
+    "spacer": "Размак",
+    "spacerMaxHeightRequirement": "Мора бити веће од 0 и мање или једнако 500",
+    "statusBar": "Статусна трака",
+    "settings": "Подешавања",
+    "show": "Прикажи",
+    "showCategoryTitles": "Прикажи наслове категорија",
+    "sort": "Сортирај",
+    "systemSettings": "Системска подешавања",
+    "textAboutDialog": "FLauncher је алтернативни покретач отвореног кода за Android TV.\nИзворни код доступан на {repoUrl}.\n\nЛого: Katie (@fureturoe), дизајн: @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Ова категорија је празна.",
+    "time": "Време",
+    "titleStatusBarSettingsPage": "Изаберите шта да се приказује у статусној траци",
+    "tvApplications": "ТВ апликације",
+    "type": "Тип",
+    "typeInTheDateFormat": "Унесите формат датума",
+    "typeInTheHourFormat": "Унесите формат сата",
+    "uninstall": "Деинсталирај",
+    "wallpaper": "Позадина",
+    "withEllipsisAddTo": "Додај у..."
+}

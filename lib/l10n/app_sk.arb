@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "O FLauncher",
+    "addCategory": "Pridať kategóriu",
+    "addSection": "Pridať sekciu",
+    "alphabetical": "Abecedne",
+    "appCardHighlightAnimation": "Animácia zvýraznenia karty aplikácie",
+    "appInfo": "Informácie o aplikácii",
+    "appKeyClick": "Zvuk kliknutia pri stlačení tlačidla",
+    "applications": "Aplikácie",
+    "autoHideAppBar": "Automaticky skryť stavový riadok",
+    "backButtonAction": "Akcia tlačidla Späť",
+    "category": "Kategória",
+    "categories": "Kategórie",
+    "columnCount": "Počet stĺpcov",
+    "date": "Dátum",
+    "dateAndTimeFormat": "Formát dátumu a času",
+    "delete": "Odstrániť",
+    "dialogOptionBackButtonActionDoNothing": "Nerobiť nič",
+    "dialogOptionBackButtonActionShowScreensaver": "Zobraziť šetrič obrazovky",
+    "dialogOptionBackButtonActionShowClock": "Zobraziť hodiny",
+    "dialogTextNoFileExplorer": "Pre výber obrázka nainštalujte prieskumníka súborov.",
+    "dialogTitleBackButtonAction": "Vyberte akciu tlačidla Späť",
+    "disambiguateCategoryTitle": "{title} (Kategória)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Formátovaný dátum: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Formátovaný čas: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Gradient",
+    "grid": "Mriežka",
+    "height": "Výška",
+    "hide": "Skryť",
+    "hiddenApplications": "Skryté aplikácie",
+    "launcherSections": "Sekcie",
+    "layout": "Rozloženie",
+    "loading": "Načítava sa",
+    "manual": "Manuálne",
+    "modifySection": "Upraviť sekciu",
+    "mustNotBeEmpty": "Nesmie byť prázdne",
+    "name": "Názov",
+    "newSection": "Nová sekcia",
+    "noDateFormatSpecified": "Nie je zadaný formát dátumu",
+    "noTimeFormatSpecified": "Nie je zadaný formát času",
+    "nonTvApplications": "Aplikácie nie pre TV",
+    "open": "Otvoriť",
+    "orSelectFormatSpecifiers": "Alebo vyberte špecifikátory formátu",
+    "picture": "Obrázok",
+    "removeFrom": "Odstrániť z {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Premenovať kategóriu",
+    "reorder": "Preusporiadať",
+    "row": "Riadok",
+    "rowHeight": "Výška riadka",
+    "save": "Uložiť",
+    "spacer": "Medzera",
+    "spacerMaxHeightRequirement": "Musí byť väčšie ako 0 a menšie alebo rovné 500",
+    "statusBar": "Stavový riadok",
+    "settings": "Nastavenia",
+    "show": "Zobraziť",
+    "showCategoryTitles": "Zobraziť názvy kategórií",
+    "sort": "Zoradiť",
+    "systemSettings": "Systémové nastavenia",
+    "textAboutDialog": "FLauncher je open-source alternatívny spúšťač pre Android TV.\nZdrojový kód je k dispozícii na {repoUrl}.\n\nLogo od Katie (@fureturoe), dizajn od @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Táto kategória je prázdna.",
+    "time": "Čas",
+    "titleStatusBarSettingsPage": "Vyberte, čo zobraziť v stavovom riadku",
+    "tvApplications": "TV aplikácie",
+    "type": "Typ",
+    "typeInTheDateFormat": "Zadajte formát dátumu",
+    "typeInTheHourFormat": "Zadajte formát hodín",
+    "uninstall": "Odinštalovať",
+    "wallpaper": "Tapeta",
+    "withEllipsisAddTo": "Pridať do..."
+}

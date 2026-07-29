@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "FLauncher ගැන",
+    "addCategory": "ප්‍රවර්ගය එක් කරන්න",
+    "addSection": "කොටස එක් කරන්න",
+    "alphabetical": "අකාරාදී",
+    "appCardHighlightAnimation": "යෙදුම් කාඩ් උද්දීපන සජීවීකරණය",
+    "appInfo": "යෙදුම් තොරතුරු",
+    "appKeyClick": "යතුර එබීමේදී ක්ලික් ශබ්දය",
+    "applications": "යෙදුම්",
+    "autoHideAppBar": "තත්ත්ව තීරුව ස්වයංක්‍රීයව සඟවන්න",
+    "backButtonAction": "ආපසු බොත්තම් ක්‍රියාව",
+    "category": "ප්‍රවර්ගය",
+    "categories": "ප්‍රවර්ග",
+    "columnCount": "තීරු ගණන",
+    "date": "දිනය",
+    "dateAndTimeFormat": "දිනය සහ වේලාව ආකෘතිය",
+    "delete": "මකන්න",
+    "dialogOptionBackButtonActionDoNothing": "කිසිවක් නොකරන්න",
+    "dialogOptionBackButtonActionShowScreensaver": "තිර සුරැකුම බලන්න",
+    "dialogOptionBackButtonActionShowClock": "ඔරලෝසුව පෙන්වන්න",
+    "dialogTextNoFileExplorer": "පින්තූරයක් තෝරා ගැනීමට කරුණාකර ගොනු ගවේෂකයක් ස්ථාපනය කරන්න.",
+    "dialogTitleBackButtonAction": "ආපසු බොත්තම් ක්‍රියාව තෝරන්න",
+    "disambiguateCategoryTitle": "{title} (ප්‍රවර්ගය)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "ආකෘතිගත දිනය: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "ආකෘතිගත වේලාව: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "ශ්‍රේණිගත",
+    "grid": "ජාලකය",
+    "height": "උස",
+    "hide": "සඟවන්න",
+    "hiddenApplications": "සැඟවුණු යෙදුම්",
+    "launcherSections": "කොටස්",
+    "layout": "පිරිසැලසුම",
+    "loading": "පූරණය වෙමින්",
+    "manual": "අත්පොත",
+    "modifySection": "කොටස වෙනස් කරන්න",
+    "mustNotBeEmpty": "හිස් නොවිය යුතුය",
+    "name": "නම",
+    "newSection": "නව කොටස",
+    "noDateFormatSpecified": "දින ආකෘතියක් නියම කර නැත",
+    "noTimeFormatSpecified": "වේලා ආකෘතියක් නියම කර නැත",
+    "nonTvApplications": "ටීවී නොවන යෙදුම්",
+    "open": "විවෘත කරන්න",
+    "orSelectFormatSpecifiers": "හෝ ආකෘති නිර්දේශක තෝරන්න",
+    "picture": "පින්තූරය",
+    "removeFrom": "{name} වෙතින් ඉවත් කරන්න",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "ප්‍රවර්ගය නැවත නම් කරන්න",
+    "reorder": "නැවත ඇණවුම් කරන්න",
+    "row": "පේළිය",
+    "rowHeight": "පේළි උස",
+    "save": "සුරකින්න",
+    "spacer": "අවකාශකය",
+    "spacerMaxHeightRequirement": "0 ට වඩා වැඩි හා 500 ට අඩු හෝ සමාන විය යුතුය",
+    "statusBar": "තත්ත්ව තීරුව",
+    "settings": "සැකසුම්",
+    "show": "පෙන්වන්න",
+    "showCategoryTitles": "ප්‍රවර්ග මාතෘකා පෙන්වන්න",
+    "sort": "වර්ග කරන්න",
+    "systemSettings": "පද්ධති සැකසුම්",
+    "textAboutDialog": "FLauncher යනු Android TV සඳහා විවෘත මූලාශ්ර විකල්ප දියත් කරනයකි.\nමූල කේතය {repoUrl} හි ඇත.\n\nලාංඡනය කේටි (@fureturoe) විසින්, නිර්මාණය @FXCostanzo විසින්.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "මෙම ප්‍රවර්ගය හිස් ය.",
+    "time": "වේලාව",
+    "titleStatusBarSettingsPage": "තත්ත්ව තීරුවේ පෙන්විය යුතු දේ තෝරන්න",
+    "tvApplications": "ටීවී යෙදුම්",
+    "type": "වර්ගය",
+    "typeInTheDateFormat": "දින ආකෘතිය ටයිප් කරන්න",
+    "typeInTheHourFormat": "පැය ආකෘතිය ටයිප් කරන්න",
+    "uninstall": "අස්ථාපනය කරන්න",
+    "wallpaper": "බිතුපත",
+    "withEllipsisAddTo": "වෙත එක් කරන්න..."
+}

@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "FLauncher жөнүндө",
+    "addCategory": "Категория кошуу",
+    "addSection": "Бөлүм кошуу",
+    "alphabetical": "Алфавиттик",
+    "appCardHighlightAnimation": "Колдонмо картасынын анимациясы",
+    "appInfo": "Колдонмо маалыматы",
+    "appKeyClick": "Басканда үн чыгаруу",
+    "applications": "Колдонмолор",
+    "autoHideAppBar": "Статус тилкесин автоматтык түрдө жашыруу",
+    "backButtonAction": "Артка баскычынын аракети",
+    "category": "Категория",
+    "categories": "Категориялар",
+    "columnCount": "Тик барактардын саны",
+    "date": "Дата",
+    "dateAndTimeFormat": "Дата жана убакыт форматы",
+    "delete": "Өчүрүү",
+    "dialogOptionBackButtonActionDoNothing": "Эч нерсе кылба",
+    "dialogOptionBackButtonActionShowScreensaver": "Экран сактоочусун көрсөтүү",
+    "dialogOptionBackButtonActionShowClock": "Саатты көрсөтүү",
+    "dialogTextNoFileExplorer": "Сүрөт тандаш үчүн файл изилдөөчүсүн орнотуңуз.",
+    "dialogTitleBackButtonAction": "Артка баскычынын аракетин тандоо",
+    "disambiguateCategoryTitle": "{title} (Категория)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Форматталган дата: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Форматталган убакыт: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Градиент",
+    "grid": "Тор",
+    "height": "Бийиктик",
+    "hide": "Жашыруу",
+    "hiddenApplications": "Жашыруун колдонмолор",
+    "launcherSections": "Бөлүмдөр",
+    "layout": "Макет",
+    "loading": "Жүктөлүүдө",
+    "manual": "Кол менен",
+    "modifySection": "Бөлүмдү өзгөртүү",
+    "mustNotBeEmpty": "Бош болбошу керек",
+    "name": "Аты",
+    "newSection": "Жаңы бөлүм",
+    "noDateFormatSpecified": "Дата форматы көрсөтүлгөн эмес",
+    "noTimeFormatSpecified": "Убакыт форматы көрсөтүлгөн эмес",
+    "nonTvApplications": "Телевизордук эмес колдонмолор",
+    "open": "Ачуу",
+    "orSelectFormatSpecifiers": "Же формат көрсөткүчтөрүн тандаңыз",
+    "picture": "Сүрөт",
+    "removeFrom": "{name} дан алып салуу",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Категориянын атын өзгөртүү",
+    "reorder": "Кайра иреттөө",
+    "row": "Катар",
+    "rowHeight": "Катардын бийиктиги",
+    "save": "Сактоо",
+    "spacer": "Боштук",
+    "spacerMaxHeightRequirement": "0 ден чоң жана 500 дөн кичине же барабар болушу керек",
+    "statusBar": "Статус тилкеси",
+    "settings": "Орнотуулар",
+    "show": "Көрсөтүү",
+    "showCategoryTitles": "Категория аталыштарын көрсөтүү",
+    "sort": "Иреттөө",
+    "systemSettings": "Системанын орнотуулары",
+    "textAboutDialog": "FLauncher - бул Android TV үчүн ачык булактуу альтернативалуу лаунчер.\nБулак коду: {repoUrl}.\n\nЛоготип: Кэти (@fureturoe), дизайн: @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Бул категория бош.",
+    "time": "Убакыт",
+    "titleStatusBarSettingsPage": "Статус тилкесинде эмне көрсөтүүнү тандоо",
+    "tvApplications": "Телевизор колдонмолору",
+    "type": "Түрү",
+    "typeInTheDateFormat": "Дата форматын териңиз",
+    "typeInTheHourFormat": "Саат форматын териңиз",
+    "uninstall": "Чыгаруу",
+    "wallpaper": "Обои",
+    "withEllipsisAddTo": "Кошуу..."
+}

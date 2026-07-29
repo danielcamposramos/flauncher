@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "เกี่ยวกับ FLauncher",
+    "addCategory": "เพิ่มหมวดหมู่",
+    "addSection": "เพิ่มส่วน",
+    "alphabetical": "ตามตัวอักษร",
+    "appCardHighlightAnimation": "แอนิเมชันไฮไลต์การ์ดแอป",
+    "appInfo": "ข้อมูลแอปพลิเคชัน",
+    "appKeyClick": "เสียงคลิกเมื่อกดปุ่ม",
+    "applications": "แอปพลิเคชัน",
+    "autoHideAppBar": "ซ่อนแถบสถานะอัตโนมัติ",
+    "backButtonAction": "การทำงานของปุ่มย้อนกลับ",
+    "category": "หมวดหมู่",
+    "categories": "หมวดหมู่",
+    "columnCount": "จำนวนคอลัมน์",
+    "date": "วันที่",
+    "dateAndTimeFormat": "รูปแบบวันที่และเวลา",
+    "delete": "ลบ",
+    "dialogOptionBackButtonActionDoNothing": "ไม่ทำอะไร",
+    "dialogOptionBackButtonActionShowScreensaver": "แสดงสกรีนเซฟเวอร์",
+    "dialogOptionBackButtonActionShowClock": "แสดงนาฬิกา",
+    "dialogTextNoFileExplorer": "กรุณาติดตั้งโปรแกรมจัดการไฟล์เพื่อเลือกรูปภาพ",
+    "dialogTitleBackButtonAction": "เลือกการทำงานของปุ่มย้อนกลับ",
+    "disambiguateCategoryTitle": "{title} (หมวดหมู่)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "วันที่ที่จัดรูปแบบ: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "เวลาที่จัดรูปแบบ: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "ไล่ระดับสี",
+    "grid": "ตาราง",
+    "height": "ความสูง",
+    "hide": "ซ่อน",
+    "hiddenApplications": "แอปพลิเคชันที่ซ่อน",
+    "launcherSections": "ส่วน",
+    "layout": "เค้าโครง",
+    "loading": "กำลังโหลด",
+    "manual": "ด้วยตนเอง",
+    "modifySection": "แก้ไขส่วน",
+    "mustNotBeEmpty": "ต้องไม่เว้นว่าง",
+    "name": "ชื่อ",
+    "newSection": "ส่วนใหม่",
+    "noDateFormatSpecified": "ไม่ได้ระบุรูปแบบวันที่",
+    "noTimeFormatSpecified": "ไม่ได้ระบุรูปแบบเวลา",
+    "nonTvApplications": "แอปพลิเคชันที่ไม่ใช่ทีวี",
+    "open": "เปิด",
+    "orSelectFormatSpecifiers": "หรือเลือกตัวระบุรูปแบบ",
+    "picture": "รูปภาพ",
+    "removeFrom": "ลบออกจาก {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "เปลี่ยนชื่อหมวดหมู่",
+    "reorder": "จัดเรียงใหม่",
+    "row": "แถว",
+    "rowHeight": "ความสูงแถว",
+    "save": "บันทึก",
+    "spacer": "ตัวเว้นระยะ",
+    "spacerMaxHeightRequirement": "ต้องมากกว่า 0 และน้อยกว่าหรือเท่ากับ 500",
+    "statusBar": "แถบสถานะ",
+    "settings": "การตั้งค่า",
+    "show": "แสดง",
+    "showCategoryTitles": "แสดงชื่อหมวดหมู่",
+    "sort": "เรียงลำดับ",
+    "systemSettings": "การตั้งค่าระบบ",
+    "textAboutDialog": "FLauncher เป็นตัวเรียกใช้งานทางเลือกแบบโอเพนซอร์สสำหรับ Android TV\nซอร์สโค้ดพร้อมใช้งานที่ {repoUrl}\n\nโลโก้โดย Katie (@fureturoe) ออกแบบโดย @FXCostanzo",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "หมวดหมู่นี้ว่างเปล่า",
+    "time": "เวลา",
+    "titleStatusBarSettingsPage": "เลือกสิ่งที่แสดงในแถบสถานะ",
+    "tvApplications": "แอปพลิเคชันทีวี",
+    "type": "ประเภท",
+    "typeInTheDateFormat": "พิมพ์รูปแบบวันที่",
+    "typeInTheHourFormat": "พิมพ์รูปแบบชั่วโมง",
+    "uninstall": "ถอนการติดตั้ง",
+    "wallpaper": "รูปพื้นหลัง",
+    "withEllipsisAddTo": "เพิ่มไปยัง..."
+}

@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "درباره FLauncher",
+    "addCategory": "افزودن دسته",
+    "addSection": "افزودن بخش",
+    "alphabetical": "الفبایی",
+    "appCardHighlightAnimation": "انیمیشن برجسته‌سازی کارت برنامه",
+    "appInfo": "اطلاعات برنامه",
+    "appKeyClick": "صدای کلیک هنگام فشار کلید",
+    "applications": "برنامه‌ها",
+    "autoHideAppBar": "مخفی‌سازی خودکار نوار وضعیت",
+    "backButtonAction": "عمل دکمه بازگشت",
+    "category": "دسته",
+    "categories": "دسته‌ها",
+    "columnCount": "تعداد ستون‌ها",
+    "date": "تاریخ",
+    "dateAndTimeFormat": "فرمت تاریخ و زمان",
+    "delete": "حذف",
+    "dialogOptionBackButtonActionDoNothing": "هیچ کاری نکن",
+    "dialogOptionBackButtonActionShowScreensaver": "نمایش محافظ صفحه",
+    "dialogOptionBackButtonActionShowClock": "نمایش ساعت",
+    "dialogTextNoFileExplorer": "لطفاً یک مدیریت فایل نصب کنید تا تصویری انتخاب کنید.",
+    "dialogTitleBackButtonAction": "عمل دکمه بازگشت را انتخاب کنید",
+    "disambiguateCategoryTitle": "{title} (دسته)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "تاریخ فرمت‌شده: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "زمان فرمت‌شده: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "گرادیان",
+    "grid": "شبکه",
+    "height": "ارتفاع",
+    "hide": "مخفی",
+    "hiddenApplications": "برنامه‌های مخفی",
+    "launcherSections": "بخش‌ها",
+    "layout": "چیدمان",
+    "loading": "در حال بارگذاری",
+    "manual": "دستی",
+    "modifySection": "ویرایش بخش",
+    "mustNotBeEmpty": "نباید خالی باشد",
+    "name": "نام",
+    "newSection": "بخش جدید",
+    "noDateFormatSpecified": "فرمت تاریخ مشخص نشده",
+    "noTimeFormatSpecified": "فرمت زمان مشخص نشده",
+    "nonTvApplications": "برنامه‌های غیر تلویزیونی",
+    "open": "باز",
+    "orSelectFormatSpecifiers": "یا مشخص‌کننده‌های فرمت را انتخاب کنید",
+    "picture": "تصویر",
+    "removeFrom": "حذف از {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "تغییر نام دسته",
+    "reorder": "مرتب‌سازی مجدد",
+    "row": "ردیف",
+    "rowHeight": "ارتفاع ردیف",
+    "save": "ذخیره",
+    "spacer": "فاصله‌گذار",
+    "spacerMaxHeightRequirement": "باید بزرگتر از 0 و کمتر یا مساوی 500 باشد",
+    "statusBar": "نوار وضعیت",
+    "settings": "تنظیمات",
+    "show": "نمایش",
+    "showCategoryTitles": "نمایش عنوان‌های دسته",
+    "sort": "مرتب‌سازی",
+    "systemSettings": "تنظیمات سیستم",
+    "textAboutDialog": "FLauncher یک لانچر جایگزین متن‌باز برای Android TV است.\nکد منبع در {repoUrl} موجود است.\n\nلوگو توسط کیتی (@fureturoe)، طراحی توسط @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "این دسته خالی است.",
+    "time": "زمان",
+    "titleStatusBarSettingsPage": "انتخاب کنید چه چیزی در نوار وضعیت نمایش داده شود",
+    "tvApplications": "برنامه‌های تلویزیونی",
+    "type": "نوع",
+    "typeInTheDateFormat": "فرمت تاریخ را تایپ کنید",
+    "typeInTheHourFormat": "فرمت ساعت را تایپ کنید",
+    "uninstall": "حذف نصب",
+    "wallpaper": "تصویر زمینه",
+    "withEllipsisAddTo": "افزودن به..."
+}

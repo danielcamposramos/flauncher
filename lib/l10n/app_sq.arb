@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "Rreth FLauncher",
+    "addCategory": "Shto kategori",
+    "addSection": "Shto seksion",
+    "alphabetical": "Alfabetik",
+    "appCardHighlightAnimation": "Animacion i theksimit të kartës së aplikacionit",
+    "appInfo": "Informacioni i aplikacionit",
+    "appKeyClick": "Tingull klikimi në shtypjen e tastit",
+    "applications": "Aplikacionet",
+    "autoHideAppBar": "Fshih automatikisht shiritin e statusit",
+    "backButtonAction": "Veprimi i butonit prapa",
+    "category": "Kategoria",
+    "categories": "Kategoritë",
+    "columnCount": "Numri i kolonave",
+    "date": "Data",
+    "dateAndTimeFormat": "Formati i datës dhe orës",
+    "delete": "Fshi",
+    "dialogOptionBackButtonActionDoNothing": "Mos bëj asgjë",
+    "dialogOptionBackButtonActionShowScreensaver": "Shfaq ruajtësin e ekranit",
+    "dialogOptionBackButtonActionShowClock": "Shfaq orën",
+    "dialogTextNoFileExplorer": "Ju lutemi instaloni një eksplorues skedarësh për të zgjedhur një foto.",
+    "dialogTitleBackButtonAction": "Zgjidh veprimin e butonit prapa",
+    "disambiguateCategoryTitle": "{title} (Kategoria)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Data e formatuar: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Ora e formatuar: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Gradient",
+    "grid": "Rrjetë",
+    "height": "Lartësia",
+    "hide": "Fshih",
+    "hiddenApplications": "Aplikacione të fshehura",
+    "launcherSections": "Seksionet",
+    "layout": "Paraqitja",
+    "loading": "Duke u ngarkuar",
+    "manual": "Manual",
+    "modifySection": "Modifiko seksionin",
+    "mustNotBeEmpty": "Nuk duhet të jetë bosh",
+    "name": "Emri",
+    "newSection": "Seksion i ri",
+    "noDateFormatSpecified": "Asnjë format date i specifikuar",
+    "noTimeFormatSpecified": "Asnjë format ore i specifikuar",
+    "nonTvApplications": "Aplikacione jo-TV",
+    "open": "Hap",
+    "orSelectFormatSpecifiers": "Ose zgjidh specifikuesit e formatit",
+    "picture": "Foto",
+    "removeFrom": "Hiq nga {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Riemërto kategorinë",
+    "reorder": "Rirendit",
+    "row": "Rresht",
+    "rowHeight": "Lartësia e rreshtit",
+    "save": "Ruaj",
+    "spacer": "Hapësirë",
+    "spacerMaxHeightRequirement": "Duhet të jetë më i madh se 0 dhe më i vogël ose i barabartë me 500",
+    "statusBar": "Shiriti i statusit",
+    "settings": "Cilësimet",
+    "show": "Shfaq",
+    "showCategoryTitles": "Shfaq titujt e kategorive",
+    "sort": "Rendit",
+    "systemSettings": "Cilësimet e sistemit",
+    "textAboutDialog": "FLauncher është një launcher alternativ me burim të hapur për Android TV.\nKodi burimor i disponueshëm në {repoUrl}.\n\nLogo nga Katie (@fureturoe), dizajn nga @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Kjo kategori është bosh.",
+    "time": "Ora",
+    "titleStatusBarSettingsPage": "Zgjidh çfarë të shfaqet në shiritin e statusit",
+    "tvApplications": "Aplikacione TV",
+    "type": "Lloji",
+    "typeInTheDateFormat": "Shkruaj formatin e datës",
+    "typeInTheHourFormat": "Shkruaj formatin e orës",
+    "uninstall": "Çinstalo",
+    "wallpaper": "Sfondi",
+    "withEllipsisAddTo": "Shto në..."
+}

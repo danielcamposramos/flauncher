@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "حول FLauncher",
+    "addCategory": "إضافة فئة",
+    "addSection": "إضافة قسم",
+    "alphabetical": "أبجدي",
+    "appCardHighlightAnimation": "رسوم متحركة لتسليط الضوء على بطاقة التطبيق",
+    "appInfo": "معلومات التطبيق",
+    "appKeyClick": "صوت النقر عند الضغط على المفتاح",
+    "applications": "التطبيقات",
+    "autoHideAppBar": "إخفاء شريط الحالة تلقائيًا",
+    "backButtonAction": "إجراء زر الرجوع",
+    "category": "فئة",
+    "categories": "الفئات",
+    "columnCount": "عدد الأعمدة",
+    "date": "التاريخ",
+    "dateAndTimeFormat": "تنسيق التاريخ والوقت",
+    "delete": "حذف",
+    "dialogOptionBackButtonActionDoNothing": "لا تفعل شيئًا",
+    "dialogOptionBackButtonActionShowScreensaver": "إظهار شاشة التوقف",
+    "dialogOptionBackButtonActionShowClock": "إظهار الساعة",
+    "dialogTextNoFileExplorer": "يرجى تثبيت مستكشف ملفات لاختيار صورة.",
+    "dialogTitleBackButtonAction": "اختيار إجراء زر الرجوع",
+    "disambiguateCategoryTitle": "{title} (فئة)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "التاريخ المنسق: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "الوقت المنسق: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "تدرج",
+    "grid": "شبكة",
+    "height": "الارتفاع",
+    "hide": "إخفاء",
+    "hiddenApplications": "التطبيقات المخفية",
+    "launcherSections": "الأقسام",
+    "layout": "تخطيط",
+    "loading": "جارٍ التحميل",
+    "manual": "يدوي",
+    "modifySection": "تعديل القسم",
+    "mustNotBeEmpty": "يجب ألا يكون فارغًا",
+    "name": "الاسم",
+    "newSection": "قسم جديد",
+    "noDateFormatSpecified": "لم يتم تحديد تنسيق التاريخ",
+    "noTimeFormatSpecified": "لم يتم تحديد تنسيق الوقت",
+    "nonTvApplications": "تطبيقات غير تلفزيونية",
+    "open": "فتح",
+    "orSelectFormatSpecifiers": "أو حدد محددات التنسيق",
+    "picture": "صورة",
+    "removeFrom": "إزالة من {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "إعادة تسمية الفئة",
+    "reorder": "إعادة ترتيب",
+    "row": "صف",
+    "rowHeight": "ارتفاع الصف",
+    "save": "حفظ",
+    "spacer": "فاصل",
+    "spacerMaxHeightRequirement": "يجب أن يكون أكبر من 0 وأقل من أو يساوي 500",
+    "statusBar": "شريط الحالة",
+    "settings": "الإعدادات",
+    "show": "إظهار",
+    "showCategoryTitles": "إظهار عناوين الفئات",
+    "sort": "فرز",
+    "systemSettings": "إعدادات النظام",
+    "textAboutDialog": "FLauncher هو مشغل بديل مفتوح المصدر لـ Android TV.\nالكود المصدري متاح في {repoUrl}.\n\nالشعار من تصميم كاتي (@fureturoe)، التصميم من @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "هذه الفئة فارغة.",
+    "time": "الوقت",
+    "titleStatusBarSettingsPage": "اختيار ما يتم عرضه في شريط الحالة",
+    "tvApplications": "تطبيقات التلفزيون",
+    "type": "النوع",
+    "typeInTheDateFormat": "اكتب تنسيق التاريخ",
+    "typeInTheHourFormat": "اكتب تنسيق الساعة",
+    "uninstall": "إلغاء التثبيت",
+    "wallpaper": "خلفية",
+    "withEllipsisAddTo": "إضافة إلى..."
+}

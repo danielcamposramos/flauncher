@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "អំពី FLauncher",
+    "addCategory": "បន្ថែមប្រភេទ",
+    "addSection": "បន្ថែមផ្នែក",
+    "alphabetical": "តាមអក្សរក្រម",
+    "appCardHighlightAnimation": "ចលនាបន្លិចកាតកម្មវិធី",
+    "appInfo": "ព័ត៌មានកម្មវិធី",
+    "appKeyClick": "សំឡេងចុចពេលចុចគ្រាប់ចុច",
+    "applications": "កម្មវិធី",
+    "autoHideAppBar": "លាក់របារស្ថានភាពដោយស្វ័យប្រវត្តិ",
+    "backButtonAction": "សកម្មភាពប៊ូតុងត្រឡប់ក្រោយ",
+    "category": "ប្រភេទ",
+    "categories": "ប្រភេទ",
+    "columnCount": "ចំនួនជួរឈរ",
+    "date": "កាលបរិច្ឆេទ",
+    "dateAndTimeFormat": "ទម្រង់កាលបរិច្ឆេទ និងម៉ោង",
+    "delete": "លុប",
+    "dialogOptionBackButtonActionDoNothing": "មិនធ្វើអ្វីទេ",
+    "dialogOptionBackButtonActionShowScreensaver": "បង្ហាញរូបភាពផ្ទាំងរង់ចាំ",
+    "dialogOptionBackButtonActionShowClock": "បង្ហាញនាឡិកា",
+    "dialogTextNoFileExplorer": "សូមដំឡើងកម្មវិធីរុករកឯកសារដើម្បីជ្រើសរើសរូបភាព។",
+    "dialogTitleBackButtonAction": "ជ្រើសរើសសកម្មភាពប៊ូតុងត្រឡប់ក្រោយ",
+    "disambiguateCategoryTitle": "{title} (ប្រភេទ)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "កាលបរិច្ឆេទដែលបានធ្វើទ្រង់ទ្រាយ: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "ម៉ោងដែលបានធ្វើទ្រង់ទ្រាយ: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "ជម្រាលពណ៌",
+    "grid": "ក្រឡាចត្រង្គ",
+    "height": "កម្ពស់",
+    "hide": "លាក់",
+    "hiddenApplications": "កម្មវិធីដែលបានលាក់",
+    "launcherSections": "ផ្នែក",
+    "layout": "ប្លង់",
+    "loading": "កំពុងផ្ទុក",
+    "manual": "ដោយដៃ",
+    "modifySection": "កែប្រែផ្នែក",
+    "mustNotBeEmpty": "មិនត្រូវទទេ",
+    "name": "ឈ្មោះ",
+    "newSection": "ផ្នែកថ្មី",
+    "noDateFormatSpecified": "មិនបានបញ្ជាក់ទម្រង់កាលបរិច្ឆេទ",
+    "noTimeFormatSpecified": "មិនបានបញ្ជាក់ទម្រង់ម៉ោង",
+    "nonTvApplications": "កម្មវិធីមិនមែនទូរទស្សន៍",
+    "open": "បើក",
+    "orSelectFormatSpecifiers": "ឬជ្រើសរើសអ្នកបញ្ជាក់ទម្រង់",
+    "picture": "រូបភាព",
+    "removeFrom": "ដកចេញពី {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "ប្តូរឈ្មោះប្រភេទ",
+    "reorder": "រៀបចំឡើងវិញ",
+    "row": "ជួរដេក",
+    "rowHeight": "កម្ពស់ជួរដេក",
+    "save": "រក្សាទុក",
+    "spacer": "ចន្លោះ",
+    "spacerMaxHeightRequirement": "ត្រូវតែធំជាង 0 និងតិចជាង ឬស្មើ 500",
+    "statusBar": "របារស្ថានភាព",
+    "settings": "ការកំណត់",
+    "show": "បង្ហាញ",
+    "showCategoryTitles": "បង្ហាញចំណងជើងប្រភេទ",
+    "sort": "តម្រៀប",
+    "systemSettings": "ការកំណត់ប្រព័ន្ធ",
+    "textAboutDialog": "FLauncher គឺជាកម្មវិធីចាប់ផ្ដើមជំនួសប្រភពបើកចំហសម្រាប់ Android TV។\nកូដប្រភពមាននៅ {repoUrl}។\n\nរូបសញ្ញាដោយ Katie (@fureturoe), ការរចនាដោយ @FXCostanzo។",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "ប្រភេទនេះគឺទទេ។",
+    "time": "ម៉ោង",
+    "titleStatusBarSettingsPage": "ជ្រើសរើសអ្វីដែលត្រូវបង្ហាញនៅក្នុងរបារស្ថានភាព",
+    "tvApplications": "កម្មវិធីទូរទស្សន៍",
+    "type": "ប្រភេទ",
+    "typeInTheDateFormat": "វាយបញ្ចូលទម្រង់កាលបរិច្ឆេទ",
+    "typeInTheHourFormat": "វាយបញ្ចូលទម្រង់ម៉ោង",
+    "uninstall": "លុបចេញ",
+    "wallpaper": "ផ្ទាំងរូបភាព",
+    "withEllipsisAddTo": "បន្ថែមទៅ..."
+}

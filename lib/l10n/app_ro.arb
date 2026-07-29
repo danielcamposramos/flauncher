@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "Despre FLauncher",
+    "addCategory": "Adăugare categorie",
+    "addSection": "Adăugare secțiune",
+    "alphabetical": "Alfabetic",
+    "appCardHighlightAnimation": "Animație evidențiere card aplicație",
+    "appInfo": "Informații aplicație",
+    "appKeyClick": "Sunet clic la apăsare tastă",
+    "applications": "Aplicații",
+    "autoHideAppBar": "Ascundere automată bară de stare",
+    "backButtonAction": "Acțiune buton înapoi",
+    "category": "Categorie",
+    "categories": "Categorii",
+    "columnCount": "Număr coloane",
+    "date": "Dată",
+    "dateAndTimeFormat": "Format dată și oră",
+    "delete": "Șterge",
+    "dialogOptionBackButtonActionDoNothing": "Nu face nimic",
+    "dialogOptionBackButtonActionShowScreensaver": "Afișează screensaver",
+    "dialogOptionBackButtonActionShowClock": "Afișează ceas",
+    "dialogTextNoFileExplorer": "Vă rugăm instalați un manager de fișiere pentru a alege o imagine.",
+    "dialogTitleBackButtonAction": "Alegeți acțiunea butonului înapoi",
+    "disambiguateCategoryTitle": "{title} (Categorie)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Dată formatată: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Oră formatată: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Gradient",
+    "grid": "Grilă",
+    "height": "Înălțime",
+    "hide": "Ascunde",
+    "hiddenApplications": "Aplicații ascunse",
+    "launcherSections": "Secțiuni",
+    "layout": "Aspect",
+    "loading": "Se încarcă",
+    "manual": "Manual",
+    "modifySection": "Modificare secțiune",
+    "mustNotBeEmpty": "Nu trebuie să fie gol",
+    "name": "Nume",
+    "newSection": "Secțiune nouă",
+    "noDateFormatSpecified": "Niciun format de dată specificat",
+    "noTimeFormatSpecified": "Niciun format de oră specificat",
+    "nonTvApplications": "Aplicații non-TV",
+    "open": "Deschide",
+    "orSelectFormatSpecifiers": "Sau selectați specificatori de format",
+    "picture": "Imagine",
+    "removeFrom": "Eliminați din {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Redenumire categorie",
+    "reorder": "Reordonare",
+    "row": "Rând",
+    "rowHeight": "Înălțime rând",
+    "save": "Salvare",
+    "spacer": "Spațiere",
+    "spacerMaxHeightRequirement": "Trebuie să fie mai mare decât 0 și mai mic sau egal cu 500",
+    "statusBar": "Bară de stare",
+    "settings": "Setări",
+    "show": "Afișează",
+    "showCategoryTitles": "Afișează titluri categorii",
+    "sort": "Sortare",
+    "systemSettings": "Setări sistem",
+    "textAboutDialog": "FLauncher este un lansator alternativ open-source pentru Android TV.\nCodul sursă disponibil la {repoUrl}.\n\nLogo de Katie (@fureturoe), design de @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Această categorie este goală.",
+    "time": "Oră",
+    "titleStatusBarSettingsPage": "Alegeți ce să afișați în bara de stare",
+    "tvApplications": "Aplicații TV",
+    "type": "Tip",
+    "typeInTheDateFormat": "Introduceți formatul datei",
+    "typeInTheHourFormat": "Introduceți formatul orei",
+    "uninstall": "Dezinstalare",
+    "wallpaper": "Fundal",
+    "withEllipsisAddTo": "Adăugați la..."
+}

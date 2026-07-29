@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "FLauncher کے بارے میں",
+    "addCategory": "زمرہ شامل کریں",
+    "addSection": "سیکشن شامل کریں",
+    "alphabetical": "حروف تہجی کے مطابق",
+    "appCardHighlightAnimation": "ایپ کارڈ ہائی لائٹ اینیمیشن",
+    "appInfo": "ایپ کی معلومات",
+    "appKeyClick": "کی دبانے پر کلک کی آواز",
+    "applications": "ایپلیکیشنز",
+    "autoHideAppBar": "خود بخود اسٹیٹس بار چھپائیں",
+    "backButtonAction": "واپس بٹن کی کارروائی",
+    "category": "زمرہ",
+    "categories": "زمرہ جات",
+    "columnCount": "کالم کی تعداد",
+    "date": "تاریخ",
+    "dateAndTimeFormat": "تاریخ اور وقت کی شکل",
+    "delete": "حذف کریں",
+    "dialogOptionBackButtonActionDoNothing": "کچھ نہ کریں",
+    "dialogOptionBackButtonActionShowScreensaver": "اسکرین سیور دکھائیں",
+    "dialogOptionBackButtonActionShowClock": "گھڑی دکھائیں",
+    "dialogTextNoFileExplorer": "براہ کرم تصویر منتخب کرنے کے لیے فائل ایکسپلورر انسٹال کریں۔",
+    "dialogTitleBackButtonAction": "واپس بٹن کی کارروائی منتخب کریں",
+    "disambiguateCategoryTitle": "{title} (زمرہ)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "فارمیٹ شدہ تاریخ: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "فارمیٹ شدہ وقت: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "گریڈیئنٹ",
+    "grid": "گرڈ",
+    "height": "اونچائی",
+    "hide": "چھپائیں",
+    "hiddenApplications": "پوشیدہ ایپلیکیشنز",
+    "launcherSections": "سیکشنز",
+    "layout": "لے آؤٹ",
+    "loading": "لوڈ ہو رہا ہے",
+    "manual": "دستی",
+    "modifySection": "سیکشن میں ترمیم کریں",
+    "mustNotBeEmpty": "خالی نہیں ہونا چاہیے",
+    "name": "نام",
+    "newSection": "نیا سیکشن",
+    "noDateFormatSpecified": "کوئی تاریخ کی شکل متعین نہیں",
+    "noTimeFormatSpecified": "کوئی وقت کی شکل متعین نہیں",
+    "nonTvApplications": "غیر ٹی وی ایپلیکیشنز",
+    "open": "کھولیں",
+    "orSelectFormatSpecifiers": "یا فارمیٹ اسپیسیفائر منتخب کریں",
+    "picture": "تصویر",
+    "removeFrom": "{name} سے ہٹائیں",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "زمرہ کا نام تبدیل کریں",
+    "reorder": "دوبارہ ترتیب دیں",
+    "row": "قطار",
+    "rowHeight": "قطار کی اونچائی",
+    "save": "محفوظ کریں",
+    "spacer": "اسپیسر",
+    "spacerMaxHeightRequirement": "0 سے بڑا اور 500 سے کم یا برابر ہونا چاہیے",
+    "statusBar": "اسٹیٹس بار",
+    "settings": "ترتیبات",
+    "show": "دکھائیں",
+    "showCategoryTitles": "زمرہ کے عنوانات دکھائیں",
+    "sort": "ترتیب دیں",
+    "systemSettings": "سسٹم کی ترتیبات",
+    "textAboutDialog": "FLauncher ایک اوپن سورس متبادل لانچر ہے Android TV کے لیے۔\nسورس کوڈ {repoUrl} پر دستیاب ہے۔\n\nلوگو کیٹی (@fureturoe) کا، ڈیزائن @FXCostanzo کا۔",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "یہ زمرہ خالی ہے۔",
+    "time": "وقت",
+    "titleStatusBarSettingsPage": "اسٹیٹس بار میں کیا دکھانا ہے منتخب کریں",
+    "tvApplications": "ٹی وی ایپلیکیشنز",
+    "type": "قسم",
+    "typeInTheDateFormat": "تاریخ کی شکل ٹائپ کریں",
+    "typeInTheHourFormat": "گھنٹے کی شکل ٹائپ کریں",
+    "uninstall": "ان انسٹال کریں",
+    "wallpaper": "وال پیپر",
+    "withEllipsisAddTo": "میں شامل کریں..."
+}

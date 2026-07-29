@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "FLauncher గురించి",
+    "addCategory": "వర్గాన్ని జోడించు",
+    "addSection": "విభాగాన్ని జోడించు",
+    "alphabetical": "అక్షరక్రమం",
+    "appCardHighlightAnimation": "యాప్ కార్డ్ హైలైట్ యానిమేషన్",
+    "appInfo": "అప్లికేషన్ సమాచారం",
+    "appKeyClick": "కీ నొక్కినప్పుడు క్లిక్ శబ్దం",
+    "applications": "అప్లికేషన్లు",
+    "autoHideAppBar": "స్టేటస్ బార్ స్వయంచాలకంగా దాచు",
+    "backButtonAction": "బ్యాక్ బటన్ చర్య",
+    "category": "వర్గం",
+    "categories": "వర్గాలు",
+    "columnCount": "నిలువు వరుసల సంఖ్య",
+    "date": "తేదీ",
+    "dateAndTimeFormat": "తేదీ మరియు సమయం ఆకృతి",
+    "delete": "తొలగించు",
+    "dialogOptionBackButtonActionDoNothing": "ఏమీ చేయవద్దు",
+    "dialogOptionBackButtonActionShowScreensaver": "స్క్రీన్సేవర్ చూపించు",
+    "dialogOptionBackButtonActionShowClock": "గడియారం చూపించు",
+    "dialogTextNoFileExplorer": "దయచేసి చిత్రాన్ని ఎంచుకోవడానికి ఫైల్ ఎక్స్ప్లోరర్ ఇన్స్టాల్ చేయండి.",
+    "dialogTitleBackButtonAction": "బ్యాక్ బటన్ చర్యను ఎంచుకోండి",
+    "disambiguateCategoryTitle": "{title} (వర్గం)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "ఫార్మాట్ చేసిన తేదీ: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "ఫార్మాట్ చేసిన సమయం: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "గ్రేడియంట్",
+    "grid": "గ్రిడ్",
+    "height": "ఎత్తు",
+    "hide": "దాచు",
+    "hiddenApplications": "దాచిన అనువర్తనాలు",
+    "launcherSections": "విభాగాలు",
+    "layout": "లేఅవుట్",
+    "loading": "లోడ్ అవుతోంది",
+    "manual": "మాన్యువల్",
+    "modifySection": "విభాగాన్ని సవరించు",
+    "mustNotBeEmpty": "ఖాళీగా ఉండకూడదు",
+    "name": "పేరు",
+    "newSection": "కొత్త విభాగం",
+    "noDateFormatSpecified": "తేదీ ఆకృతి పేర్కొనబడలేదు",
+    "noTimeFormatSpecified": "సమయం ఆకృతి పేర్కొనబడలేదు",
+    "nonTvApplications": "టీవీ కాని అనువర్తనాలు",
+    "open": "తెరువు",
+    "orSelectFormatSpecifiers": "లేదా ఆకృతి నిర్దేశకాలను ఎంచుకోండి",
+    "picture": "చిత్రం",
+    "removeFrom": "{name} నుండి తొలగించు",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "వర్గాన్ని పేరు మార్చు",
+    "reorder": "పునర్వ్యవస్థీకరించు",
+    "row": "వరుస",
+    "rowHeight": "వరుస ఎత్తు",
+    "save": "సేవ్ చేయి",
+    "spacer": "స్పేసర్",
+    "spacerMaxHeightRequirement": "0 కంటే ఎక్కువ మరియు 500 కంటే తక్కువ లేదా సమానంగా ఉండాలి",
+    "statusBar": "స్టేటస్ బార్",
+    "settings": "సెట్టింగ్లు",
+    "show": "చూపించు",
+    "showCategoryTitles": "వర్గ శీర్షికలను చూపించు",
+    "sort": "క్రమీకరించు",
+    "systemSettings": "సిస్టమ్ సెట్టింగ్లు",
+    "textAboutDialog": "FLauncher అనేది Android TV కోసం ఓపెన్-సోర్స్ ప్రత్యామ్నాయ లాంచర్.\nసోర్స్ కోడ్ {repoUrl} వద్ద అందుబాటులో ఉంది.\n\nలోగో కేటీ (@fureturoe) ద్వారా, డిజైన్ @FXCostanzo ద్వారా.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "ఈ వర్గం ఖాళీగా ఉంది.",
+    "time": "సమయం",
+    "titleStatusBarSettingsPage": "స్టేటస్ బార్లో ఏమి ప్రదర్శించాలో ఎంచుకోండి",
+    "tvApplications": "టీవీ అనువర్తనాలు",
+    "type": "రకం",
+    "typeInTheDateFormat": "తేదీ ఆకృతిని టైప్ చేయండి",
+    "typeInTheHourFormat": "గంట ఆకృతిని టైప్ చేయండి",
+    "uninstall": "అన్ఇన్స్టాల్ చేయి",
+    "wallpaper": "వాల్పేపర్",
+    "withEllipsisAddTo": "దీనికి జోడించు..."
+}

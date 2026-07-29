@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "אודות FLauncher",
+    "addCategory": "הוסף קטגוריה",
+    "addSection": "הוסף קטע",
+    "alphabetical": "אלפביתי",
+    "appCardHighlightAnimation": "אנימציית הדגשת כרטיס אפליקציה",
+    "appInfo": "מידע על אפליקציה",
+    "appKeyClick": "צליל לחיצה בעת הקשה",
+    "applications": "יישומים",
+    "autoHideAppBar": "הסתר שורת סטטוס אוטומטית",
+    "backButtonAction": "פעולת כפתור חזרה",
+    "category": "קטגוריה",
+    "categories": "קטגוריות",
+    "columnCount": "מספר עמודות",
+    "date": "תאריך",
+    "dateAndTimeFormat": "פורמט תאריך ושעה",
+    "delete": "מחק",
+    "dialogOptionBackButtonActionDoNothing": "אל תעשה כלום",
+    "dialogOptionBackButtonActionShowScreensaver": "הצג שומר מסך",
+    "dialogOptionBackButtonActionShowClock": "הצג שעון",
+    "dialogTextNoFileExplorer": "אנא התקן סייר קבצים כדי לבחור תמונה.",
+    "dialogTitleBackButtonAction": "בחר את פעולת כפתור החזרה",
+    "disambiguateCategoryTitle": "{title} (קטגוריה)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "תאריך מעוצב: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "שעה מעוצבת: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "מעבר צבע",
+    "grid": "רשת",
+    "height": "גובה",
+    "hide": "הסתר",
+    "hiddenApplications": "יישומים מוסתרים",
+    "launcherSections": "קטעים",
+    "layout": "פריסה",
+    "loading": "טוען",
+    "manual": "ידני",
+    "modifySection": "שנה קטע",
+    "mustNotBeEmpty": "אסור שיהיה ריק",
+    "name": "שם",
+    "newSection": "קטע חדש",
+    "noDateFormatSpecified": "לא צוין פורמט תאריך",
+    "noTimeFormatSpecified": "לא צוין פורמט שעה",
+    "nonTvApplications": "יישומים שאינם לטלוויזיה",
+    "open": "פתח",
+    "orSelectFormatSpecifiers": "או בחר מפרטי פורמט",
+    "picture": "תמונה",
+    "removeFrom": "הסר מ-{name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "שנה שם קטגוריה",
+    "reorder": "סדר מחדש",
+    "row": "שורה",
+    "rowHeight": "גובה שורה",
+    "save": "שמור",
+    "spacer": "מרווח",
+    "spacerMaxHeightRequirement": "חייב להיות גדול מ-0 וקטן או שווה ל-500",
+    "statusBar": "שורת סטטוס",
+    "settings": "הגדרות",
+    "show": "הצג",
+    "showCategoryTitles": "הצג כותרות קטגוריות",
+    "sort": "מיין",
+    "systemSettings": "הגדרות מערכת",
+    "textAboutDialog": "FLauncher הוא משגר חלופי בקוד פתוח עבור Android TV.\nקוד המקור זמין ב- {repoUrl}.\n\nלוגו מאת קייטי (@fureturoe), עיצוב מאת @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "קטגוריה זו ריקה.",
+    "time": "שעה",
+    "titleStatusBarSettingsPage": "בחר מה להציג בשורת הסטטוס",
+    "tvApplications": "יישומי טלוויזיה",
+    "type": "סוג",
+    "typeInTheDateFormat": "הקלד את פורמט התאריך",
+    "typeInTheHourFormat": "הקלד את פורמט השעה",
+    "uninstall": "הסר התקנה",
+    "wallpaper": "טפט",
+    "withEllipsisAddTo": "הוסף ל..."
+}

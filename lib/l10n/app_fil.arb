@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "Tungkol sa FLauncher",
+    "addCategory": "Magdagdag ng kategorya",
+    "addSection": "Magdagdag ng seksyon",
+    "alphabetical": "Alpabetikal",
+    "appCardHighlightAnimation": "Animasyon ng highlight ng app card",
+    "appInfo": "Impormasyon ng app",
+    "appKeyClick": "Tunog ng pag-click sa pagpindot ng key",
+    "applications": "Mga Application",
+    "autoHideAppBar": "Awtomatikong itago ang status bar",
+    "backButtonAction": "Aksyon ng back button",
+    "category": "Kategorya",
+    "categories": "Mga Kategorya",
+    "columnCount": "Bilang ng column",
+    "date": "Petsa",
+    "dateAndTimeFormat": "Format ng petsa at oras",
+    "delete": "Burahin",
+    "dialogOptionBackButtonActionDoNothing": "Walang gawin",
+    "dialogOptionBackButtonActionShowScreensaver": "Ipakita ang screensaver",
+    "dialogOptionBackButtonActionShowClock": "Ipakita ang orasan",
+    "dialogTextNoFileExplorer": "Mangyaring mag-install ng file explorer upang pumili ng larawan.",
+    "dialogTitleBackButtonAction": "Piliin ang aksyon ng back button",
+    "disambiguateCategoryTitle": "{title} (Kategorya)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Petsa na naka-format: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Oras na naka-format: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Gradient",
+    "grid": "Grid",
+    "height": "Taas",
+    "hide": "Itago",
+    "hiddenApplications": "Mga nakatagong application",
+    "launcherSections": "Mga Seksyon",
+    "layout": "Layout",
+    "loading": "Naglo-load",
+    "manual": "Manual",
+    "modifySection": "Baguhin ang seksyon",
+    "mustNotBeEmpty": "Hindi dapat walang laman",
+    "name": "Pangalan",
+    "newSection": "Bagong seksyon",
+    "noDateFormatSpecified": "Walang tinukoy na format ng petsa",
+    "noTimeFormatSpecified": "Walang tinukoy na format ng oras",
+    "nonTvApplications": "Mga application na hindi TV",
+    "open": "Buksan",
+    "orSelectFormatSpecifiers": "O pumili ng mga format specifier",
+    "picture": "Larawan",
+    "removeFrom": "Alisin mula sa {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Palitan ang pangalan ng kategorya",
+    "reorder": "Muling ayusin",
+    "row": "Row",
+    "rowHeight": "Taas ng row",
+    "save": "I-save",
+    "spacer": "Spacer",
+    "spacerMaxHeightRequirement": "Dapat mas malaki sa 0 at mas mababa o katumbas ng 500",
+    "statusBar": "Status bar",
+    "settings": "Mga Setting",
+    "show": "Ipakita",
+    "showCategoryTitles": "Ipakita ang mga pamagat ng kategorya",
+    "sort": "Pag-uri-uriin",
+    "systemSettings": "Mga setting ng system",
+    "textAboutDialog": "FLauncher ay isang open-source na alternatibong launcher para sa Android TV.\nAng source code ay makukuha sa {repoUrl}.\n\nLogo ni Katie (@fureturoe), disenyo ni @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Walang laman ang kategoryang ito.",
+    "time": "Oras",
+    "titleStatusBarSettingsPage": "Piliin kung ano ang ipapakita sa status bar",
+    "tvApplications": "Mga application sa TV",
+    "type": "Uri",
+    "typeInTheDateFormat": "I-type ang format ng petsa",
+    "typeInTheHourFormat": "I-type ang format ng oras",
+    "uninstall": "I-uninstall",
+    "wallpaper": "Wallpaper",
+    "withEllipsisAddTo": "Idagdag sa..."
+}

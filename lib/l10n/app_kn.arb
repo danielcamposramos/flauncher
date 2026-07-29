@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "FLauncher ಬಗ್ಗೆ",
+    "addCategory": "ವರ್ಗ ಸೇರಿಸಿ",
+    "addSection": "ವಿಭಾಗ ಸೇರಿಸಿ",
+    "alphabetical": "ವರ್ಣಮಾಲೆಯ",
+    "appCardHighlightAnimation": "ಅಪ್ ಕಾರ್ಡ್ ಹೈಲೈಟ್ ಅನಿಮೇಷನ್",
+    "appInfo": "ಅಪ್ಲಿಕೇಶನ್ ಮಾಹಿತಿ",
+    "appKeyClick": "ಕೀ ಒತ್ತಿದಾಗ ಕ್ಲಿಕ್ ಧ್ವನಿ",
+    "applications": "ಅಪ್ಲಿಕೇಶನ್ಗಳು",
+    "autoHideAppBar": "ಸ್ಥಿತಿ ಪಟ್ಟಿಯನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮರೆಮಾಡಿ",
+    "backButtonAction": "ಹಿಂದಿನ ಬಟನ್ ಕ್ರಿಯೆ",
+    "category": "ವರ್ಗ",
+    "categories": "ವರ್ಗಗಳು",
+    "columnCount": "ಕಾಲಮ್ ಎಣಿಕೆ",
+    "date": "ದಿನಾಂಕ",
+    "dateAndTimeFormat": "ದಿನಾಂಕ ಮತ್ತು ಸಮಯ ಸ್ವರೂಪ",
+    "delete": "ಅಳಿಸಿ",
+    "dialogOptionBackButtonActionDoNothing": "ಏನೂ ಮಾಡಬೇಡ",
+    "dialogOptionBackButtonActionShowScreensaver": "ಸ್ಕ್ರೀನ್ಸೇವರ್ ತೋರಿಸಿ",
+    "dialogOptionBackButtonActionShowClock": "ಗಡಿಯಾರ ತೋರಿಸಿ",
+    "dialogTextNoFileExplorer": "ಚಿತ್ರವನ್ನು ಆಯ್ಕೆ ಮಾಡಲು ದಯವಿಟ್ಟು ಫೈಲ್ ಎಕ್ಸ್ಪ್ಲೋರರ್ ಸ್ಥಾಪಿಸಿ.",
+    "dialogTitleBackButtonAction": "ಹಿಂದಿನ ಬಟನ್ ಕ್ರಿಯೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "disambiguateCategoryTitle": "{title} (ವರ್ಗ)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "ಸ್ವರೂಪಿತ ದಿನಾಂಕ: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "ಸ್ವರೂಪಿತ ಸಮಯ: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "ಗ್ರೇಡಿಯಂಟ್",
+    "grid": "ಗ್ರಿಡ್",
+    "height": "ಎತ್ತರ",
+    "hide": "ಮರೆಮಾಡಿ",
+    "hiddenApplications": "ಮರೆಮಾಡಿದ ಅಪ್ಲಿಕೇಶನ್ಗಳು",
+    "launcherSections": "ವಿಭಾಗಗಳು",
+    "layout": "ವಿನ್ಯಾಸ",
+    "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ",
+    "manual": "ಹಸ್ತಚಾಲಿತ",
+    "modifySection": "ವಿಭಾಗ ಮಾರ್ಪಡಿಸಿ",
+    "mustNotBeEmpty": "ಖಾಲಿ ಇರಬಾರದು",
+    "name": "ಹೆಸರು",
+    "newSection": "ಹೊಸ ವಿಭಾಗ",
+    "noDateFormatSpecified": "ಯಾವುದೇ ದಿನಾಂಕ ಸ್ವರೂಪ ನಿರ್ದಿಷ್ಟಪಡಿಸಿಲ್ಲ",
+    "noTimeFormatSpecified": "ಯಾವುದೇ ಸಮಯ ಸ್ವರೂಪ ನಿರ್ದಿಷ್ಟಪಡಿಸಿಲ್ಲ",
+    "nonTvApplications": "ಟಿವಿ ಅಲ್ಲದ ಅಪ್ಲಿಕೇಶನ್ಗಳು",
+    "open": "ತೆರೆಯಿರಿ",
+    "orSelectFormatSpecifiers": "ಅಥವಾ ಸ್ವರೂಪ ನಿರ್ದಿಷ್ಟಕಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "picture": "ಚಿತ್ರ",
+    "removeFrom": "{name} ನಿಂದ ತೆಗೆದುಹಾಕಿ",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "ವರ್ಗ ಮರುಹೆಸರಿಸಿ",
+    "reorder": "ಮರುಕ್ರಮಗೊಳಿಸಿ",
+    "row": "ಸಾಲು",
+    "rowHeight": "ಸಾಲಿನ ಎತ್ತರ",
+    "save": "ಉಳಿಸಿ",
+    "spacer": "ಸ್ಪೇಸರ್",
+    "spacerMaxHeightRequirement": "0 ಕ್ಕಿಂತ ಹೆಚ್ಚು ಮತ್ತು 500 ಕ್ಕಿಂತ ಕಡಿಮೆ ಅಥವಾ ಸಮಾನವಾಗಿರಬೇಕು",
+    "statusBar": "ಸ್ಥಿತಿ ಪಟ್ಟಿ",
+    "settings": "ಸೆಟ್ಟಿಂಗ್ಗಳು",
+    "show": "ತೋರಿಸಿ",
+    "showCategoryTitles": "ವರ್ಗ ಶೀರ್ಷಿಕೆಗಳನ್ನು ತೋರಿಸಿ",
+    "sort": "ವಿಂಗಡಿಸಿ",
+    "systemSettings": "ಸಿಸ್ಟಮ್ ಸೆಟ್ಟಿಂಗ್ಗಳು",
+    "textAboutDialog": "FLauncher ಒಂದು ಮುಕ್ತ-ಮೂಲ ಪರ್ಯಾಯ ಲಾಂಚರ್ ಆಗಿದೆ Android TV ಗಾಗಿ.\nಮೂಲ ಕೋಡ್ {repoUrl} ನಲ್ಲಿ ಲಭ್ಯವಿದೆ.\n\nಲೋಗೋ ಕೇಟಿ (@fureturoe) ಅವರಿಂದ, ವಿನ್ಯಾಸ @FXCostanzo ಅವರಿಂದ.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "ಈ ವರ್ಗ ಖಾಲಿಯಾಗಿದೆ.",
+    "time": "ಸಮಯ",
+    "titleStatusBarSettingsPage": "ಸ್ಥಿತಿ ಪಟ್ಟಿಯಲ್ಲಿ ಏನು ಪ್ರದರ್ಶಿಸಬೇಕೆಂದು ಆಯ್ಕೆಮಾಡಿ",
+    "tvApplications": "ಟಿವಿ ಅಪ್ಲಿಕೇಶನ್ಗಳು",
+    "type": "ಪ್ರಕಾರ",
+    "typeInTheDateFormat": "ದಿನಾಂಕ ಸ್ವರೂಪವನ್ನು ಟೈಪ್ ಮಾಡಿ",
+    "typeInTheHourFormat": "ಗಂಟೆ ಸ್ವರೂಪವನ್ನು ಟೈಪ್ ಮಾಡಿ",
+    "uninstall": "ಅನ್ಇನ್ಸ್ಟಾಲ್ ಮಾಡಿ",
+    "wallpaper": "ವಾಲ್ಪೇಪರ್",
+    "withEllipsisAddTo": "...ಗೆ ಸೇರಿಸಿ"
+}

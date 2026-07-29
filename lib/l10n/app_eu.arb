@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "Buruz FLauncher",
+    "addCategory": "Kategoria gehitu",
+    "addSection": "Atala gehitu",
+    "alphabetical": "Alfabetikoa",
+    "appCardHighlightAnimation": "App txartelaren nabarmentze animazioa",
+    "appInfo": "Aplikazioaren informazioa",
+    "appKeyClick": "Tekla sakatzean klik soinua",
+    "applications": "Aplikazioak",
+    "autoHideAppBar": "Egoera-barra automatikoki ezkutatu",
+    "backButtonAction": "Atzera botoiaren ekintza",
+    "category": "Kategoria",
+    "categories": "Kategoriak",
+    "columnCount": "Zutabe kopurua",
+    "date": "Data",
+    "dateAndTimeFormat": "Data eta ordu formatua",
+    "delete": "Ezabatu",
+    "dialogOptionBackButtonActionDoNothing": "Ez egin ezer",
+    "dialogOptionBackButtonActionShowScreensaver": "Pantaila-babeslea erakutsi",
+    "dialogOptionBackButtonActionShowClock": "Erlojua erakutsi",
+    "dialogTextNoFileExplorer": "Instalatu fitxategi-esploratzaile bat argazki bat hautatzeko.",
+    "dialogTitleBackButtonAction": "Aukeratu atzera botoiaren ekintza",
+    "disambiguateCategoryTitle": "{title} (Kategoria)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Formateatutako data: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Formateatutako ordua: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Gradientea",
+    "grid": "Sareta",
+    "height": "Altuera",
+    "hide": "Ezkutatu",
+    "hiddenApplications": "Ezkutuko aplikazioak",
+    "launcherSections": "Atalak",
+    "layout": "Diseinua",
+    "loading": "Kargatzen",
+    "manual": "Eskuz",
+    "modifySection": "Atala aldatu",
+    "mustNotBeEmpty": "Ezin da hutsik egon",
+    "name": "Izena",
+    "newSection": "Atal berria",
+    "noDateFormatSpecified": "Ez da data formatua zehaztu",
+    "noTimeFormatSpecified": "Ez da ordu formatua zehaztu",
+    "nonTvApplications": "Telebistakoak ez diren aplikazioak",
+    "open": "Ireki",
+    "orSelectFormatSpecifiers": "Edo hautatu formatu zehaztzaileak",
+    "picture": "Irudia",
+    "removeFrom": "Kendu {name}-tik",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Kategoria berrizendatu",
+    "reorder": "Berrordenatu",
+    "row": "Errenkada",
+    "rowHeight": "Errenkadaren altuera",
+    "save": "Gorde",
+    "spacer": "Tartekatzailea",
+    "spacerMaxHeightRequirement": "0 baino handiagoa eta 500 baino txikiagoa edo berdina izan behar da",
+    "statusBar": "Egoera-barra",
+    "settings": "Ezarpenak",
+    "show": "Erakutsi",
+    "showCategoryTitles": "Kategoria izenburuak erakutsi",
+    "sort": "Ordenatu",
+    "systemSettings": "Sistemako ezarpenak",
+    "textAboutDialog": "FLauncher Android TV-rentzako kode irekiko ordezko abiarazlea da.\nIturburu-kodea eskuragarri {repoUrl} helbidean.\n\nLogoa Katie-k (@fureturoe), diseinua @FXCostanzo-k.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Kategoria hau hutsik dago.",
+    "time": "Ordua",
+    "titleStatusBarSettingsPage": "Aukeratu egoera-barran zer erakutsi",
+    "tvApplications": "Telebistako aplikazioak",
+    "type": "Mota",
+    "typeInTheDateFormat": "Idatzi data formatua",
+    "typeInTheHourFormat": "Idatzi ordu formatua",
+    "uninstall": "Desinstalatu",
+    "wallpaper": "Horma-papera",
+    "withEllipsisAddTo": "Gehitu hona..."
+}

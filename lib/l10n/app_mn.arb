@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "FLauncher-ын тухай",
+    "addCategory": "Ангилал нэмэх",
+    "addSection": "Хэсэг нэмэх",
+    "alphabetical": "Цагаан толгойн дарааллаар",
+    "appCardHighlightAnimation": "Апп картын тодруулга хөдөлгөөн",
+    "appInfo": "Аппын мэдээлэл",
+    "appKeyClick": "Товч дарахад дуугарах",
+    "applications": "Аппууд",
+    "autoHideAppBar": "Статус барыг автоматаар нуух",
+    "backButtonAction": "Буцах товчны үйлдэл",
+    "category": "Ангилал",
+    "categories": "Ангилалууд",
+    "columnCount": "Баганы тоо",
+    "date": "Огноо",
+    "dateAndTimeFormat": "Огноо, цагийн формат",
+    "delete": "Устгах",
+    "dialogOptionBackButtonActionDoNothing": "Юу ч хийхгүй",
+    "dialogOptionBackButtonActionShowScreensaver": "Дэлгэц хамгаалагч харуулах",
+    "dialogOptionBackButtonActionShowClock": "Цаг харуулах",
+    "dialogTextNoFileExplorer": "Зураг сонгохын тулд файл хайгч суулгана уу.",
+    "dialogTitleBackButtonAction": "Буцах товчны үйлдлийг сонгох",
+    "disambiguateCategoryTitle": "{title} (Ангилал)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Форматлагдсан огноо: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Форматлагдсан цаг: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Градиент",
+    "grid": "Тор",
+    "height": "Өндөр",
+    "hide": "Нуух",
+    "hiddenApplications": "Нуугдсан аппууд",
+    "launcherSections": "Хэсгүүд",
+    "layout": "Байршил",
+    "loading": "Ачаалж байна",
+    "manual": "Гарын авлага",
+    "modifySection": "Хэсэг өөрчлөх",
+    "mustNotBeEmpty": "Хоосон байж болохгүй",
+    "name": "Нэр",
+    "newSection": "Шинэ хэсэг",
+    "noDateFormatSpecified": "Огнооны формат заагаагүй",
+    "noTimeFormatSpecified": "Цагийн формат заагаагүй",
+    "nonTvApplications": "ТВ-ийн бус аппууд",
+    "open": "Нээх",
+    "orSelectFormatSpecifiers": "Эсвэл формат тодорхойлогч сонгох",
+    "picture": "Зураг",
+    "removeFrom": "{name}-аас хасах",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Ангилалын нэрийг өөрчлөх",
+    "reorder": "Дахин эрэмбэлэх",
+    "row": "Мөр",
+    "rowHeight": "Мөрийн өндөр",
+    "save": "Хадгалах",
+    "spacer": "Зай тусгаарлагч",
+    "spacerMaxHeightRequirement": "0-ээс их, 500-аас бага буюу тэнцүү байх ёстой",
+    "statusBar": "Статус бар",
+    "settings": "Тохиргоо",
+    "show": "Харуулах",
+    "showCategoryTitles": "Ангилалын гарчиг харуулах",
+    "sort": "Эрэмбэлэх",
+    "systemSettings": "Системийн тохиргоо",
+    "textAboutDialog": "FLauncher нь Android TV-д зориулсан нээлттэй эхийн өөр лаунчер юм.\nЭх код {repoUrl} дээр байна.\n\nЛого: Кэти (@fureturoe), дизайн: @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Энэ ангилал хоосон байна.",
+    "time": "Цаг",
+    "titleStatusBarSettingsPage": "Статус барт юу харуулахаа сонгох",
+    "tvApplications": "ТВ аппууд",
+    "type": "Төрөл",
+    "typeInTheDateFormat": "Огнооны форматыг бичих",
+    "typeInTheHourFormat": "Цагийн форматыг бичих",
+    "uninstall": "Устгах",
+    "wallpaper": "Ханын зураг",
+    "withEllipsisAddTo": "Нэмэх..."
+}

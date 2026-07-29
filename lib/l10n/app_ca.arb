@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "Quant a FLauncher",
+    "addCategory": "Afegeix categoria",
+    "addSection": "Afegeix secció",
+    "alphabetical": "Alfabètic",
+    "appCardHighlightAnimation": "Animació de ressaltat de targeta d'aplicació",
+    "appInfo": "Informació de l'aplicació",
+    "appKeyClick": "So de clic en prémer tecla",
+    "applications": "Aplicacions",
+    "autoHideAppBar": "Amaga automàticament la barra d'estat",
+    "backButtonAction": "Acció del botó enrere",
+    "category": "Categoria",
+    "categories": "Categories",
+    "columnCount": "Nombre de columnes",
+    "date": "Data",
+    "dateAndTimeFormat": "Format de data i hora",
+    "delete": "Suprimeix",
+    "dialogOptionBackButtonActionDoNothing": "No facis res",
+    "dialogOptionBackButtonActionShowScreensaver": "Mostra el salvapantalles",
+    "dialogOptionBackButtonActionShowClock": "Mostra el rellotge",
+    "dialogTextNoFileExplorer": "Instal·leu un explorador de fitxers per triar una imatge.",
+    "dialogTitleBackButtonAction": "Tria l'acció del botó enrere",
+    "disambiguateCategoryTitle": "{title} (Categoria)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Data formatada: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Hora formatada: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Gradient",
+    "grid": "Graella",
+    "height": "Alçada",
+    "hide": "Amaga",
+    "hiddenApplications": "Aplicacions ocultes",
+    "launcherSections": "Seccions",
+    "layout": "Disseny",
+    "loading": "Carregant",
+    "manual": "Manual",
+    "modifySection": "Modifica la secció",
+    "mustNotBeEmpty": "No pot estar buit",
+    "name": "Nom",
+    "newSection": "Nova secció",
+    "noDateFormatSpecified": "No s'ha especificat cap format de data",
+    "noTimeFormatSpecified": "No s'ha especificat cap format d'hora",
+    "nonTvApplications": "Aplicacions no de TV",
+    "open": "Obre",
+    "orSelectFormatSpecifiers": "O selecciona especificadors de format",
+    "picture": "Imatge",
+    "removeFrom": "Elimina de {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Canvia el nom de la categoria",
+    "reorder": "Reordena",
+    "row": "Fila",
+    "rowHeight": "Alçada de la fila",
+    "save": "Desa",
+    "spacer": "Espaiador",
+    "spacerMaxHeightRequirement": "Ha de ser major que 0 i menor o igual a 500",
+    "statusBar": "Barra d'estat",
+    "settings": "Configuració",
+    "show": "Mostra",
+    "showCategoryTitles": "Mostra els títols de les categories",
+    "sort": "Ordena",
+    "systemSettings": "Configuració del sistema",
+    "textAboutDialog": "FLauncher és un llançador alternatiu de codi obert per a Android TV.\nCodi font disponible a {repoUrl}.\n\nLogotip de Katie (@fureturoe), disseny de @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Aquesta categoria és buida.",
+    "time": "Hora",
+    "titleStatusBarSettingsPage": "Tria què mostrar a la barra d'estat",
+    "tvApplications": "Aplicacions de TV",
+    "type": "Tipus",
+    "typeInTheDateFormat": "Escriu el format de data",
+    "typeInTheHourFormat": "Escriu el format d'hora",
+    "uninstall": "Desinstal·la",
+    "wallpaper": "Fons de pantalla",
+    "withEllipsisAddTo": "Afegeix a..."
+}

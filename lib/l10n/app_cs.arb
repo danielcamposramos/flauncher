@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "O FLauncher",
+    "addCategory": "Přidat kategorii",
+    "addSection": "Přidat sekci",
+    "alphabetical": "Abecední",
+    "appCardHighlightAnimation": "Animace zvýraznění karty aplikace",
+    "appInfo": "Informace o aplikaci",
+    "appKeyClick": "Zvuk kliknutí při stisku",
+    "applications": "Aplikace",
+    "autoHideAppBar": "Automaticky skrýt stavový řádek",
+    "backButtonAction": "Akce tlačítka Zpět",
+    "category": "Kategorie",
+    "categories": "Kategorie",
+    "columnCount": "Počet sloupců",
+    "date": "Datum",
+    "dateAndTimeFormat": "Formát data a času",
+    "delete": "Smazat",
+    "dialogOptionBackButtonActionDoNothing": "Nedělat nic",
+    "dialogOptionBackButtonActionShowScreensaver": "Zobrazit spořič obrazovky",
+    "dialogOptionBackButtonActionShowClock": "Zobrazit hodiny",
+    "dialogTextNoFileExplorer": "Pro výběr obrázku nainstalujte správce souborů.",
+    "dialogTitleBackButtonAction": "Zvolte akci tlačítka Zpět",
+    "disambiguateCategoryTitle": "{title} (Kategorie)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Formátované datum: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Formátovaný čas: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Přechod",
+    "grid": "Mřížka",
+    "height": "Výška",
+    "hide": "Skrýt",
+    "hiddenApplications": "Skryté aplikace",
+    "launcherSections": "Sekce",
+    "layout": "Rozvržení",
+    "loading": "Načítání",
+    "manual": "Ručně",
+    "modifySection": "Upravit sekci",
+    "mustNotBeEmpty": "Nesmí být prázdné",
+    "name": "Název",
+    "newSection": "Nová sekce",
+    "noDateFormatSpecified": "Není zadán formát data",
+    "noTimeFormatSpecified": "Není zadán formát času",
+    "nonTvApplications": "Aplikace mimo TV",
+    "open": "Otevřít",
+    "orSelectFormatSpecifiers": "Nebo vyberte specifikátory formátu",
+    "picture": "Obrázek",
+    "removeFrom": "Odebrat z {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Přejmenovat kategorii",
+    "reorder": "Přeuspořádat",
+    "row": "Řádek",
+    "rowHeight": "Výška řádku",
+    "save": "Uložit",
+    "spacer": "Oddělovač",
+    "spacerMaxHeightRequirement": "Musí být větší než 0 a menší nebo rovno 500",
+    "statusBar": "Stavový řádek",
+    "settings": "Nastavení",
+    "show": "Zobrazit",
+    "showCategoryTitles": "Zobrazit názvy kategorií",
+    "sort": "Seřadit",
+    "systemSettings": "Systémová nastavení",
+    "textAboutDialog": "FLauncher je open-source alternativní spouštěč pro Android TV.\nZdrojový kód k dispozici na {repoUrl}.\n\nLogo od Katie (@fureturoe), design od @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Tato kategorie je prázdná.",
+    "time": "Čas",
+    "titleStatusBarSettingsPage": "Zvolte, co zobrazit ve stavovém řádku",
+    "tvApplications": "TV aplikace",
+    "type": "Typ",
+    "typeInTheDateFormat": "Zadejte formát data",
+    "typeInTheHourFormat": "Zadejte formát hodin",
+    "uninstall": "Odinstalovat",
+    "wallpaper": "Tapeta",
+    "withEllipsisAddTo": "Přidat do..."
+}

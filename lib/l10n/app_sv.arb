@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "Om FLauncher",
+    "addCategory": "Lägg till kategori",
+    "addSection": "Lägg till sektion",
+    "alphabetical": "Alfabetisk",
+    "appCardHighlightAnimation": "Animering för appkort",
+    "appInfo": "Appinfo",
+    "appKeyClick": "Klickljud vid knapptryck",
+    "applications": "Appar",
+    "autoHideAppBar": "Dölj statusfält automatiskt",
+    "backButtonAction": "Återgå-knappens funktion",
+    "category": "Kategori",
+    "categories": "Kategorier",
+    "columnCount": "Antal kolumner",
+    "date": "Datum",
+    "dateAndTimeFormat": "Datum- och tidsformat",
+    "delete": "Ta bort",
+    "dialogOptionBackButtonActionDoNothing": "Gör inget",
+    "dialogOptionBackButtonActionShowScreensaver": "Visa skärmsläckare",
+    "dialogOptionBackButtonActionShowClock": "Visa klocka",
+    "dialogTextNoFileExplorer": "Installera en filhanterare för att välja en bild.",
+    "dialogTitleBackButtonAction": "Välj återgå-knappens funktion",
+    "disambiguateCategoryTitle": "{title} (Kategori)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Formaterat datum: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Formaterad tid: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Gradient",
+    "grid": "Rutnät",
+    "height": "Höjd",
+    "hide": "Dölj",
+    "hiddenApplications": "Dolda appar",
+    "launcherSections": "Sektioner",
+    "layout": "Layout",
+    "loading": "Laddar",
+    "manual": "Manuell",
+    "modifySection": "Ändra sektion",
+    "mustNotBeEmpty": "Får inte vara tomt",
+    "name": "Namn",
+    "newSection": "Ny sektion",
+    "noDateFormatSpecified": "Inget datumformat angivet",
+    "noTimeFormatSpecified": "Inget tidsformat angivet",
+    "nonTvApplications": "Icke-TV-appar",
+    "open": "Öppna",
+    "orSelectFormatSpecifiers": "Eller välj formatangivelser",
+    "picture": "Bild",
+    "removeFrom": "Ta bort från {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Byt namn på kategori",
+    "reorder": "Ändra ordning",
+    "row": "Rad",
+    "rowHeight": "Radhöjd",
+    "save": "Spara",
+    "spacer": "Mellanrum",
+    "spacerMaxHeightRequirement": "Måste vara större än 0 och mindre än eller lika med 500",
+    "statusBar": "Statusfält",
+    "settings": "Inställningar",
+    "show": "Visa",
+    "showCategoryTitles": "Visa kategorititlar",
+    "sort": "Sortera",
+    "systemSettings": "Systeminställningar",
+    "textAboutDialog": "FLauncher är en öppen källkods-alternativstartare för Android TV.\nKällkod tillgänglig på {repoUrl}.\n\nLogotyp av Katie (@fureturoe), design av @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Denna kategori är tom.",
+    "time": "Tid",
+    "titleStatusBarSettingsPage": "Välj vad som ska visas i statusfältet",
+    "tvApplications": "TV-appar",
+    "type": "Typ",
+    "typeInTheDateFormat": "Skriv in datumformatet",
+    "typeInTheHourFormat": "Skriv in timformatet",
+    "uninstall": "Avinstallera",
+    "wallpaper": "Bakgrund",
+    "withEllipsisAddTo": "Lägg till..."
+}

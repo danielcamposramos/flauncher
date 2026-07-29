@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "FLauncher ਬਾਰੇ",
+    "addCategory": "ਸ਼੍ਰੇਣੀ ਸ਼ਾਮਲ ਕਰੋ",
+    "addSection": "ਭਾਗ ਸ਼ਾਮਲ ਕਰੋ",
+    "alphabetical": "ਵਰਣਮਾਲਾ ਅਨੁਸਾਰ",
+    "appCardHighlightAnimation": "ਐਪ ਕਾਰਡ ਹਾਈਲਾਈਟ ਐਨੀਮੇਸ਼ਨ",
+    "appInfo": "ਐਪਲੀਕੇਸ਼ਨ ਜਾਣਕਾਰੀ",
+    "appKeyClick": "ਕੁੰਜੀ ਦਬਾਉਣ 'ਤੇ ਕਲਿੱਕ ਆਵਾਜ਼",
+    "applications": "ਐਪਲੀਕੇਸ਼ਨਾਂ",
+    "autoHideAppBar": "ਸਥਿਤੀ ਬਾਰ ਨੂੰ ਆਪਣੇ-ਆਪ ਲੁਕਾਓ",
+    "backButtonAction": "ਵਾਪਸ ਬਟਨ ਕਾਰਵਾਈ",
+    "category": "ਸ਼੍ਰੇਣੀ",
+    "categories": "ਸ਼੍ਰੇਣੀਆਂ",
+    "columnCount": "ਕਾਲਮ ਗਿਣਤੀ",
+    "date": "ਮਿਤੀ",
+    "dateAndTimeFormat": "ਮਿਤੀ ਅਤੇ ਸਮਾਂ ਫਾਰਮੈਟ",
+    "delete": "ਮਿਟਾਓ",
+    "dialogOptionBackButtonActionDoNothing": "ਕੁਝ ਨਾ ਕਰੋ",
+    "dialogOptionBackButtonActionShowScreensaver": "ਸਕਰੀਨਸੇਵਰ ਦਿਖਾਓ",
+    "dialogOptionBackButtonActionShowClock": "ਘੜੀ ਦਿਖਾਓ",
+    "dialogTextNoFileExplorer": "ਕਿਰਪਾ ਕਰਕੇ ਇੱਕ ਫ਼ਾਈਲ ਐਕਸਪਲੋਰਰ ਸਥਾਪਿਤ ਕਰੋ ਤਾਂ ਜੋ ਤੁਸੀਂ ਇੱਕ ਤਸਵੀਰ ਚੁਣ ਸਕੋ।",
+    "dialogTitleBackButtonAction": "ਵਾਪਸ ਬਟਨ ਕਾਰਵਾਈ ਚੁਣੋ",
+    "disambiguateCategoryTitle": "{title} (ਸ਼੍ਰੇਣੀ)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "ਫਾਰਮੈਟ ਕੀਤੀ ਮਿਤੀ: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "ਫਾਰਮੈਟ ਕੀਤਾ ਸਮਾਂ: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "ਗਰੇਡੀਐਂਟ",
+    "grid": "ਗਰਿੱਡ",
+    "height": "ਉਚਾਈ",
+    "hide": "ਲੁਕਾਓ",
+    "hiddenApplications": "ਲੁਕੀਆਂ ਹੋਈਆਂ ਐਪਲੀਕੇਸ਼ਨਾਂ",
+    "launcherSections": "ਭਾਗ",
+    "layout": "ਲੇਆਉਟ",
+    "loading": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ",
+    "manual": "ਮੈਨੁਅਲ",
+    "modifySection": "ਭਾਗ ਸੋਧੋ",
+    "mustNotBeEmpty": "ਖਾਲੀ ਨਹੀਂ ਹੋਣਾ ਚਾਹੀਦਾ",
+    "name": "ਨਾਮ",
+    "newSection": "ਨਵਾਂ ਭਾਗ",
+    "noDateFormatSpecified": "ਕੋਈ ਮਿਤੀ ਫਾਰਮੈਟ ਨਿਰਧਾਰਤ ਨਹੀਂ",
+    "noTimeFormatSpecified": "ਕੋਈ ਸਮਾਂ ਫਾਰਮੈਟ ਨਿਰਧਾਰਤ ਨਹੀਂ",
+    "nonTvApplications": "ਗੈਰ-ਟੀਵੀ ਐਪਲੀਕੇਸ਼ਨਾਂ",
+    "open": "ਖੋਲ੍ਹੋ",
+    "orSelectFormatSpecifiers": "ਜਾਂ ਫਾਰਮੈਟ ਨਿਰਧਾਰਕ ਚੁਣੋ",
+    "picture": "ਤਸਵੀਰ",
+    "removeFrom": "{name} ਤੋਂ ਹਟਾਓ",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "ਸ਼੍ਰੇਣੀ ਦਾ ਨਾਮ ਬਦਲੋ",
+    "reorder": "ਮੁੜ-ਕ੍ਰਮਬੱਧ ਕਰੋ",
+    "row": "ਕਤਾਰ",
+    "rowHeight": "ਕਤਾਰ ਦੀ ਉਚਾਈ",
+    "save": "ਸੁਰੱਖਿਅਤ ਕਰੋ",
+    "spacer": "ਸਪੇਸਰ",
+    "spacerMaxHeightRequirement": "0 ਤੋਂ ਵੱਧ ਅਤੇ 500 ਤੋਂ ਘੱਟ ਜਾਂ ਬਰਾਬਰ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ",
+    "statusBar": "ਸਥਿਤੀ ਬਾਰ",
+    "settings": "ਸੈਟਿੰਗਾਂ",
+    "show": "ਦਿਖਾਓ",
+    "showCategoryTitles": "ਸ਼੍ਰੇਣੀ ਸਿਰਲੇਖ ਦਿਖਾਓ",
+    "sort": "ਕ੍ਰਮਬੱਧ ਕਰੋ",
+    "systemSettings": "ਸਿਸਟਮ ਸੈਟਿੰਗਾਂ",
+    "textAboutDialog": "FLauncher Android TV ਲਈ ਇੱਕ ਓਪਨ-ਸੋਰਸ ਵਿਕਲਪਿਕ ਲਾਂਚਰ ਹੈ।\nਸਰੋਤ ਕੋਡ {repoUrl} 'ਤੇ ਉਪਲਬਧ ਹੈ।\n\nKatie (@fureturoe) ਦੁਆਰਾ ਲੋਗੋ, @FXCostanzo ਦੁਆਰਾ ਡਿਜ਼ਾਈਨ।",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "ਇਹ ਸ਼੍ਰੇਣੀ ਖਾਲੀ ਹੈ।",
+    "time": "ਸਮਾਂ",
+    "titleStatusBarSettingsPage": "ਸਥਿਤੀ ਬਾਰ ਵਿੱਚ ਕੀ ਦਿਖਾਉਣਾ ਹੈ ਚੁਣੋ",
+    "tvApplications": "ਟੀਵੀ ਐਪਲੀਕੇਸ਼ਨਾਂ",
+    "type": "ਕਿਸਮ",
+    "typeInTheDateFormat": "ਮਿਤੀ ਫਾਰਮੈਟ ਵਿੱਚ ਟਾਈਪ ਕਰੋ",
+    "typeInTheHourFormat": "ਘੰਟਾ ਫਾਰਮੈਟ ਵਿੱਚ ਟਾਈਪ ਕਰੋ",
+    "uninstall": "ਅਣਇੰਸਟੌਲ ਕਰੋ",
+    "wallpaper": "ਵਾਲਪੇਪਰ",
+    "withEllipsisAddTo": "... ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ"
+}

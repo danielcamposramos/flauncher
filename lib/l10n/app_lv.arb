@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "Par FLauncher",
+    "addCategory": "Pievienot kategoriju",
+    "addSection": "Pievienot sadaļu",
+    "alphabetical": "Alfabētiski",
+    "appCardHighlightAnimation": "Lietotnes kartītes izcelšanas animācija",
+    "appInfo": "Lietotnes informācija",
+    "appKeyClick": "Klikšķa skaņa, nospiežot taustiņu",
+    "applications": "Lietotnes",
+    "autoHideAppBar": "Automātiski paslēpt statusa joslu",
+    "backButtonAction": "Atpakaļ pogas darbība",
+    "category": "Kategorija",
+    "categories": "Kategorijas",
+    "columnCount": "Kolonnu skaits",
+    "date": "Datums",
+    "dateAndTimeFormat": "Datuma un laika formāts",
+    "delete": "Dzēst",
+    "dialogOptionBackButtonActionDoNothing": "Nedarīt neko",
+    "dialogOptionBackButtonActionShowScreensaver": "Rādīt ekrānsaudzētāju",
+    "dialogOptionBackButtonActionShowClock": "Rādīt pulksteni",
+    "dialogTextNoFileExplorer": "Lūdzu, instalējiet failu pārlūku, lai izvēlētos attēlu.",
+    "dialogTitleBackButtonAction": "Izvēlieties atpakaļ pogas darbību",
+    "disambiguateCategoryTitle": "{title} (Kategorija)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Formatēts datums: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Formatēts laiks: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Gradients",
+    "grid": "Režģis",
+    "height": "Augstums",
+    "hide": "Paslēpt",
+    "hiddenApplications": "Paslēptās lietotnes",
+    "launcherSections": "Sadaļas",
+    "layout": "Izkārtojums",
+    "loading": "Ielādē",
+    "manual": "Manuāli",
+    "modifySection": "Modificēt sadaļu",
+    "mustNotBeEmpty": "Nedrīkst būt tukšs",
+    "name": "Nosaukums",
+    "newSection": "Jauna sadaļa",
+    "noDateFormatSpecified": "Nav norādīts datuma formāts",
+    "noTimeFormatSpecified": "Nav norādīts laika formāts",
+    "nonTvApplications": "Ne-TV lietotnes",
+    "open": "Atvērt",
+    "orSelectFormatSpecifiers": "Vai izvēlieties formāta norādītājus",
+    "picture": "Attēls",
+    "removeFrom": "Noņemt no {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Pārsaukt kategoriju",
+    "reorder": "Pārkārtot",
+    "row": "Rinda",
+    "rowHeight": "Rindas augstums",
+    "save": "Saglabāt",
+    "spacer": "Atstarpe",
+    "spacerMaxHeightRequirement": "Jābūt lielākam par 0 un mazākam vai vienādam ar 500",
+    "statusBar": "Statusa josla",
+    "settings": "Iestatījumi",
+    "show": "Rādīt",
+    "showCategoryTitles": "Rādīt kategoriju virsrakstus",
+    "sort": "Kārtot",
+    "systemSettings": "Sistēmas iestatījumi",
+    "textAboutDialog": "FLauncher ir atvērtā pirmkoda alternatīva palaidējs Android TV.\nPirmkods pieejams vietnē {repoUrl}.\n\nLogotips: Katie (@fureturoe), dizains: @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Šī kategorija ir tukša.",
+    "time": "Laiks",
+    "titleStatusBarSettingsPage": "Izvēlieties, ko rādīt statusa joslā",
+    "tvApplications": "TV lietotnes",
+    "type": "Tips",
+    "typeInTheDateFormat": "Ierakstiet datuma formātu",
+    "typeInTheHourFormat": "Ierakstiet stundu formātu",
+    "uninstall": "Atinstalēt",
+    "wallpaper": "Fons",
+    "withEllipsisAddTo": "Pievienot..."
+}

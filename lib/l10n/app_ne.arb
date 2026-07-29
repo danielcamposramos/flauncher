@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "FLauncher बारे",
+    "addCategory": "श्रेणी थप्नुहोस्",
+    "addSection": "खण्ड थप्नुहोस्",
+    "alphabetical": "वर्णमाला अनुसार",
+    "appCardHighlightAnimation": "एप कार्ड हाइलाइट एनिमेसन",
+    "appInfo": "एप जानकारी",
+    "appKeyClick": "कुञ्जी थिच्दा क्लिक आवाज",
+    "applications": "एपहरू",
+    "autoHideAppBar": "स्वचालित रूपमा स्टेटस बार लुकाउनुहोस्",
+    "backButtonAction": "पछाडि बटन कार्य",
+    "category": "श्रेणी",
+    "categories": "श्रेणीहरू",
+    "columnCount": "स्तम्भ गणना",
+    "date": "मिति",
+    "dateAndTimeFormat": "मिति र समय ढाँचा",
+    "delete": "मेटाउनुहोस्",
+    "dialogOptionBackButtonActionDoNothing": "केही नगर्नुहोस्",
+    "dialogOptionBackButtonActionShowScreensaver": "स्क्रिनसेभर देखाउनुहोस्",
+    "dialogOptionBackButtonActionShowClock": "घडी देखाउनुहोस्",
+    "dialogTextNoFileExplorer": "कृपया तस्वीर छान्नको लागि फाइल एक्सप्लोरर स्थापना गर्नुहोस्।",
+    "dialogTitleBackButtonAction": "पछाडि बटन कार्य छान्नुहोस्",
+    "disambiguateCategoryTitle": "{title} (श्रेणी)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "ढाँचा गरिएको मिति: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "ढाँचा गरिएको समय: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "ग्रेडियन्ट",
+    "grid": "ग्रिड",
+    "height": "उचाइ",
+    "hide": "लुकाउनुहोस्",
+    "hiddenApplications": "लुकाइएका एपहरू",
+    "launcherSections": "खण्डहरू",
+    "layout": "लेआउट",
+    "loading": "लोड हुँदै",
+    "manual": "म्यानुअल",
+    "modifySection": "खण्ड परिमार्जन गर्नुहोस्",
+    "mustNotBeEmpty": "खाली हुनु हुँदैन",
+    "name": "नाम",
+    "newSection": "नयाँ खण्ड",
+    "noDateFormatSpecified": "कुनै मिति ढाँचा निर्दिष्ट गरिएको छैन",
+    "noTimeFormatSpecified": "कुनै समय ढाँचा निर्दिष्ट गरिएको छैन",
+    "nonTvApplications": "गैर-टिभी एपहरू",
+    "open": "खोल्नुहोस्",
+    "orSelectFormatSpecifiers": "वा ढाँचा निर्दिष्टकर्ता चयन गर्नुहोस्",
+    "picture": "तस्वीर",
+    "removeFrom": "{name} बाट हटाउनुहोस्",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "श्रेणी पुन: नामाकरण गर्नुहोस्",
+    "reorder": "पुन: क्रमबद्ध गर्नुहोस्",
+    "row": "पङ्क्ति",
+    "rowHeight": "पङ्क्ति उचाइ",
+    "save": "सुरक्षित गर्नुहोस्",
+    "spacer": "स्पेसर",
+    "spacerMaxHeightRequirement": "० भन्दा ठूलो र ५०० भन्दा कम वा बराबर हुनुपर्छ",
+    "statusBar": "स्टेटस बार",
+    "settings": "सेटिङहरू",
+    "show": "देखाउनुहोस्",
+    "showCategoryTitles": "श्रेणी शीर्षकहरू देखाउनुहोस्",
+    "sort": "क्रमबद्ध गर्नुहोस्",
+    "systemSettings": "प्रणाली सेटिङहरू",
+    "textAboutDialog": "FLauncher Android TV को लागि खुला स्रोत वैकल्पिक लन्चर हो।\nस्रोत कोड {repoUrl} मा उपलब्ध छ।\n\nलोगो केटी (@fureturoe) द्वारा, डिजाइन @FXCostanzo द्वारा।",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "यो श्रेणी खाली छ।",
+    "time": "समय",
+    "titleStatusBarSettingsPage": "स्टेटस बारमा के देखाउने छान्नुहोस्",
+    "tvApplications": "टिभी एपहरू",
+    "type": "प्रकार",
+    "typeInTheDateFormat": "मिति ढाँचा टाइप गर्नुहोस्",
+    "typeInTheHourFormat": "घण्टा ढाँचा टाइप गर्नुहोस्",
+    "uninstall": "स्थापना रद्द गर्नुहोस्",
+    "wallpaper": "वालपेपर",
+    "withEllipsisAddTo": "मा थप्नुहोस्..."
+}

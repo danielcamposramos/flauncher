@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "FLauncher-നെ കുറിച്ച്",
+    "addCategory": "വിഭാഗം ചേർക്കുക",
+    "addSection": "സെക്ഷൻ ചേർക്കുക",
+    "alphabetical": "അക്ഷരമാലാക്രമം",
+    "appCardHighlightAnimation": "ആപ്പ് കാർഡ് ഹൈലൈറ്റ് ആനിമേഷൻ",
+    "appInfo": "ആപ്ലിക്കേഷൻ വിവരം",
+    "appKeyClick": "കീ അമർത്തുമ്പോൾ ക്ലിക്ക് ശബ്ദം",
+    "applications": "ആപ്ലിക്കേഷനുകൾ",
+    "autoHideAppBar": "സ്റ്റാറ്റസ് ബാർ സ്വയം മറയ്ക്കുക",
+    "backButtonAction": "ബാക്ക് ബട്ടൺ പ്രവർത്തനം",
+    "category": "വിഭാഗം",
+    "categories": "വിഭാഗങ്ങൾ",
+    "columnCount": "നിരകളുടെ എണ്ണം",
+    "date": "തീയതി",
+    "dateAndTimeFormat": "തീയതിയും സമയ ഫോർമാറ്റും",
+    "delete": "ഇല്ലാതാക്കുക",
+    "dialogOptionBackButtonActionDoNothing": "ഒന്നും ചെയ്യരുത്",
+    "dialogOptionBackButtonActionShowScreensaver": "സ്ക്രീൻസേവർ കാണിക്കുക",
+    "dialogOptionBackButtonActionShowClock": "ക്ലോക്ക് കാണിക്കുക",
+    "dialogTextNoFileExplorer": "ചിത്രം തിരഞ്ഞെടുക്കാൻ ദയവായി ഒരു ഫയൽ എക്സ്പ്ലോറർ ഇൻസ്റ്റാൾ ചെയ്യുക.",
+    "dialogTitleBackButtonAction": "ബാക്ക് ബട്ടൺ പ്രവർത്തനം തിരഞ്ഞെടുക്കുക",
+    "disambiguateCategoryTitle": "{title} (വിഭാഗം)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "ഫോർമാറ്റ് ചെയ്ത തീയതി: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "ഫോർമാറ്റ് ചെയ്ത സമയം: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "ഗ്രേഡിയന്റ്",
+    "grid": "ഗ്രിഡ്",
+    "height": "ഉയരം",
+    "hide": "മറയ്ക്കുക",
+    "hiddenApplications": "മറഞ്ഞിരിക്കുന്ന ആപ്ലിക്കേഷനുകൾ",
+    "launcherSections": "സെക്ഷനുകൾ",
+    "layout": "ലേഔട്ട്",
+    "loading": "ലോഡ് ചെയ്യുന്നു",
+    "manual": "മാനുവൽ",
+    "modifySection": "സെക്ഷൻ പരിഷ്കരിക്കുക",
+    "mustNotBeEmpty": "ശൂന്യമായിരിക്കരുത്",
+    "name": "പേര്",
+    "newSection": "പുതിയ സെക്ഷൻ",
+    "noDateFormatSpecified": "തീയതി ഫോർമാറ്റ് വ്യക്തമാക്കിയിട്ടില്ല",
+    "noTimeFormatSpecified": "സമയ ഫോർമാറ്റ് വ്യക്തമാക്കിയിട്ടില്ല",
+    "nonTvApplications": "ടിവി ഇതര ആപ്ലിക്കേഷനുകൾ",
+    "open": "തുറക്കുക",
+    "orSelectFormatSpecifiers": "അല്ലെങ്കിൽ ഫോർമാറ്റ് സ്പെസിഫയറുകൾ തിരഞ്ഞെടുക്കുക",
+    "picture": "ചിത്രം",
+    "removeFrom": "{name}-ൽ നിന്ന് നീക്കം ചെയ്യുക",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "വിഭാഗത്തിന്റെ പേര് മാറ്റുക",
+    "reorder": "പുനഃക്രമീകരിക്കുക",
+    "row": "വരി",
+    "rowHeight": "വരി ഉയരം",
+    "save": "സംരക്ഷിക്കുക",
+    "spacer": "സ്പെയ്സർ",
+    "spacerMaxHeightRequirement": "0-നേക്കാൾ വലുതും 500-നേക്കാൾ കുറവോ തുല്യമോ ആയിരിക്കണം",
+    "statusBar": "സ്റ്റാറ്റസ് ബാർ",
+    "settings": "ക്രമീകരണങ്ങൾ",
+    "show": "കാണിക്കുക",
+    "showCategoryTitles": "വിഭാഗ ശീർഷകങ്ങൾ കാണിക്കുക",
+    "sort": "ക്രമീകരിക്കുക",
+    "systemSettings": "സിസ്റ്റം ക്രമീകരണങ്ങൾ",
+    "textAboutDialog": "FLauncher എന്നത് Android TV-നുള്ള ഒരു ഓപ്പൺ സോഴ്സ് ബദൽ ലോഞ്ചറാണ്.\nസോഴ്സ് കോഡ് {repoUrl}-ൽ ലഭ്യമാണ്.\n\nലോഗോ: കേറ്റി (@fureturoe), ഡിസൈൻ: @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "ഈ വിഭാഗം ശൂന്യമാണ്.",
+    "time": "സമയം",
+    "titleStatusBarSettingsPage": "സ്റ്റാറ്റസ് ബാറിൽ എന്ത് പ്രദർശിപ്പിക്കണമെന്ന് തിരഞ്ഞെടുക്കുക",
+    "tvApplications": "ടിവി ആപ്ലിക്കേഷനുകൾ",
+    "type": "തരം",
+    "typeInTheDateFormat": "തീയതി ഫോർമാറ്റ് ടൈപ്പ് ചെയ്യുക",
+    "typeInTheHourFormat": "മണിക്കൂർ ഫോർമാറ്റ് ടൈപ്പ് ചെയ്യുക",
+    "uninstall": "അൺഇൻസ്റ്റാൾ ചെയ്യുക",
+    "wallpaper": "വാൾപേപ്പർ",
+    "withEllipsisAddTo": "ഇതിലേക്ക് ചേർക്കുക..."
+}

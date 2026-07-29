@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "Mayelana neFLauncher",
+    "addCategory": "Faka isigaba",
+    "addSection": "Faka ingxenye",
+    "alphabetical": "Ngokwezinhlamvu",
+    "appCardHighlightAnimation": "Ukugqwayiza kwekhadi le-app",
+    "appInfo": "Imininingwane yohlelo",
+    "appKeyClick": "Umsindo wokuchofoza okhiye",
+    "applications": "Izinhlelo",
+    "autoHideAppBar": "Fihla ibha yesimo ngokuzenzakalelayo",
+    "backButtonAction": "Isenzo senkinobho yokubuyela emuva",
+    "category": "Isigaba",
+    "categories": "Izigaba",
+    "columnCount": "Inani lamakholomu",
+    "date": "Usuku",
+    "dateAndTimeFormat": "Ifomethi yosuku nesikhathi",
+    "delete": "Susa",
+    "dialogOptionBackButtonActionDoNothing": "Ungenzi lutho",
+    "dialogOptionBackButtonActionShowScreensaver": "Bonisa i-screensaver",
+    "dialogOptionBackButtonActionShowClock": "Bonisa iwashi",
+    "dialogTextNoFileExplorer": "Sicela ufake isiphequluli sefayela ukuze ukwazi ukukhetha isithombe.",
+    "dialogTitleBackButtonAction": "Khetha isenzo senkinobho yokubuyela emuva",
+    "disambiguateCategoryTitle": "{title} (Isigaba)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Usuku olufomethiwe: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Isikhathi esifomethiwe: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "I-gradient",
+    "grid": "Igridi",
+    "height": "Ubude",
+    "hide": "Fihla",
+    "hiddenApplications": "Izinhlelo ezifihliwe",
+    "launcherSections": "Izingxenye",
+    "layout": "Isakhiwo",
+    "loading": "Iyalayisha",
+    "manual": "Okwenziwa ngesandla",
+    "modifySection": "Guqula ingxenye",
+    "mustNotBeEmpty": "Akumele kube kungenalutho",
+    "name": "Igama",
+    "newSection": "Ingxenye entsha",
+    "noDateFormatSpecified": "Akukho ifomethi yosuku ecacisiwe",
+    "noTimeFormatSpecified": "Akukho ifomethi yesikhathi ecacisiwe",
+    "nonTvApplications": "Izinhlelo ezingezona eze-TV",
+    "open": "Vula",
+    "orSelectFormatSpecifiers": "Noma khetha izicacisi zefomethi",
+    "picture": "Isithombe",
+    "removeFrom": "Susa ku-{name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Qamba kabusha isigaba",
+    "reorder": "Hlela kabusha",
+    "row": "Umugqa",
+    "rowHeight": "Ubude bomugqa",
+    "save": "Londoloza",
+    "spacer": "Isikhala",
+    "spacerMaxHeightRequirement": "Kumele kube kukhulu kuno-0 futhi kuncane noma kulingane no-500",
+    "statusBar": "Ibha yesimo",
+    "settings": "Izilungiselelo",
+    "show": "Bonisa",
+    "showCategoryTitles": "Bonisa izihloko zezigaba",
+    "sort": "Hlunga",
+    "systemSettings": "Izilungiselelo zesistimu",
+    "textAboutDialog": "FLauncher iyi-launcher evulekile ehlukile yeAndroid TV.\nIkhodi yomthombo itholakala ku{repoUrl}.\n\nIlogo nguKatie (@fureturoe), umklamo ngu@FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Lesi sigaba singenalutho.",
+    "time": "Isikhathi",
+    "titleStatusBarSettingsPage": "Khetha okufanele kuboniswe ebheni yesimo",
+    "tvApplications": "Izinhlelo ze-TV",
+    "type": "Uhlobo",
+    "typeInTheDateFormat": "Faka ifomethi yosuku",
+    "typeInTheHourFormat": "Faka ifomethi yehora",
+    "uninstall": "Khipha",
+    "wallpaper": "I-wallpaper",
+    "withEllipsisAddTo": "Faka ku..."
+}

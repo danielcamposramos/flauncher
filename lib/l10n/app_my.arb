@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "FLauncher အကြောင်း",
+    "addCategory": "အမျိုးအစားထည့်ရန်",
+    "addSection": "ကဏ္ဍထည့်ရန်",
+    "alphabetical": "အက္ခရာစဉ်",
+    "appCardHighlightAnimation": "အက်ပ်ကတ် မီးမောင်းထိုးသည့် လှုပ်ရှားမှု",
+    "appInfo": "အက်ပ်အချက်အလက်",
+    "appKeyClick": "ခလုတ်နှိပ်သည့်အခါ အသံမြည်စေရန်",
+    "applications": "အက်ပ်များ",
+    "autoHideAppBar": "အခြေအနေပြဘား အလိုအလျောက် ဝှက်မည်",
+    "backButtonAction": "နောက်ပြန်ခလုတ် လုပ်ဆောင်ချက်",
+    "category": "အမျိုးအစား",
+    "categories": "အမျိုးအစားများ",
+    "columnCount": "ကော်လံအရေအတွက်",
+    "date": "ရက်စွဲ",
+    "dateAndTimeFormat": "ရက်စွဲနှင့် အချိန်ပုံစံ",
+    "delete": "ဖျက်ရန်",
+    "dialogOptionBackButtonActionDoNothing": "ဘာမှမလုပ်ပါနှင့်",
+    "dialogOptionBackButtonActionShowScreensaver": "မျက်နှာပြင်ထိန်းသိမ်းရေးကို ပြသရန်",
+    "dialogOptionBackButtonActionShowClock": "နာရီပြသရန်",
+    "dialogTextNoFileExplorer": "ဓာတ်ပုံတစ်ပုံရွေးချယ်ရန် ဖိုင်ရှာဖွေသူကို ထည့်သွင်းပါ။",
+    "dialogTitleBackButtonAction": "နောက်ပြန်ခလုတ် လုပ်ဆောင်ချက်ကို ရွေးချယ်ပါ",
+    "disambiguateCategoryTitle": "{title} (အမျိုးအစား)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "ပုံစံချထားသော ရက်စွဲ: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "ပုံစံချထားသော အချိန်: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "ဂရေဒီယင့်",
+    "grid": "ကွက်သား",
+    "height": "အမြင့်",
+    "hide": "ဖျောက်ရန်",
+    "hiddenApplications": "ဖျောက်ထားသော အက်ပ်များ",
+    "launcherSections": "ကဏ္ဍများ",
+    "layout": "အပြင်အဆင်",
+    "loading": "ဝန်ဆွဲနေသည်",
+    "manual": "ကိုယ်တိုင်",
+    "modifySection": "ကဏ္ဍကို ပြင်ဆင်ရန်",
+    "mustNotBeEmpty": "ဗလာမဖြစ်ရပါ",
+    "name": "အမည်",
+    "newSection": "ကဏ္ဍအသစ်",
+    "noDateFormatSpecified": "ရက်စွဲပုံစံ သတ်မှတ်ထားခြင်းမရှိပါ",
+    "noTimeFormatSpecified": "အချိန်ပုံစံ သတ်မှတ်ထားခြင်းမရှိပါ",
+    "nonTvApplications": "TV မဟုတ်သော အက်ပ်များ",
+    "open": "ဖွင့်ရန်",
+    "orSelectFormatSpecifiers": "သို့မဟုတ် ပုံစံသတ်မှတ်ချက်များကို ရွေးချယ်ပါ",
+    "picture": "ဓာတ်ပုံ",
+    "removeFrom": "{name} မှ ဖယ်ရှားရန်",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "အမျိုးအစားကို အမည်ပြောင်းရန်",
+    "reorder": "ပြန်စီရန်",
+    "row": "အတန်း",
+    "rowHeight": "အတန်းအမြင့်",
+    "save": "သိမ်းရန်",
+    "spacer": "နေရာလွတ်",
+    "spacerMaxHeightRequirement": "0 ထက်ကြီးပြီး 500 ထက်မပိုရပါ",
+    "statusBar": "အခြေအနေပြဘား",
+    "settings": "ဆက်တင်များ",
+    "show": "ပြသရန်",
+    "showCategoryTitles": "အမျိုးအစားခေါင်းစဉ်များ ပြသရန်",
+    "sort": "စီရန်",
+    "systemSettings": "စနစ်ဆက်တင်များ",
+    "textAboutDialog": "FLauncher သည် Android TV အတွက် open-source အခြားရွေးချယ်စရာ launcher တစ်ခုဖြစ်သည်။\nအရင်းအမြစ်ကုဒ်ကို {repoUrl} တွင် ရရှိနိုင်ပါသည်။\n\nလိုဂိုကို Katie (@fureturoe) မှ ပြုလုပ်ထားပြီး၊ ဒီဇိုင်းကို @FXCostanzo မှ ပြုလုပ်ထားပါသည်။",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "ဤအမျိုးအစားသည် ဗလာဖြစ်သည်။",
+    "time": "အချိန်",
+    "titleStatusBarSettingsPage": "အခြေအနေပြဘားတွင် ပြသမည့်အရာ ရွေးချယ်ပါ",
+    "tvApplications": "TV အက်ပ်များ",
+    "type": "အမျိုးအစား",
+    "typeInTheDateFormat": "ရက်စွဲပုံစံကို ရိုက်ထည့်ပါ",
+    "typeInTheHourFormat": "နာရီပုံစံကို ရိုက်ထည့်ပါ",
+    "uninstall": "ဖြုတ်ရန်",
+    "wallpaper": "နောက်ခံပုံ",
+    "withEllipsisAddTo": "ထည့်ရန်..."
+}

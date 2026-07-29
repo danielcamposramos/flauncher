@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "Névjegy FLauncher",
+    "addCategory": "Kategória hozzáadása",
+    "addSection": "Szakasz hozzáadása",
+    "alphabetical": "Betűrendes",
+    "appCardHighlightAnimation": "Alkalmazáskártya kiemelési animáció",
+    "appInfo": "Alkalmazás adatai",
+    "appKeyClick": "Kattanó hang gombnyomáskor",
+    "applications": "Alkalmazások",
+    "autoHideAppBar": "Állapotsor automatikus elrejtése",
+    "backButtonAction": "Vissza gomb művelete",
+    "category": "Kategória",
+    "categories": "Kategóriák",
+    "columnCount": "Oszlopok száma",
+    "date": "Dátum",
+    "dateAndTimeFormat": "Dátum és idő formátum",
+    "delete": "Törlés",
+    "dialogOptionBackButtonActionDoNothing": "Ne csináljon semmit",
+    "dialogOptionBackButtonActionShowScreensaver": "Képernyővédő megjelenítése",
+    "dialogOptionBackButtonActionShowClock": "Óra megjelenítése",
+    "dialogTextNoFileExplorer": "Kérem telepítsen egy fájlkezelőt a kép kiválasztásához.",
+    "dialogTitleBackButtonAction": "Válassza ki a vissza gomb műveletét",
+    "disambiguateCategoryTitle": "{title} (Kategória)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Formázott dátum: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Formázott idő: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Átmenet",
+    "grid": "Rács",
+    "height": "Magasság",
+    "hide": "Elrejtés",
+    "hiddenApplications": "Rejtett alkalmazások",
+    "launcherSections": "Szakaszok",
+    "layout": "Elrendezés",
+    "loading": "Betöltés",
+    "manual": "Kézi",
+    "modifySection": "Szakasz módosítása",
+    "mustNotBeEmpty": "Nem lehet üres",
+    "name": "Név",
+    "newSection": "Új szakasz",
+    "noDateFormatSpecified": "Nincs dátumformátum megadva",
+    "noTimeFormatSpecified": "Nincs időformátum megadva",
+    "nonTvApplications": "Nem TV alkalmazások",
+    "open": "Megnyitás",
+    "orSelectFormatSpecifiers": "Vagy válasszon formátumjelölőket",
+    "picture": "Kép",
+    "removeFrom": "Eltávolítás a {name}-ből",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Kategória átnevezése",
+    "reorder": "Átrendezés",
+    "row": "Sor",
+    "rowHeight": "Sor magassága",
+    "save": "Mentés",
+    "spacer": "Távolságtartó",
+    "spacerMaxHeightRequirement": "Nagyobbnak kell lennie 0-nál és kisebbnek vagy egyenlőnek 500-zal",
+    "statusBar": "Állapotsor",
+    "settings": "Beállítások",
+    "show": "Megjelenítés",
+    "showCategoryTitles": "Kategóriacímek megjelenítése",
+    "sort": "Rendezés",
+    "systemSettings": "Rendszerbeállítások",
+    "textAboutDialog": "FLauncher egy nyílt forráskódú alternatív indítóalkalmazás Android TV számára.\nForráskód elérhető itt: {repoUrl}.\n\nLogó: Katie (@fureturoe), tervezte: @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Ez a kategória üres.",
+    "time": "Idő",
+    "titleStatusBarSettingsPage": "Válassza ki, mi jelenjen meg az állapotsorban",
+    "tvApplications": "TV alkalmazások",
+    "type": "Típus",
+    "typeInTheDateFormat": "Írja be a dátumformátumot",
+    "typeInTheHourFormat": "Írja be az óraformátumot",
+    "uninstall": "Eltávolítás",
+    "wallpaper": "Háttérkép",
+    "withEllipsisAddTo": "Hozzáadás..."
+}

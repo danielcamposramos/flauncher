@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "FLauncher 정보",
+    "addCategory": "카테고리 추가",
+    "addSection": "섹션 추가",
+    "alphabetical": "알파벳순",
+    "appCardHighlightAnimation": "앱 카드 강조 애니메이션",
+    "appInfo": "앱 정보",
+    "appKeyClick": "키 누를 때 클릭음",
+    "applications": "앱",
+    "autoHideAppBar": "상태 표시줄 자동 숨기기",
+    "backButtonAction": "뒤로 가기 버튼 동작",
+    "category": "카테고리",
+    "categories": "카테고리",
+    "columnCount": "열 개수",
+    "date": "날짜",
+    "dateAndTimeFormat": "날짜 및 시간 형식",
+    "delete": "삭제",
+    "dialogOptionBackButtonActionDoNothing": "아무것도 안 함",
+    "dialogOptionBackButtonActionShowScreensaver": "화면 보호기 표시",
+    "dialogOptionBackButtonActionShowClock": "시계 표시",
+    "dialogTextNoFileExplorer": "사진을 선택하려면 파일 탐색기를 설치하세요.",
+    "dialogTitleBackButtonAction": "뒤로 가기 버튼 동작 선택",
+    "disambiguateCategoryTitle": "{title} (카테고리)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "형식화된 날짜: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "형식화된 시간: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "그라데이션",
+    "grid": "그리드",
+    "height": "높이",
+    "hide": "숨기기",
+    "hiddenApplications": "숨겨진 앱",
+    "launcherSections": "섹션",
+    "layout": "레이아웃",
+    "loading": "로딩 중",
+    "manual": "수동",
+    "modifySection": "섹션 수정",
+    "mustNotBeEmpty": "비어 있으면 안 됨",
+    "name": "이름",
+    "newSection": "새 섹션",
+    "noDateFormatSpecified": "날짜 형식이 지정되지 않음",
+    "noTimeFormatSpecified": "시간 형식이 지정되지 않음",
+    "nonTvApplications": "TV 앱이 아닌 앱",
+    "open": "열기",
+    "orSelectFormatSpecifiers": "또는 형식 지정자 선택",
+    "picture": "사진",
+    "removeFrom": "{name}에서 제거",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "카테고리 이름 바꾸기",
+    "reorder": "재정렬",
+    "row": "행",
+    "rowHeight": "행 높이",
+    "save": "저장",
+    "spacer": "간격",
+    "spacerMaxHeightRequirement": "0보다 크고 500보다 작거나 같아야 함",
+    "statusBar": "상태 표시줄",
+    "settings": "설정",
+    "show": "표시",
+    "showCategoryTitles": "카테고리 제목 표시",
+    "sort": "정렬",
+    "systemSettings": "시스템 설정",
+    "textAboutDialog": "FLauncher는 Android TV를 위한 오픈소스 대체 런처입니다.\n소스 코드는 {repoUrl}에서 확인할 수 있습니다.\n\n로고: Katie (@fureturoe), 디자인: @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "이 카테고리는 비어 있습니다.",
+    "time": "시간",
+    "titleStatusBarSettingsPage": "상태 표시줄에 표시할 내용 선택",
+    "tvApplications": "TV 앱",
+    "type": "유형",
+    "typeInTheDateFormat": "날짜 형식 입력",
+    "typeInTheHourFormat": "시간 형식 입력",
+    "uninstall": "제거",
+    "wallpaper": "배경화면",
+    "withEllipsisAddTo": "추가 대상..."
+}

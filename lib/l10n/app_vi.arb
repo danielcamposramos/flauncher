@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "Giới thiệu về FLauncher",
+    "addCategory": "Thêm danh mục",
+    "addSection": "Thêm phần",
+    "alphabetical": "Theo bảng chữ cái",
+    "appCardHighlightAnimation": "Hiệu ứng làm nổi bật thẻ ứng dụng",
+    "appInfo": "Thông tin ứng dụng",
+    "appKeyClick": "Âm thanh khi nhấn phím",
+    "applications": "Ứng dụng",
+    "autoHideAppBar": "Tự động ẩn thanh trạng thái",
+    "backButtonAction": "Hành động nút quay lại",
+    "category": "Danh mục",
+    "categories": "Danh mục",
+    "columnCount": "Số cột",
+    "date": "Ngày",
+    "dateAndTimeFormat": "Định dạng ngày và giờ",
+    "delete": "Xóa",
+    "dialogOptionBackButtonActionDoNothing": "Không làm gì",
+    "dialogOptionBackButtonActionShowScreensaver": "Hiển thị trình bảo vệ màn hình",
+    "dialogOptionBackButtonActionShowClock": "Hiển thị đồng hồ",
+    "dialogTextNoFileExplorer": "Vui lòng cài đặt trình quản lý tệp để chọn ảnh.",
+    "dialogTitleBackButtonAction": "Chọn hành động nút quay lại",
+    "disambiguateCategoryTitle": "{title} (Danh mục)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Ngày đã định dạng: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Giờ đã định dạng: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Chuyển màu",
+    "grid": "Lưới",
+    "height": "Chiều cao",
+    "hide": "Ẩn",
+    "hiddenApplications": "Ứng dụng ẩn",
+    "launcherSections": "Phần",
+    "layout": "Bố cục",
+    "loading": "Đang tải",
+    "manual": "Thủ công",
+    "modifySection": "Sửa phần",
+    "mustNotBeEmpty": "Không được để trống",
+    "name": "Tên",
+    "newSection": "Phần mới",
+    "noDateFormatSpecified": "Chưa chỉ định định dạng ngày",
+    "noTimeFormatSpecified": "Chưa chỉ định định dạng giờ",
+    "nonTvApplications": "Ứng dụng không phải TV",
+    "open": "Mở",
+    "orSelectFormatSpecifiers": "Hoặc chọn bộ chỉ định định dạng",
+    "picture": "Ảnh",
+    "removeFrom": "Xóa khỏi {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Đổi tên danh mục",
+    "reorder": "Sắp xếp lại",
+    "row": "Hàng",
+    "rowHeight": "Chiều cao hàng",
+    "save": "Lưu",
+    "spacer": "Khoảng cách",
+    "spacerMaxHeightRequirement": "Phải lớn hơn 0 và nhỏ hơn hoặc bằng 500",
+    "statusBar": "Thanh trạng thái",
+    "settings": "Cài đặt",
+    "show": "Hiển thị",
+    "showCategoryTitles": "Hiển thị tiêu đề danh mục",
+    "sort": "Sắp xếp",
+    "systemSettings": "Cài đặt hệ thống",
+    "textAboutDialog": "FLauncher là trình chạy thay thế mã nguồn mở cho Android TV.\nMã nguồn có tại {repoUrl}.\n\nLogo bởi Katie (@fureturoe), thiết kế bởi @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Danh mục này trống.",
+    "time": "Giờ",
+    "titleStatusBarSettingsPage": "Chọn nội dung hiển thị trên thanh trạng thái",
+    "tvApplications": "Ứng dụng TV",
+    "type": "Loại",
+    "typeInTheDateFormat": "Nhập định dạng ngày",
+    "typeInTheHourFormat": "Nhập định dạng giờ",
+    "uninstall": "Gỡ cài đặt",
+    "wallpaper": "Hình nền",
+    "withEllipsisAddTo": "Thêm vào..."
+}

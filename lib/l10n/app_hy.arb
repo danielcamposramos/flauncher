@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "FLauncher-ի մասին",
+    "addCategory": "Ավելացնել կատեգորիա",
+    "addSection": "Ավելացնել բաժին",
+    "alphabetical": "Այբբենական",
+    "appCardHighlightAnimation": "Հավելվածի քարտի ընդգծման անիմացիա",
+    "appInfo": "Հավելվածի տեղեկություն",
+    "appKeyClick": "Սեղմելու ձայն",
+    "applications": "Հավելվածներ",
+    "autoHideAppBar": "Ավտոմատ թաքցնել կարգավիճակի տողը",
+    "backButtonAction": "Հետ գնալու կոճակի գործողություն",
+    "category": "Կատեգորիա",
+    "categories": "Կատեգորիաներ",
+    "columnCount": "Սյունակների քանակ",
+    "date": "Ամսաթիվ",
+    "dateAndTimeFormat": "Ամսաթվի և ժամի ձևաչափ",
+    "delete": "Ջնջել",
+    "dialogOptionBackButtonActionDoNothing": "Ոչինչ չանել",
+    "dialogOptionBackButtonActionShowScreensaver": "Ցուցադրել էկրանապահը",
+    "dialogOptionBackButtonActionShowClock": "Ցուցադրել ժամացույցը",
+    "dialogTextNoFileExplorer": "Խնդրում ենք տեղադրել ֆայլերի զննարկիչ՝ նկար ընտրելու համար:",
+    "dialogTitleBackButtonAction": "Ընտրել հետ գնալու կոճակի գործողությունը",
+    "disambiguateCategoryTitle": "{title} (Կատեգորիա)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Ձևաչափված ամսաթիվ՝ {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Ձևաչափված ժամ՝ {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Գրադիենտ",
+    "grid": "Ցանց",
+    "height": "Բարձրություն",
+    "hide": "Թաքցնել",
+    "hiddenApplications": "Թաքնված հավելվածներ",
+    "launcherSections": "Բաժիններ",
+    "layout": "Դասավորություն",
+    "loading": "Բեռնում",
+    "manual": "Ձեռքով",
+    "modifySection": "Փոփոխել բաժինը",
+    "mustNotBeEmpty": "Չպետք է դատարկ լինի",
+    "name": "Անուն",
+    "newSection": "Նոր բաժին",
+    "noDateFormatSpecified": "Ամսաթվի ձևաչափ նշված չէ",
+    "noTimeFormatSpecified": "Ժամի ձևաչափ նշված չէ",
+    "nonTvApplications": "Ոչ հեռուստատեսային հավելվածներ",
+    "open": "Բացել",
+    "orSelectFormatSpecifiers": "Կամ ընտրել ձևաչափի նշիչներ",
+    "picture": "Նկար",
+    "removeFrom": "Հեռացնել {name}-ից",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Վերանվանել կատեգորիան",
+    "reorder": "Վերադասավորել",
+    "row": "Տող",
+    "rowHeight": "Տողի բարձրություն",
+    "save": "Պահպանել",
+    "spacer": "Տարածիչ",
+    "spacerMaxHeightRequirement": "Պետք է լինի 0-ից մեծ և 500-ից փոքր կամ հավասար",
+    "statusBar": "Կարգավիճակի տող",
+    "settings": "Կարգավորումներ",
+    "show": "Ցուցադրել",
+    "showCategoryTitles": "Ցուցադրել կատեգորիաների վերնագրերը",
+    "sort": "Դասավորել",
+    "systemSettings": "Համակարգի կարգավորումներ",
+    "textAboutDialog": "FLauncher-ը Android TV-ի համար բաց կոդով այլընտրանքային գործարկիչ է։\nԿոդի աղբյուրը հասանելի է {repoUrl} հասցեում։\n\nԼոգոն՝ Քեյթիի (@fureturoe), դիզայնը՝ @FXCostanzo-ի կողմից։",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Այս կատեգորիան դատարկ է:",
+    "time": "Ժամ",
+    "titleStatusBarSettingsPage": "Ընտրել, թե ինչ ցուցադրել կարգավիճակի տողում",
+    "tvApplications": "Հեռուստատեսային հավելվածներ",
+    "type": "Տիպ",
+    "typeInTheDateFormat": "Մուտքագրել ամսաթվի ձևաչափը",
+    "typeInTheHourFormat": "Մուտքագրել ժամի ձևաչափը",
+    "uninstall": "Տեղահանել",
+    "wallpaper": "Պաստառ",
+    "withEllipsisAddTo": "Ավելացնել..."
+}

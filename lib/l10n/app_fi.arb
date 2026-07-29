@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "Tietoja FLauncher",
+    "addCategory": "Lisää luokka",
+    "addSection": "Lisää osio",
+    "alphabetical": "Aakkosellinen",
+    "appCardHighlightAnimation": "Sovelluskortin korostusanimaatio",
+    "appInfo": "Sovellustiedot",
+    "appKeyClick": "Näppäimen klikkausääni",
+    "applications": "Sovellukset",
+    "autoHideAppBar": "Piilota tilarivi automaattisesti",
+    "backButtonAction": "Takaisin-painikkeen toiminto",
+    "category": "Luokka",
+    "categories": "Luokat",
+    "columnCount": "Sarakkeiden määrä",
+    "date": "Päivämäärä",
+    "dateAndTimeFormat": "Päivämäärän ja ajan muoto",
+    "delete": "Poista",
+    "dialogOptionBackButtonActionDoNothing": "Älä tee mitään",
+    "dialogOptionBackButtonActionShowScreensaver": "Näytä näytönsäästäjä",
+    "dialogOptionBackButtonActionShowClock": "Näytä kello",
+    "dialogTextNoFileExplorer": "Asenna tiedostoselain, jotta voit valita kuvan.",
+    "dialogTitleBackButtonAction": "Valitse takaisin-painikkeen toiminto",
+    "disambiguateCategoryTitle": "{title} (Luokka)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Muotoiltu päivämäärä: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Muotoiltu aika: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Liukuväri",
+    "grid": "Ruudukko",
+    "height": "Korkeus",
+    "hide": "Piilota",
+    "hiddenApplications": "Piilotetut sovellukset",
+    "launcherSections": "Osiot",
+    "layout": "Asettelu",
+    "loading": "Ladataan",
+    "manual": "Manuaalinen",
+    "modifySection": "Muokkaa osiota",
+    "mustNotBeEmpty": "Ei saa olla tyhjä",
+    "name": "Nimi",
+    "newSection": "Uusi osio",
+    "noDateFormatSpecified": "Päivämäärämuotoa ei ole määritetty",
+    "noTimeFormatSpecified": "Aikamuotoa ei ole määritetty",
+    "nonTvApplications": "Ei-TV-sovellukset",
+    "open": "Avaa",
+    "orSelectFormatSpecifiers": "Tai valitse muotomääritteet",
+    "picture": "Kuva",
+    "removeFrom": "Poista {name}:stä",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Nimeä luokka uudelleen",
+    "reorder": "Järjestä uudelleen",
+    "row": "Rivi",
+    "rowHeight": "Rivin korkeus",
+    "save": "Tallenna",
+    "spacer": "Välike",
+    "spacerMaxHeightRequirement": "Täytyy olla suurempi kuin 0 ja pienempi tai yhtä suuri kuin 500",
+    "statusBar": "Tilarivi",
+    "settings": "Asetukset",
+    "show": "Näytä",
+    "showCategoryTitles": "Näytä luokkien otsikot",
+    "sort": "Lajittele",
+    "systemSettings": "Järjestelmäasetukset",
+    "textAboutDialog": "FLauncher on avoimen lähdekoodin vaihtoehtoinen käynnistin Android TV:lle.\nLähdekoodi saatavilla osoitteessa {repoUrl}.\n\nLogo: Katie (@fureturoe), suunnittelu: @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Tämä luokka on tyhjä.",
+    "time": "Aika",
+    "titleStatusBarSettingsPage": "Valitse, mitä tilarivillä näytetään",
+    "tvApplications": "TV-sovellukset",
+    "type": "Tyyppi",
+    "typeInTheDateFormat": "Kirjoita päivämäärämuoto",
+    "typeInTheHourFormat": "Kirjoita tuntimuoto",
+    "uninstall": "Poista asennus",
+    "wallpaper": "Taustakuva",
+    "withEllipsisAddTo": "Lisää kohteeseen..."
+}

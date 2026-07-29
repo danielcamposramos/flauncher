@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "Um FLauncher",
+    "addCategory": "Bæta við flokki",
+    "addSection": "Bæta við hluta",
+    "alphabetical": "Stafrófsröð",
+    "appCardHighlightAnimation": "Hreyfimynd fyrir forritaspjald",
+    "appInfo": "Forritaupplýsingar",
+    "appKeyClick": "Smellhljóð við lyklapressun",
+    "applications": "Forrit",
+    "autoHideAppBar": "Fela stöðustiku sjálfkrafa",
+    "backButtonAction": "Aðgerð afturhnapps",
+    "category": "Flokkur",
+    "categories": "Flokkar",
+    "columnCount": "Fjöldi dálka",
+    "date": "Dagsetning",
+    "dateAndTimeFormat": "Dagsetningar- og tímasnið",
+    "delete": "Eyða",
+    "dialogOptionBackButtonActionDoNothing": "Gera ekkert",
+    "dialogOptionBackButtonActionShowScreensaver": "Sýna skjáspara",
+    "dialogOptionBackButtonActionShowClock": "Sýna klukku",
+    "dialogTextNoFileExplorer": "Vinsamlegast settu upp skráakönnuð til að velja mynd.",
+    "dialogTitleBackButtonAction": "Veldu aðgerð afturhnapps",
+    "disambiguateCategoryTitle": "{title} (Flokkur)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Sniðin dagsetning: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Sniðinn tími: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Stigbreyting",
+    "grid": "Rist",
+    "height": "Hæð",
+    "hide": "Fela",
+    "hiddenApplications": "Falin forrit",
+    "launcherSections": "Hlutar",
+    "layout": "Skipulag",
+    "loading": "Hleð",
+    "manual": "Handvirkt",
+    "modifySection": "Breyta hluta",
+    "mustNotBeEmpty": "Má ekki vera tómt",
+    "name": "Nafn",
+    "newSection": "Nýr hluti",
+    "noDateFormatSpecified": "Ekkert dagsetningarsnið tilgreint",
+    "noTimeFormatSpecified": "Ekkert tímasnið tilgreint",
+    "nonTvApplications": "Forrit sem ekki eru sjónvarpsforrit",
+    "open": "Opna",
+    "orSelectFormatSpecifiers": "Eða veldu sniðstákn",
+    "picture": "Mynd",
+    "removeFrom": "Fjarlægja úr {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Endurnefna flokk",
+    "reorder": "Endurraða",
+    "row": "Röð",
+    "rowHeight": "Hæð raðar",
+    "save": "Vista",
+    "spacer": "Bil",
+    "spacerMaxHeightRequirement": "Verður að vera stærra en 0 og minna en eða jafnt og 500",
+    "statusBar": "Stöðustika",
+    "settings": "Stillingar",
+    "show": "Sýna",
+    "showCategoryTitles": "Sýna flokkatitla",
+    "sort": "Raða",
+    "systemSettings": "Kerfisstillingar",
+    "textAboutDialog": "FLauncher er opinn uppspretta valkostur fyrir Android TV.\nFrumkóði fáanlegur á {repoUrl}.\n\nMerki eftir Katie (@fureturoe), hönnun eftir @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Þessi flokkur er tómur.",
+    "time": "Tími",
+    "titleStatusBarSettingsPage": "Veldu hvað á að sýna í stöðustikunni",
+    "tvApplications": "Sjónvarpsforrit",
+    "type": "Tegund",
+    "typeInTheDateFormat": "Sláðu inn dagsetningarsnið",
+    "typeInTheHourFormat": "Sláðu inn klukkustundarsnið",
+    "uninstall": "Fjarlægja",
+    "wallpaper": "Veggfóður",
+    "withEllipsisAddTo": "Bæta við..."
+}

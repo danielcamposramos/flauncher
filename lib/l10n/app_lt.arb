@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "Apie FLauncher",
+    "addCategory": "Pridėti kategoriją",
+    "addSection": "Pridėti skyrių",
+    "alphabetical": "Abėcėlinis",
+    "appCardHighlightAnimation": "Programėlės kortelės paryškinimo animacija",
+    "appInfo": "Programėlės informacija",
+    "appKeyClick": "Paspaudimo garsas",
+    "applications": "Programėlės",
+    "autoHideAppBar": "Automatiškai slėpti būsenos juostą",
+    "backButtonAction": "Grįžimo mygtuko veiksmas",
+    "category": "Kategorija",
+    "categories": "Kategorijos",
+    "columnCount": "Stulpelių skaičius",
+    "date": "Data",
+    "dateAndTimeFormat": "Datos ir laiko formatas",
+    "delete": "Ištrinti",
+    "dialogOptionBackButtonActionDoNothing": "Nieko nedaryti",
+    "dialogOptionBackButtonActionShowScreensaver": "Rodyti ekrano užsklandą",
+    "dialogOptionBackButtonActionShowClock": "Rodyti laikrodį",
+    "dialogTextNoFileExplorer": "Norėdami pasirinkti paveikslėlį, įdiekite failų naršyklę.",
+    "dialogTitleBackButtonAction": "Pasirinkite grįžimo mygtuko veiksmą",
+    "disambiguateCategoryTitle": "{title} (Kategorija)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Suformatuota data: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Suformatuotas laikas: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Gradientas",
+    "grid": "Tinklelis",
+    "height": "Aukštis",
+    "hide": "Slėpti",
+    "hiddenApplications": "Paslėptos programėlės",
+    "launcherSections": "Skyriai",
+    "layout": "Išdėstymas",
+    "loading": "Kraunama",
+    "manual": "Rankinis",
+    "modifySection": "Keisti skyrių",
+    "mustNotBeEmpty": "Negali būti tuščia",
+    "name": "Pavadinimas",
+    "newSection": "Naujas skyrius",
+    "noDateFormatSpecified": "Nenurodytas datos formatas",
+    "noTimeFormatSpecified": "Nenurodytas laiko formatas",
+    "nonTvApplications": "Ne televizoriaus programėlės",
+    "open": "Atidaryti",
+    "orSelectFormatSpecifiers": "Arba pasirinkite formato specifikatorius",
+    "picture": "Paveikslėlis",
+    "removeFrom": "Pašalinti iš {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Pervadinti kategoriją",
+    "reorder": "Pertvarkyti",
+    "row": "Eilutė",
+    "rowHeight": "Eilutės aukštis",
+    "save": "Išsaugoti",
+    "spacer": "Tarpiklis",
+    "spacerMaxHeightRequirement": "Turi būti didesnis nei 0 ir mažesnis arba lygus 500",
+    "statusBar": "Būsenos juosta",
+    "settings": "Nustatymai",
+    "show": "Rodyti",
+    "showCategoryTitles": "Rodyti kategorijų pavadinimus",
+    "sort": "Rūšiuoti",
+    "systemSettings": "Sistemos nustatymai",
+    "textAboutDialog": "FLauncher yra atvirojo kodo alternatyvus paleidiklis, skirtas Android TV.\nŠaltinio kodas prieinamas adresu {repoUrl}.\n\nLogotipas: Katie (@fureturoe), dizainas: @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Ši kategorija tuščia.",
+    "time": "Laikas",
+    "titleStatusBarSettingsPage": "Pasirinkite, ką rodyti būsenos juostoje",
+    "tvApplications": "TV programėlės",
+    "type": "Tipas",
+    "typeInTheDateFormat": "Įveskite datos formatą",
+    "typeInTheHourFormat": "Įveskite valandų formatą",
+    "uninstall": "Pašalinti",
+    "wallpaper": "Fonas",
+    "withEllipsisAddTo": "Pridėti prie..."
+}

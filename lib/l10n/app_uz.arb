@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "FLauncher haqida",
+    "addCategory": "Kategoriya qo‘shish",
+    "addSection": "Bo‘lim qo‘shish",
+    "alphabetical": "Alifbo tartibida",
+    "appCardHighlightAnimation": "Ilova kartasini ajratib ko‘rsatish animatsiyasi",
+    "appInfo": "Ilova ma’lumoti",
+    "appKeyClick": "Tugma bosilganda tovush",
+    "applications": "Ilovalar",
+    "autoHideAppBar": "Status panelini avtomatik yashirish",
+    "backButtonAction": "Orqaga tugmasi harakati",
+    "category": "Kategoriya",
+    "categories": "Kategoriyalar",
+    "columnCount": "Ustunlar soni",
+    "date": "Sana",
+    "dateAndTimeFormat": "Sana va vaqt formati",
+    "delete": "O‘chirish",
+    "dialogOptionBackButtonActionDoNothing": "Hech narsa qilma",
+    "dialogOptionBackButtonActionShowScreensaver": "Ekran saqlovchini ko‘rsatish",
+    "dialogOptionBackButtonActionShowClock": "Soatni ko‘rsatish",
+    "dialogTextNoFileExplorer": "Rasm tanlash uchun fayl brauzerini o‘rnating.",
+    "dialogTitleBackButtonAction": "Orqaga tugmasi harakatini tanlang",
+    "disambiguateCategoryTitle": "{title} (Kategoriya)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Formatlangan sana: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Formatlangan vaqt: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Gradient",
+    "grid": "Katak",
+    "height": "Balandlik",
+    "hide": "Yashirish",
+    "hiddenApplications": "Yashirin ilovalar",
+    "launcherSections": "Bo‘limlar",
+    "layout": "Tartib",
+    "loading": "Yuklanmoqda",
+    "manual": "Qo‘lda",
+    "modifySection": "Bo‘limni o‘zgartirish",
+    "mustNotBeEmpty": "Bo‘sh bo‘lmasligi kerak",
+    "name": "Nom",
+    "newSection": "Yangi bo‘lim",
+    "noDateFormatSpecified": "Sana formati belgilanmagan",
+    "noTimeFormatSpecified": "Vaqt formati belgilanmagan",
+    "nonTvApplications": "TV bo‘lmagan ilovalar",
+    "open": "Ochish",
+    "orSelectFormatSpecifiers": "Yoki format belgilovchilarni tanlang",
+    "picture": "Rasm",
+    "removeFrom": "{name} dan olib tashlash",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Kategoriyani qayta nomlash",
+    "reorder": "Qayta tartiblash",
+    "row": "Qator",
+    "rowHeight": "Qator balandligi",
+    "save": "Saqlash",
+    "spacer": "Bo‘shliq",
+    "spacerMaxHeightRequirement": "0 dan katta va 500 dan kichik yoki teng bo‘lishi kerak",
+    "statusBar": "Status paneli",
+    "settings": "Sozlamalar",
+    "show": "Ko‘rsatish",
+    "showCategoryTitles": "Kategoriya sarlavhalarini ko‘rsatish",
+    "sort": "Saralash",
+    "systemSettings": "Tizim sozlamalari",
+    "textAboutDialog": "FLauncher - bu Android TV uchun ochiq manbali muqobil ishga tushirgich.\nManba kodi {repoUrl} da mavjud.\n\nLogotip Katie tomonidan (@fureturoe), dizayn @FXCostanzo tomonidan.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Bu kategoriya bo‘sh.",
+    "time": "Vaqt",
+    "titleStatusBarSettingsPage": "Status panelida nima ko‘rsatilishini tanlang",
+    "tvApplications": "TV ilovalari",
+    "type": "Turi",
+    "typeInTheDateFormat": "Sana formatini kiriting",
+    "typeInTheHourFormat": "Soat formatini kiriting",
+    "uninstall": "O‘chirish",
+    "wallpaper": "Fon rasmi",
+    "withEllipsisAddTo": "Qo‘shish..."
+}

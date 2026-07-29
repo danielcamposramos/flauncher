@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "Perihal FLauncher",
+    "addCategory": "Tambah kategori",
+    "addSection": "Tambah bahagian",
+    "alphabetical": "Abjad",
+    "appCardHighlightAnimation": "Animasi sorotan kad aplikasi",
+    "appInfo": "Maklumat aplikasi",
+    "appKeyClick": "Bunyi klik pada tekan kekunci",
+    "applications": "Aplikasi",
+    "autoHideAppBar": "Sembunyikan bar status secara automatik",
+    "backButtonAction": "Tindakan butang kembali",
+    "category": "Kategori",
+    "categories": "Kategori",
+    "columnCount": "Bilangan lajur",
+    "date": "Tarikh",
+    "dateAndTimeFormat": "Format tarikh dan masa",
+    "delete": "Padam",
+    "dialogOptionBackButtonActionDoNothing": "Tiada tindakan",
+    "dialogOptionBackButtonActionShowScreensaver": "Tunjuk penyelamat skrin",
+    "dialogOptionBackButtonActionShowClock": "Tunjuk jam",
+    "dialogTextNoFileExplorer": "Sila pasang pengurus fail untuk memilih gambar.",
+    "dialogTitleBackButtonAction": "Pilih tindakan butang kembali",
+    "disambiguateCategoryTitle": "{title} (Kategori)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Tarikh diformat: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Masa diformat: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Gradien",
+    "grid": "Grid",
+    "height": "Tinggi",
+    "hide": "Sembunyi",
+    "hiddenApplications": "Aplikasi tersembunyi",
+    "launcherSections": "Bahagian",
+    "layout": "Susun atur",
+    "loading": "Memuat",
+    "manual": "Manual",
+    "modifySection": "Ubah suai bahagian",
+    "mustNotBeEmpty": "Tidak boleh kosong",
+    "name": "Nama",
+    "newSection": "Bahagian baru",
+    "noDateFormatSpecified": "Tiada format tarikh ditentukan",
+    "noTimeFormatSpecified": "Tiada format masa ditentukan",
+    "nonTvApplications": "Aplikasi bukan TV",
+    "open": "Buka",
+    "orSelectFormatSpecifiers": "Atau pilih penentu format",
+    "picture": "Gambar",
+    "removeFrom": "Alih keluar dari {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Nama semula kategori",
+    "reorder": "Susun semula",
+    "row": "Baris",
+    "rowHeight": "Tinggi baris",
+    "save": "Simpan",
+    "spacer": "Pemisah",
+    "spacerMaxHeightRequirement": "Mesti lebih besar daripada 0 dan kurang daripada atau sama dengan 500",
+    "statusBar": "Bar status",
+    "settings": "Tetapan",
+    "show": "Tunjuk",
+    "showCategoryTitles": "Tunjuk tajuk kategori",
+    "sort": "Isih",
+    "systemSettings": "Tetapan sistem",
+    "textAboutDialog": "FLauncher adalah pelancar alternatif sumber terbuka untuk Android TV.\nKod sumber tersedia di {repoUrl}.\n\nLogo oleh Katie (@fureturoe), reka bentuk oleh @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Kategori ini kosong.",
+    "time": "Masa",
+    "titleStatusBarSettingsPage": "Pilih apa untuk dipapar dalam bar status",
+    "tvApplications": "Aplikasi TV",
+    "type": "Jenis",
+    "typeInTheDateFormat": "Taip format tarikh",
+    "typeInTheHourFormat": "Taip format jam",
+    "uninstall": "Nyahpasang",
+    "wallpaper": "Kertas dinding",
+    "withEllipsisAddTo": "Tambah ke..."
+}

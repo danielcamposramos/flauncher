@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "Kuhusu FLauncher",
+    "addCategory": "Ongeza kategoria",
+    "addSection": "Ongeza sehemu",
+    "alphabetical": "Kialfabeti",
+    "appCardHighlightAnimation": "Uhuishaji wa kuangazia kadi ya programu",
+    "appInfo": "Maelezo ya programu",
+    "appKeyClick": "Sauti ya kubonyeza kitufe",
+    "applications": "Programu",
+    "autoHideAppBar": "Ficha upau wa hali kiotomatiki",
+    "backButtonAction": "Kitendo cha kitufe cha nyuma",
+    "category": "Kategoria",
+    "categories": "Kategoria",
+    "columnCount": "Idadi ya safu wima",
+    "date": "Tarehe",
+    "dateAndTimeFormat": "Muundo wa tarehe na saa",
+    "delete": "Futa",
+    "dialogOptionBackButtonActionDoNothing": "Usifanye chochote",
+    "dialogOptionBackButtonActionShowScreensaver": "Onyesha skrini ya kuhifadhi",
+    "dialogOptionBackButtonActionShowClock": "Onyesha saa",
+    "dialogTextNoFileExplorer": "Tafadhali sakinisha kivinjari cha faili ili kuchagua picha.",
+    "dialogTitleBackButtonAction": "Chagua kitendo cha kitufe cha nyuma",
+    "disambiguateCategoryTitle": "{title} (Kategoria)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Tarehe iliyopangwa: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Saa iliyopangwa: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Gradienti",
+    "grid": "Gridi",
+    "height": "Urefu",
+    "hide": "Ficha",
+    "hiddenApplications": "Programu zilizofichwa",
+    "launcherSections": "Sehemu",
+    "layout": "Mpangilio",
+    "loading": "Inapakia",
+    "manual": "Mwongozo",
+    "modifySection": "Badilisha sehemu",
+    "mustNotBeEmpty": "Haipaswi kuwa tupu",
+    "name": "Jina",
+    "newSection": "Sehemu mpya",
+    "noDateFormatSpecified": "Hakuna muundo wa tarehe uliobainishwa",
+    "noTimeFormatSpecified": "Hakuna muundo wa saa uliobainishwa",
+    "nonTvApplications": "Programu zisizo za TV",
+    "open": "Fungua",
+    "orSelectFormatSpecifiers": "Au chagua viainishi vya muundo",
+    "picture": "Picha",
+    "removeFrom": "Ondoa kutoka {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Badilisha jina la kategoria",
+    "reorder": "Panga upya",
+    "row": "Safu",
+    "rowHeight": "Urefu wa safu",
+    "save": "Hifadhi",
+    "spacer": "Kipanga nafasi",
+    "spacerMaxHeightRequirement": "Lazima iwe kubwa kuliko 0 na chini ya au sawa na 500",
+    "statusBar": "Upau wa hali",
+    "settings": "Mipangilio",
+    "show": "Onyesha",
+    "showCategoryTitles": "Onyesha vichwa vya kategoria",
+    "sort": "Panga",
+    "systemSettings": "Mipangilio ya mfumo",
+    "textAboutDialog": "FLauncher ni launcher mbadala wa chanzo huru kwa Android TV.\nMsimbo wa chanzo unapatikana kwa {repoUrl}.\n\nNembo na Katie (@fureturoe), muundo na @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Kategoria hii haina kitu.",
+    "time": "Saa",
+    "titleStatusBarSettingsPage": "Chagua nini cha kuonyesha kwenye upau wa hali",
+    "tvApplications": "Programu za TV",
+    "type": "Aina",
+    "typeInTheDateFormat": "Andika muundo wa tarehe",
+    "typeInTheHourFormat": "Andika muundo wa saa",
+    "uninstall": "Ondoa",
+    "wallpaper": "Mandhari",
+    "withEllipsisAddTo": "Ongeza kwa..."
+}

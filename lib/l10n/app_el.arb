@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "Σχετικά με FLauncher",
+    "addCategory": "Προσθήκη κατηγορίας",
+    "addSection": "Προσθήκη ενότητας",
+    "alphabetical": "Αλφαβητικά",
+    "appCardHighlightAnimation": "Κινούμενο σχέδιο επισήμανσης κάρτας εφαρμογής",
+    "appInfo": "Πληροφορίες εφαρμογής",
+    "appKeyClick": "Ήχος κλικ στο πάτημα πλήκτρου",
+    "applications": "Εφαρμογές",
+    "autoHideAppBar": "Αυτόματη απόκρυψη γραμμής κατάστασης",
+    "backButtonAction": "Ενέργεια κουμπιού πίσω",
+    "category": "Κατηγορία",
+    "categories": "Κατηγορίες",
+    "columnCount": "Αριθμός στηλών",
+    "date": "Ημερομηνία",
+    "dateAndTimeFormat": "Μορφή ημερομηνίας και ώρας",
+    "delete": "Διαγραφή",
+    "dialogOptionBackButtonActionDoNothing": "Καμία ενέργεια",
+    "dialogOptionBackButtonActionShowScreensaver": "Εμφάνιση προφύλαξης οθόνης",
+    "dialogOptionBackButtonActionShowClock": "Εμφάνιση ρολογιού",
+    "dialogTextNoFileExplorer": "Παρακαλώ εγκαταστήστε έναν εξερευνητή αρχείων για να επιλέξετε μια εικόνα.",
+    "dialogTitleBackButtonAction": "Επιλέξτε την ενέργεια του κουμπιού πίσω",
+    "disambiguateCategoryTitle": "{title} (Κατηγορία)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Μορφοποιημένη ημερομηνία: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Μορφοποιημένη ώρα: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Διαβάθμιση",
+    "grid": "Πλέγμα",
+    "height": "Ύψος",
+    "hide": "Απόκρυψη",
+    "hiddenApplications": "Κρυφές εφαρμογές",
+    "launcherSections": "Ενότητες",
+    "layout": "Διάταξη",
+    "loading": "Φόρτωση",
+    "manual": "Χειροκίνητα",
+    "modifySection": "Τροποποίηση ενότητας",
+    "mustNotBeEmpty": "Δεν πρέπει να είναι κενό",
+    "name": "Όνομα",
+    "newSection": "Νέα ενότητα",
+    "noDateFormatSpecified": "Δεν καθορίστηκε μορφή ημερομηνίας",
+    "noTimeFormatSpecified": "Δεν καθορίστηκε μορφή ώρας",
+    "nonTvApplications": "Εφαρμογές μη TV",
+    "open": "Άνοιγμα",
+    "orSelectFormatSpecifiers": "Ή επιλέξτε καθοριστές μορφής",
+    "picture": "Εικόνα",
+    "removeFrom": "Αφαίρεση από {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Μετονομασία κατηγορίας",
+    "reorder": "Αναδιάταξη",
+    "row": "Σειρά",
+    "rowHeight": "Ύψος σειράς",
+    "save": "Αποθήκευση",
+    "spacer": "Διάκενο",
+    "spacerMaxHeightRequirement": "Πρέπει να είναι μεγαλύτερο από 0 και μικρότερο ή ίσο με 500",
+    "statusBar": "Γραμμή κατάστασης",
+    "settings": "Ρυθμίσεις",
+    "show": "Εμφάνιση",
+    "showCategoryTitles": "Εμφάνιση τίτλων κατηγοριών",
+    "sort": "Ταξινόμηση",
+    "systemSettings": "Ρυθμίσεις συστήματος",
+    "textAboutDialog": "Το FLauncher είναι ένας εναλλακτικός εκκινητής ανοιχτού κώδικα για το Android TV.\nΟ πηγαίος κώδικας διατίθεται στο {repoUrl}.\n\nΛογότυπο από την Katie (@fureturoe), σχεδιασμός από τον @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Αυτή η κατηγορία είναι κενή.",
+    "time": "Ώρα",
+    "titleStatusBarSettingsPage": "Επιλέξτε τι θα εμφανίζεται στη γραμμή κατάστασης",
+    "tvApplications": "Εφαρμογές TV",
+    "type": "Τύπος",
+    "typeInTheDateFormat": "Πληκτρολογήστε τη μορφή ημερομηνίας",
+    "typeInTheHourFormat": "Πληκτρολογήστε τη μορφή ώρας",
+    "uninstall": "Απεγκατάσταση",
+    "wallpaper": "Ταπετσαρία",
+    "withEllipsisAddTo": "Προσθήκη σε..."
+}

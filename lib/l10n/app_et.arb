@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "Teave FLauncher",
+    "addCategory": "Lisa kategooria",
+    "addSection": "Lisa jaotis",
+    "alphabetical": "Tähestikuline",
+    "appCardHighlightAnimation": "Rakenduse kaardi esiletõstmise animatsioon",
+    "appInfo": "Rakenduse teave",
+    "appKeyClick": "Klõpsuheli klahvivajutusel",
+    "applications": "Rakendused",
+    "autoHideAppBar": "Peida olekuriba automaatselt",
+    "backButtonAction": "Tagasiliikuri nupu tegevus",
+    "category": "Kategooria",
+    "categories": "Kategooriad",
+    "columnCount": "Veergude arv",
+    "date": "Kuupäev",
+    "dateAndTimeFormat": "Kuupäeva ja kellaaja vorming",
+    "delete": "Kustuta",
+    "dialogOptionBackButtonActionDoNothing": "Ära tee midagi",
+    "dialogOptionBackButtonActionShowScreensaver": "Näita ekraanisäästjat",
+    "dialogOptionBackButtonActionShowClock": "Näita kella",
+    "dialogTextNoFileExplorer": "Palun installige failihaldur pildi valimiseks.",
+    "dialogTitleBackButtonAction": "Vali tagasiliikuri nupu tegevus",
+    "disambiguateCategoryTitle": "{title} (Kategooria)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Vormindatud kuupäev: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Vormindatud kellaaeg: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Gradient",
+    "grid": "Ruudustik",
+    "height": "Kõrgus",
+    "hide": "Peida",
+    "hiddenApplications": "Peidetud rakendused",
+    "launcherSections": "Jaotised",
+    "layout": "Paigutus",
+    "loading": "Laadimine",
+    "manual": "Käsitsi",
+    "modifySection": "Muuda jaotist",
+    "mustNotBeEmpty": "Ei tohi olla tühi",
+    "name": "Nimi",
+    "newSection": "Uus jaotis",
+    "noDateFormatSpecified": "Kuupäeva vorming määramata",
+    "noTimeFormatSpecified": "Kellaaja vorming määramata",
+    "nonTvApplications": "Mitte-televisiooni rakendused",
+    "open": "Ava",
+    "orSelectFormatSpecifiers": "Või vali vormingu määrajad",
+    "picture": "Pilt",
+    "removeFrom": "Eemalda {name}-st",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Nimeta kategooria ümber",
+    "reorder": "Järjesta ümber",
+    "row": "Rida",
+    "rowHeight": "Rea kõrgus",
+    "save": "Salvesta",
+    "spacer": "Vahe",
+    "spacerMaxHeightRequirement": "Peab olema suurem kui 0 ja väiksem või võrdne 500-ga",
+    "statusBar": "Olekuriba",
+    "settings": "Seaded",
+    "show": "Näita",
+    "showCategoryTitles": "Näita kategooria pealkirju",
+    "sort": "Sorteeri",
+    "systemSettings": "Süsteemi seaded",
+    "textAboutDialog": "FLauncher on avatud lähtekoodiga alternatiivne käiviti Android TV jaoks.\nLähtekood on saadaval aadressil {repoUrl}.\n\nLogo autor Katie (@fureturoe), kujundus autor @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "See kategooria on tühi.",
+    "time": "Kellaaeg",
+    "titleStatusBarSettingsPage": "Vali, mida olekuribal kuvada",
+    "tvApplications": "Televisiooni rakendused",
+    "type": "Tüüp",
+    "typeInTheDateFormat": "Sisesta kuupäeva vorming",
+    "typeInTheHourFormat": "Sisesta tunni vorming",
+    "uninstall": "Desinstalli",
+    "wallpaper": "Taustapilt",
+    "withEllipsisAddTo": "Lisa..."
+}

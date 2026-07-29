@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "Om FLauncher",
+    "addCategory": "Tilføj kategori",
+    "addSection": "Tilføj sektion",
+    "alphabetical": "Alfabetisk",
+    "appCardHighlightAnimation": "App-kort fremhævningsanimation",
+    "appInfo": "Applikationsinfo",
+    "appKeyClick": "Kliklyd ved tastetryk",
+    "applications": "Applikationer",
+    "autoHideAppBar": "Skjul statuslinjen automatisk",
+    "backButtonAction": "Tilbageknap handling",
+    "category": "Kategori",
+    "categories": "Kategorier",
+    "columnCount": "Kolonnetælling",
+    "date": "Dato",
+    "dateAndTimeFormat": "Dato- og tidsformat",
+    "delete": "Slet",
+    "dialogOptionBackButtonActionDoNothing": "Gør ingenting",
+    "dialogOptionBackButtonActionShowScreensaver": "Vis pauseskærm",
+    "dialogOptionBackButtonActionShowClock": "Vis ur",
+    "dialogTextNoFileExplorer": "Installer venligst en filbrowser for at vælge et billede.",
+    "dialogTitleBackButtonAction": "Vælg tilbageknap handling",
+    "disambiguateCategoryTitle": "{title} (Kategori)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Formateret dato: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Formateret tid: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Gradient",
+    "grid": "Gitter",
+    "height": "Højde",
+    "hide": "Skjul",
+    "hiddenApplications": "Skjulte applikationer",
+    "launcherSections": "Sektioner",
+    "layout": "Layout",
+    "loading": "Indlæser",
+    "manual": "Manuel",
+    "modifySection": "Rediger sektion",
+    "mustNotBeEmpty": "Må ikke være tom",
+    "name": "Navn",
+    "newSection": "Ny sektion",
+    "noDateFormatSpecified": "Intet datoformat angivet",
+    "noTimeFormatSpecified": "Intet tidsformat angivet",
+    "nonTvApplications": "Ikke-TV applikationer",
+    "open": "Åbn",
+    "orSelectFormatSpecifiers": "Eller vælg formatspecifikationer",
+    "picture": "Billede",
+    "removeFrom": "Fjern fra {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Omdøb kategori",
+    "reorder": "Omarranger",
+    "row": "Række",
+    "rowHeight": "Rækkehøjde",
+    "save": "Gem",
+    "spacer": "Mellemrum",
+    "spacerMaxHeightRequirement": "Skal være større end 0 og mindre end eller lig med 500",
+    "statusBar": "Statuslinje",
+    "settings": "Indstillinger",
+    "show": "Vis",
+    "showCategoryTitles": "Vis kategorititler",
+    "sort": "Sortér",
+    "systemSettings": "Systemindstillinger",
+    "textAboutDialog": "FLauncher er en open-source alternativ launcher til Android TV.\nKildekode tilgængelig på {repoUrl}.\n\nLogo af Katie (@fureturoe), design af @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Denne kategori er tom.",
+    "time": "Tid",
+    "titleStatusBarSettingsPage": "Vælg hvad der skal vises i statuslinjen",
+    "tvApplications": "TV-applikationer",
+    "type": "Type",
+    "typeInTheDateFormat": "Indtast datoformatet",
+    "typeInTheHourFormat": "Indtast timeformatet",
+    "uninstall": "Afinstaller",
+    "wallpaper": "Baggrund",
+    "withEllipsisAddTo": "Tilføj til..."
+}

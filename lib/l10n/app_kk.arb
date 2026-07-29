@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "FLauncher туралы",
+    "addCategory": "Санат қосу",
+    "addSection": "Бөлім қосу",
+    "alphabetical": "Әліпби бойынша",
+    "appCardHighlightAnimation": "Қолданба картасын ерекшелеу анимациясы",
+    "appInfo": "Қолданба ақпараты",
+    "appKeyClick": "Перне басқанда дыбыс",
+    "applications": "Қолданбалар",
+    "autoHideAppBar": "Мәртебе жолағын автоматты түрде жасыру",
+    "backButtonAction": "Артқа батырмасының әрекеті",
+    "category": "Санат",
+    "categories": "Санаттар",
+    "columnCount": "Баған саны",
+    "date": "Күн",
+    "dateAndTimeFormat": "Күн мен уақыт пішімі",
+    "delete": "Жою",
+    "dialogOptionBackButtonActionDoNothing": "Ештеңе істемеу",
+    "dialogOptionBackButtonActionShowScreensaver": "Экран сақтағышын көрсету",
+    "dialogOptionBackButtonActionShowClock": "Сағатты көрсету",
+    "dialogTextNoFileExplorer": "Суретті таңдау үшін файл шолғышын орнатыңыз.",
+    "dialogTitleBackButtonAction": "Артқа батырмасының әрекетін таңдау",
+    "disambiguateCategoryTitle": "{title} (Санат)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Пішімделген күн: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Пішімделген уақыт: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Градиент",
+    "grid": "Тор",
+    "height": "Биіктік",
+    "hide": "Жасыру",
+    "hiddenApplications": "Жасырын қолданбалар",
+    "launcherSections": "Бөлімдер",
+    "layout": "Орналасу",
+    "loading": "Жүктелуде",
+    "manual": "Қолмен",
+    "modifySection": "Бөлімді өзгерту",
+    "mustNotBeEmpty": "Бос болмауы керек",
+    "name": "Атауы",
+    "newSection": "Жаңа бөлім",
+    "noDateFormatSpecified": "Күн пішімі көрсетілмеген",
+    "noTimeFormatSpecified": "Уақыт пішімі көрсетілмеген",
+    "nonTvApplications": "Теледидарлық емес қолданбалар",
+    "open": "Ашу",
+    "orSelectFormatSpecifiers": "Немесе пішім көрсеткіштерін таңдаңыз",
+    "picture": "Сурет",
+    "removeFrom": "{name}-тен алып тастау",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Санатты қайта атау",
+    "reorder": "Қайта реттеу",
+    "row": "Жол",
+    "rowHeight": "Жол биіктігі",
+    "save": "Сақтау",
+    "spacer": "Бос орын",
+    "spacerMaxHeightRequirement": "0-ден үлкен және 500-ге тең немесе кіші болуы керек",
+    "statusBar": "Мәртебе жолағы",
+    "settings": "Параметрлер",
+    "show": "Көрсету",
+    "showCategoryTitles": "Санат атауларын көрсету",
+    "sort": "Сұрыптау",
+    "systemSettings": "Жүйе параметрлері",
+    "textAboutDialog": "FLauncher - бұл Android TV үшін ашық бастапқы балама іске қосқыш.\nБастапқы коды {repoUrl} мекенжайында қолжетімді.\n\nЛоготип: Кэти (@fureturoe), дизайн: @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Бұл санат бос.",
+    "time": "Уақыт",
+    "titleStatusBarSettingsPage": "Мәртебе жолағында не көрсетілетінін таңдау",
+    "tvApplications": "Теледидар қолданбалары",
+    "type": "Түрі",
+    "typeInTheDateFormat": "Күн пішімін енгізіңіз",
+    "typeInTheHourFormat": "Сағат пішімін енгізіңіз",
+    "uninstall": "Өшіру",
+    "wallpaper": "Тұсқағаз",
+    "withEllipsisAddTo": "Қосу..."
+}

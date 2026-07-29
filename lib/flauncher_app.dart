@@ -17,6 +17,7 @@
  */
 
 import 'package:flauncher/actions.dart';
+import 'package:flauncher/l10n/romansh_framework_localizations.dart';
 import 'package:flauncher/providers/apps_service.dart';
 import 'package:flauncher/providers/launcher_state.dart';
 import 'package:flutter/foundation.dart';
@@ -70,7 +71,9 @@ class FLauncherApp extends StatelessWidget
       },
       localizationsDelegates: [
         AppLocalizations.delegate,
+        ...romanshFrameworkLocalizationsDelegates,
         GlobalMaterialLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
         GlobalWidgetsLocalizations.delegate
       ],
       supportedLocales: AppLocalizations.supportedLocales,

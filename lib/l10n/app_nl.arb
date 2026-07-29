@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "Over FLauncher",
+    "addCategory": "Categorie toevoegen",
+    "addSection": "Sectie toevoegen",
+    "alphabetical": "Alfabetisch",
+    "appCardHighlightAnimation": "Animatie appkaartmarkering",
+    "appInfo": "App-info",
+    "appKeyClick": "Klikgeluid bij toetsaanslag",
+    "applications": "Apps",
+    "autoHideAppBar": "Statusbalk automatisch verbergen",
+    "backButtonAction": "Actie terugknop",
+    "category": "Categorie",
+    "categories": "Categorieën",
+    "columnCount": "Aantal kolommen",
+    "date": "Datum",
+    "dateAndTimeFormat": "Datum- en tijdnotatie",
+    "delete": "Verwijderen",
+    "dialogOptionBackButtonActionDoNothing": "Niets doen",
+    "dialogOptionBackButtonActionShowScreensaver": "Schermbeveiliging tonen",
+    "dialogOptionBackButtonActionShowClock": "Klok tonen",
+    "dialogTextNoFileExplorer": "Installeer een bestandsbeheerder om een afbeelding te kiezen.",
+    "dialogTitleBackButtonAction": "Kies de actie voor terugknop",
+    "disambiguateCategoryTitle": "{title} (Categorie)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Opmaakdatum: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Opmaaktijd: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Verloop",
+    "grid": "Raster",
+    "height": "Hoogte",
+    "hide": "Verbergen",
+    "hiddenApplications": "Verborgen apps",
+    "launcherSections": "Secties",
+    "layout": "Indeling",
+    "loading": "Laden",
+    "manual": "Handmatig",
+    "modifySection": "Sectie wijzigen",
+    "mustNotBeEmpty": "Mag niet leeg zijn",
+    "name": "Naam",
+    "newSection": "Nieuwe sectie",
+    "noDateFormatSpecified": "Geen datumnotatie opgegeven",
+    "noTimeFormatSpecified": "Geen tijdnotatie opgegeven",
+    "nonTvApplications": "Niet-TV-apps",
+    "open": "Openen",
+    "orSelectFormatSpecifiers": "Of selecteer formaatspecificaties",
+    "picture": "Afbeelding",
+    "removeFrom": "Verwijderen uit {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Categorie hernoemen",
+    "reorder": "Herschikken",
+    "row": "Rij",
+    "rowHeight": "Rijhoogte",
+    "save": "Opslaan",
+    "spacer": "Tussenruimte",
+    "spacerMaxHeightRequirement": "Moet groter zijn dan 0 en kleiner dan of gelijk aan 500",
+    "statusBar": "Statusbalk",
+    "settings": "Instellingen",
+    "show": "Tonen",
+    "showCategoryTitles": "Categorietitels tonen",
+    "sort": "Sorteren",
+    "systemSettings": "Systeeminstellingen",
+    "textAboutDialog": "FLauncher is een open-source alternatieve launcher voor Android TV.\nBroncode beschikbaar op {repoUrl}.\n\nLogo door @fureturoe, ontwerp door @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Deze categorie is leeg.",
+    "time": "Tijd",
+    "titleStatusBarSettingsPage": "Kies wat er in de statusbalk wordt weergegeven",
+    "tvApplications": "TV-apps",
+    "type": "Type",
+    "typeInTheDateFormat": "Typ de datumnotatie",
+    "typeInTheHourFormat": "Typ het uurnotatie",
+    "uninstall": "Verwijderen",
+    "wallpaper": "Achtergrond",
+    "withEllipsisAddTo": "Toevoegen aan..."
+}

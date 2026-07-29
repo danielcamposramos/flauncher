@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "Davart FLauncher",
+    "addCategory": "Agiuntar categoria",
+    "addSection": "Agiuntar secziun",
+    "alphabetical": "Alfabetic",
+    "appCardHighlightAnimation": "Animaziun da l'evidenziaziun da la card d'app",
+    "appInfo": "Infurmaziun da l'applicaziun",
+    "appKeyClick": "Sun da clic sin pressiun da tasta",
+    "applications": "Applicaziuns",
+    "autoHideAppBar": "Zuppentar automaticamain la trav da status",
+    "backButtonAction": "Acziun dal buttun enavos",
+    "category": "Categoria",
+    "categories": "Categorias",
+    "columnCount": "Dumber da colonnas",
+    "date": "Data",
+    "dateAndTimeFormat": "Format da data e temp",
+    "delete": "Stizzar",
+    "dialogOptionBackButtonActionDoNothing": "Betg far insatge",
+    "dialogOptionBackButtonActionShowScreensaver": "Mussar il screensaver",
+    "dialogOptionBackButtonActionShowClock": "Mussar l'ura",
+    "dialogTextNoFileExplorer": "Per plaschair installescha in explorer da datotecas per tscherner ina fotografia.",
+    "dialogTitleBackButtonAction": "Tscherner l'acziun dal buttun enavos",
+    "disambiguateCategoryTitle": "{title} (Categoria)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Data formatada: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Temp formatà: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Gradient",
+    "grid": "Grat",
+    "height": "Autezza",
+    "hide": "Zuppentar",
+    "hiddenApplications": "Applicaziuns zuppentadas",
+    "launcherSections": "Seccziuns",
+    "layout": "Layout",
+    "loading": "Chargiar",
+    "manual": "Manual",
+    "modifySection": "Modifitgar la secziun",
+    "mustNotBeEmpty": "Na sto betg esser vid",
+    "name": "Num",
+    "newSection": "Nova secziun",
+    "noDateFormatSpecified": "Nagins formats da data specificà",
+    "noTimeFormatSpecified": "Nagins formats da temp specificà",
+    "nonTvApplications": "Applicaziuns betg da TV",
+    "open": "Avrir",
+    "orSelectFormatSpecifiers": "U tscherner specificaturs da format",
+    "picture": "Maletg",
+    "removeFrom": "Allontanar da {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Renumar la categoria",
+    "reorder": "Reordinar",
+    "row": "Retscha",
+    "rowHeight": "Autezza da la retscha",
+    "save": "Memorisar",
+    "spacer": "Spazier",
+    "spacerMaxHeightRequirement": "Sto esser pli gronda che 0 e pli pitschna u eguala a 500",
+    "statusBar": "Trav da status",
+    "settings": "Configuraziuns",
+    "show": "Mussar",
+    "showCategoryTitles": "Mussar titels da categorias",
+    "sort": "Ordnar",
+    "systemSettings": "Configuraziuns da sistem",
+    "textAboutDialog": "FLauncher è in launcher alternativ cun code avert per Android TV.\nCode da funtauna disponibel a {repoUrl}.\n\nLogo da Katie (@fureturoe), design da @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Questa categoria è vid.",
+    "time": "Temp",
+    "titleStatusBarSettingsPage": "Tscherner tge mussar en la trav da status",
+    "tvApplications": "Applicaziuns da TV",
+    "type": "Tip",
+    "typeInTheDateFormat": "Tippar il format da data",
+    "typeInTheHourFormat": "Tippar il format d'ura",
+    "uninstall": "Disinstallar",
+    "wallpaper": "Wallpaper",
+    "withEllipsisAddTo": "Agiuntar a..."
+}

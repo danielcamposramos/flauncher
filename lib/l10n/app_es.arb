@@ -32,9 +32,7 @@
     "@formattedDate": {
         "placeholders": {
             "dateString": {
-                "type": {
-                    "type": "String"
-                }
+                "type": "String"
             }
         }
     },
@@ -42,9 +40,7 @@
     "@formattedTime": {
         "placeholders": {
             "timeString": {
-                "type": {
-                    "type": "String"
-                }
+                "type": "String"
             }
         }
     },
@@ -70,7 +66,9 @@
     "removeFrom": "Remover de {name}",
     "@removeFrom": {
         "placeholders": {
-            "name": { "type": "String" }
+            "name": {
+                "type": "String"
+            }
         }
     },
     "renameCategory": "Renombrar categoría",
@@ -86,7 +84,7 @@
     "showCategoryTitles": "Mostrar títulos de categorías",
     "sort": "Orden",
     "systemSettings": "Ajustes del sistema",
-    "textAboutDialog": "FLauncher es un lanzador de aplicaciones alternativo de código abierto para Android TV.\nCódigo fuente disponible en {repoUrl}.\n\nLogo creado por Katie (@fureturoe) y diseño por @FXCostanzo.",
+    "textAboutDialog": "FLauncher es un lanzador alternativo de código abierto para Android TV.\nCódigo fuente disponible en {repoUrl}.\n\nLogotipo de Katie (@fureturoe), diseño de @FXCostanzo.",
     "@textAboutDialog": {
         "placeholders": {
             "repoUrl": {

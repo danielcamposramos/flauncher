@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "O FLauncher",
+    "addCategory": "Dodaj kategorię",
+    "addSection": "Dodaj sekcję",
+    "alphabetical": "Alfabetycznie",
+    "appCardHighlightAnimation": "Animacja podświetlenia karty aplikacji",
+    "appInfo": "Informacje o aplikacji",
+    "appKeyClick": "Dźwięk kliknięcia przy naciśnięciu klawisza",
+    "applications": "Aplikacje",
+    "autoHideAppBar": "Automatycznie ukrywaj pasek stanu",
+    "backButtonAction": "Akcja przycisku wstecz",
+    "category": "Kategoria",
+    "categories": "Kategorie",
+    "columnCount": "Liczba kolumn",
+    "date": "Data",
+    "dateAndTimeFormat": "Format daty i godziny",
+    "delete": "Usuń",
+    "dialogOptionBackButtonActionDoNothing": "Nic nie rób",
+    "dialogOptionBackButtonActionShowScreensaver": "Pokaż wygaszacz ekranu",
+    "dialogOptionBackButtonActionShowClock": "Pokaż zegar",
+    "dialogTextNoFileExplorer": "Zainstaluj menedżera plików, aby wybrać obraz.",
+    "dialogTitleBackButtonAction": "Wybierz akcję przycisku wstecz",
+    "disambiguateCategoryTitle": "{title} (Kategoria)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Sformatowana data: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Sformatowany czas: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Gradient",
+    "grid": "Siatka",
+    "height": "Wysokość",
+    "hide": "Ukryj",
+    "hiddenApplications": "Ukryte aplikacje",
+    "launcherSections": "Sekcje",
+    "layout": "Układ",
+    "loading": "Ładowanie",
+    "manual": "Ręcznie",
+    "modifySection": "Modyfikuj sekcję",
+    "mustNotBeEmpty": "Nie może być puste",
+    "name": "Nazwa",
+    "newSection": "Nowa sekcja",
+    "noDateFormatSpecified": "Nie określono formatu daty",
+    "noTimeFormatSpecified": "Nie określono formatu czasu",
+    "nonTvApplications": "Aplikacje nie-telewizyjne",
+    "open": "Otwórz",
+    "orSelectFormatSpecifiers": "Lub wybierz specyfikatory formatu",
+    "picture": "Obraz",
+    "removeFrom": "Usuń z {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Zmień nazwę kategorii",
+    "reorder": "Zmień kolejność",
+    "row": "Wiersz",
+    "rowHeight": "Wysokość wiersza",
+    "save": "Zapisz",
+    "spacer": "Odstęp",
+    "spacerMaxHeightRequirement": "Musi być większe niż 0 i mniejsze lub równe 500",
+    "statusBar": "Pasek stanu",
+    "settings": "Ustawienia",
+    "show": "Pokaż",
+    "showCategoryTitles": "Pokaż tytuły kategorii",
+    "sort": "Sortuj",
+    "systemSettings": "Ustawienia systemowe",
+    "textAboutDialog": "FLauncher to alternatywny launcher open-source dla Android TV.\nKod źródłowy dostępny na {repoUrl}.\n\nLogo autorstwa Katie (@fureturoe), projekt autorstwa @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Ta kategoria jest pusta.",
+    "time": "Czas",
+    "titleStatusBarSettingsPage": "Wybierz, co wyświetlać na pasku stanu",
+    "tvApplications": "Aplikacje telewizyjne",
+    "type": "Typ",
+    "typeInTheDateFormat": "Wpisz format daty",
+    "typeInTheHourFormat": "Wpisz format godziny",
+    "uninstall": "Odinstaluj",
+    "wallpaper": "Tapeta",
+    "withEllipsisAddTo": "Dodaj do..."
+}

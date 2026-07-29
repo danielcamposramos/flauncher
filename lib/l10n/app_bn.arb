@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "FLauncher সম্পর্কে",
+    "addCategory": "বিভাগ যোগ করুন",
+    "addSection": "সেকশন যোগ করুন",
+    "alphabetical": "বর্ণানুক্রমিক",
+    "appCardHighlightAnimation": "অ্যাপ কার্ড হাইলাইট অ্যানিমেশন",
+    "appInfo": "অ্যাপ্লিকেশন তথ্য",
+    "appKeyClick": "কী চাপলে ক্লিক শব্দ",
+    "applications": "অ্যাপ্লিকেশন",
+    "autoHideAppBar": "স্বয়ংক্রিয়ভাবে স্ট্যাটাস বার লুকান",
+    "backButtonAction": "ব্যাক বাটন অ্যাকশন",
+    "category": "বিভাগ",
+    "categories": "বিভাগসমূহ",
+    "columnCount": "কলাম সংখ্যা",
+    "date": "তারিখ",
+    "dateAndTimeFormat": "তারিখ ও সময় ফরম্যাট",
+    "delete": "মুছুন",
+    "dialogOptionBackButtonActionDoNothing": "কিছু করবেন না",
+    "dialogOptionBackButtonActionShowScreensaver": "স্ক্রিনসেভার দেখান",
+    "dialogOptionBackButtonActionShowClock": "ঘড়ি দেখান",
+    "dialogTextNoFileExplorer": "ছবি নির্বাচন করতে অনুগ্রহ করে একটি ফাইল এক্সপ্লোরার ইনস্টল করুন।",
+    "dialogTitleBackButtonAction": "ব্যাক বাটন অ্যাকশন নির্বাচন করুন",
+    "disambiguateCategoryTitle": "{title} (বিভাগ)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "ফরম্যাটেড তারিখ: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "ফরম্যাটেড সময়: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "গ্রেডিয়েন্ট",
+    "grid": "গ্রিড",
+    "height": "উচ্চতা",
+    "hide": "লুকান",
+    "hiddenApplications": "লুকানো অ্যাপ্লিকেশন",
+    "launcherSections": "সেকশনসমূহ",
+    "layout": "লেআউট",
+    "loading": "লোড হচ্ছে",
+    "manual": "ম্যানুয়াল",
+    "modifySection": "সেকশন পরিবর্তন করুন",
+    "mustNotBeEmpty": "খালি হতে পারবে না",
+    "name": "নাম",
+    "newSection": "নতুন সেকশন",
+    "noDateFormatSpecified": "কোনো তারিখ ফরম্যাট নির্দিষ্ট করা হয়নি",
+    "noTimeFormatSpecified": "কোনো সময় ফরম্যাট নির্দিষ্ট করা হয়নি",
+    "nonTvApplications": "নন-টিভি অ্যাপ্লিকেশন",
+    "open": "খুলুন",
+    "orSelectFormatSpecifiers": "অথবা ফরম্যাট স্পেসিফায়ার নির্বাচন করুন",
+    "picture": "ছবি",
+    "removeFrom": "{name} থেকে সরান",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "বিভাগের নাম পরিবর্তন করুন",
+    "reorder": "পুনর্বিন্যাস করুন",
+    "row": "সারি",
+    "rowHeight": "সারির উচ্চতা",
+    "save": "সংরক্ষণ করুন",
+    "spacer": "স্পেসার",
+    "spacerMaxHeightRequirement": "0 এর চেয়ে বড় এবং 500 এর সমান বা কম হতে হবে",
+    "statusBar": "স্ট্যাটাস বার",
+    "settings": "সেটিংস",
+    "show": "দেখান",
+    "showCategoryTitles": "বিভাগের শিরোনাম দেখান",
+    "sort": "সাজান",
+    "systemSettings": "সিস্টেম সেটিংস",
+    "textAboutDialog": "FLauncher হলো Android TV-এর জন্য একটি ওপেন-সোর্স বিকল্প লঞ্চার।\nসোর্স কোড পাওয়া যাবে {repoUrl}-এ।\n\nলোগো কেটি (@fureturoe) দ্বারা, ডিজাইন @FXCostanzo দ্বারা।",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "এই বিভাগটি খালি।",
+    "time": "সময়",
+    "titleStatusBarSettingsPage": "স্ট্যাটাস বারে কী প্রদর্শন করবেন তা নির্বাচন করুন",
+    "tvApplications": "টিভি অ্যাপ্লিকেশন",
+    "type": "ধরন",
+    "typeInTheDateFormat": "তারিখ ফরম্যাট টাইপ করুন",
+    "typeInTheHourFormat": "ঘণ্টা ফরম্যাট টাইপ করুন",
+    "uninstall": "আনইনস্টল করুন",
+    "wallpaper": "ওয়ালপেপার",
+    "withEllipsisAddTo": "এতে যোগ করুন..."
+}

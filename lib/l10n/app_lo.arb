@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "ກ່ຽວກັບ FLauncher",
+    "addCategory": "ເພີ່ມໝວດໝູ່",
+    "addSection": "ເພີ່ມພາກສ່ວນ",
+    "alphabetical": "ຕາມຕົວອັກສອນ",
+    "appCardHighlightAnimation": "ການເຄື່ອນໄຫວເນັ້ນບັດແອັບ",
+    "appInfo": "ຂໍ້ມູນແອັບພລິເຄຊັນ",
+    "appKeyClick": "ສຽງກົດປຸ່ມ",
+    "applications": "ແອັບພລິເຄຊັນ",
+    "autoHideAppBar": "ເຊື່ອງແຖບສະຖານະອັດຕະໂນມັດ",
+    "backButtonAction": "ການກະທຳຂອງປຸ່ມກັບຄືນ",
+    "category": "ໝວດໝູ່",
+    "categories": "ໝວດໝູ່",
+    "columnCount": "ຈຳນວນຖັນ",
+    "date": "ວັນທີ",
+    "dateAndTimeFormat": "ຮູບແບບວັນທີ ແລະ ເວລາ",
+    "delete": "ລຶບ",
+    "dialogOptionBackButtonActionDoNothing": "ບໍ່ເຮັດຫຍັງ",
+    "dialogOptionBackButtonActionShowScreensaver": "ສະແດງພາບບັນທຶກໜ້າຈໍ",
+    "dialogOptionBackButtonActionShowClock": "ສະແດງໂມງ",
+    "dialogTextNoFileExplorer": "ກະລຸນາຕິດຕັ້ງໂປຣແກຣມສຳຫຼວດໄຟລ໌ເພື່ອເລືອກຮູບ.",
+    "dialogTitleBackButtonAction": "ເລືອກການກະທຳຂອງປຸ່ມກັບຄືນ",
+    "disambiguateCategoryTitle": "{title} (ໝວດໝູ່)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "ວັນທີທີ່ຈັດຮູບແບບ: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "ເວລາທີ່ຈັດຮູບແບບ: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "ສີລຽບຕໍ່",
+    "grid": "ຕາຕະລາງ",
+    "height": "ຄວາມສູງ",
+    "hide": "ເຊື່ອງ",
+    "hiddenApplications": "ແອັບທີ່ເຊື່ອງໄວ້",
+    "launcherSections": "ພາກສ່ວນ",
+    "layout": "ຮູບແບບການຈັດວາງ",
+    "loading": "ກຳລັງໂຫຼດ",
+    "manual": "ຄູ່ມື",
+    "modifySection": "ແກ້ໄຂພາກສ່ວນ",
+    "mustNotBeEmpty": "ຕ້ອງບໍ່ຫວ່າງເປົ່າ",
+    "name": "ຊື່",
+    "newSection": "ພາກສ່ວນໃໝ່",
+    "noDateFormatSpecified": "ບໍ່ໄດ້ລະບຸຮູບແບບວັນທີ",
+    "noTimeFormatSpecified": "ບໍ່ໄດ້ລະບຸຮູບແບບເວລາ",
+    "nonTvApplications": "ແອັບທີ່ບໍ່ແມ່ນທີວີ",
+    "open": "ເປີດ",
+    "orSelectFormatSpecifiers": "ຫຼື ເລືອກຕົວລະບຸຮູບແບບ",
+    "picture": "ຮູບພາບ",
+    "removeFrom": "ລຶບອອກຈາກ {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "ປ່ຽນຊື່ໝວດໝູ່",
+    "reorder": "ຈັດລຳດັບໃໝ່",
+    "row": "ແຖວ",
+    "rowHeight": "ຄວາມສູງແຖວ",
+    "save": "ບັນທຶກ",
+    "spacer": "ຕົວກັ້ນ",
+    "spacerMaxHeightRequirement": "ຕ້ອງຫຼາຍກວ່າ 0 ແລະ ໜ້ອຍກວ່າ ຫຼື ເທົ່າກັບ 500",
+    "statusBar": "ແຖບສະຖານະ",
+    "settings": "ການຕັ້ງຄ່າ",
+    "show": "ສະແດງ",
+    "showCategoryTitles": "ສະແດງຫົວຂໍ້ໝວດໝູ່",
+    "sort": "ຮຽງລຳດັບ",
+    "systemSettings": "ການຕັ້ງຄ່າລະບົບ",
+    "textAboutDialog": "FLauncher ແມ່ນໂປຣແກຣມເປີດໃຊ້ງານແຫຼ່ງເປີດທາງເລືອກສຳລັບ Android TV.\nລະຫັດແຫຼ່ງມີຢູ່ທີ່ {repoUrl}.\n\nໂລໂກ້ໂດຍ Katie (@fureturoe), ອອກແບບໂດຍ @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "ໝວດໝູ່ນີ້ວ່າງເປົ່າ.",
+    "time": "ເວລາ",
+    "titleStatusBarSettingsPage": "ເລືອກສິ່ງທີ່ຈະສະແດງໃນແຖບສະຖານະ",
+    "tvApplications": "ແອັບທີວີ",
+    "type": "ປະເພດ",
+    "typeInTheDateFormat": "ພິມຮູບແບບວັນທີ",
+    "typeInTheHourFormat": "ພິມຮູບແບບຊົ່ວໂມງ",
+    "uninstall": "ຖອນການຕິດຕັ້ງ",
+    "wallpaper": "ວໍເປເປີ",
+    "withEllipsisAddTo": "ເພີ່ມໃສ່..."
+}

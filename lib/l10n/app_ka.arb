@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "FLauncher-ის შესახებ",
+    "addCategory": "კატეგორიის დამატება",
+    "addSection": "სექციის დამატება",
+    "alphabetical": "ანბანური",
+    "appCardHighlightAnimation": "აპლიკაციის ბარათის ხაზგასმის ანიმაცია",
+    "appInfo": "აპლიკაციის ინფორმაცია",
+    "appKeyClick": "ღილაკზე დაჭერის ხმა",
+    "applications": "აპლიკაციები",
+    "autoHideAppBar": "სტატუსის ზოლის ავტომატურად დამალვა",
+    "backButtonAction": "უკან დაბრუნების ღილაკის მოქმედება",
+    "category": "კატეგორია",
+    "categories": "კატეგორიები",
+    "columnCount": "სვეტების რაოდენობა",
+    "date": "თარიღი",
+    "dateAndTimeFormat": "თარიღისა და დროის ფორმატი",
+    "delete": "წაშლა",
+    "dialogOptionBackButtonActionDoNothing": "არაფრის გაკეთება",
+    "dialogOptionBackButtonActionShowScreensaver": "ეკრანმზოგის ჩვენება",
+    "dialogOptionBackButtonActionShowClock": "საათის ჩვენება",
+    "dialogTextNoFileExplorer": "გთხოვთ, დააინსტალიროთ ფაილების მენეჯერი სურათის ასარჩევად.",
+    "dialogTitleBackButtonAction": "აირჩიეთ უკან დაბრუნების ღილაკის მოქმედება",
+    "disambiguateCategoryTitle": "{title} (კატეგორია)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "ფორმატირებული თარიღი: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "ფორმატირებული დრო: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "გრადიენტი",
+    "grid": "ბადე",
+    "height": "სიმაღლე",
+    "hide": "დამალვა",
+    "hiddenApplications": "დამალული აპლიკაციები",
+    "launcherSections": "სექციები",
+    "layout": "განლაგება",
+    "loading": "ჩატვირთვა",
+    "manual": "ხელით",
+    "modifySection": "სექციის შეცვლა",
+    "mustNotBeEmpty": "არ უნდა იყოს ცარიელი",
+    "name": "სახელი",
+    "newSection": "ახალი სექცია",
+    "noDateFormatSpecified": "თარიღის ფორმატი არ არის მითითებული",
+    "noTimeFormatSpecified": "დროის ფორმატი არ არის მითითებული",
+    "nonTvApplications": "არასატელევიზიო აპლიკაციები",
+    "open": "გახსნა",
+    "orSelectFormatSpecifiers": "ან აირჩიეთ ფორმატის სპეციფიკატორები",
+    "picture": "სურათი",
+    "removeFrom": "{name}-დან ამოღება",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "კატეგორიის გადარქმევა",
+    "reorder": "გადალაგება",
+    "row": "მწკრივი",
+    "rowHeight": "მწკრივის სიმაღლე",
+    "save": "შენახვა",
+    "spacer": "სპეისერი",
+    "spacerMaxHeightRequirement": "უნდა იყოს 0-ზე მეტი და 500-ზე ნაკლები ან ტოლი",
+    "statusBar": "სტატუსის ზოლი",
+    "settings": "პარამეტრები",
+    "show": "ჩვენება",
+    "showCategoryTitles": "კატეგორიის სათაურების ჩვენება",
+    "sort": "დალაგება",
+    "systemSettings": "სისტემური პარამეტრები",
+    "textAboutDialog": "FLauncher არის ღია კოდის ალტერნატიული გამშვები Android TV-სთვის.\nწყაროს კოდი ხელმისაწვდომია {repoUrl}-ზე.\n\nლოგო: Katie (@fureturoe), დიზაინი: @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "ეს კატეგორია ცარიელია.",
+    "time": "დრო",
+    "titleStatusBarSettingsPage": "აირჩიეთ რა გამოჩნდეს სტატუსის ზოლში",
+    "tvApplications": "ტელევიზორის აპლიკაციები",
+    "type": "ტიპი",
+    "typeInTheDateFormat": "შეიყვანეთ თარიღის ფორმატი",
+    "typeInTheHourFormat": "შეიყვანეთ საათის ფორმატი",
+    "uninstall": "დეინსტალაცია",
+    "wallpaper": "ფონი",
+    "withEllipsisAddTo": "დამატება..."
+}

@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "О FLauncher",
+    "addCategory": "Добавить категорию",
+    "addSection": "Добавить раздел",
+    "alphabetical": "По алфавиту",
+    "appCardHighlightAnimation": "Анимация выделения карточек приложений",
+    "appInfo": "Информация о приложении",
+    "appKeyClick": "Звук нажатия клавиш",
+    "applications": "Приложения",
+    "autoHideAppBar": "Автоматически скрывать строку состояния",
+    "backButtonAction": "Действие кнопки «Назад»",
+    "category": "Категория",
+    "categories": "Категории",
+    "columnCount": "Количество столбцов",
+    "date": "Дата",
+    "dateAndTimeFormat": "Формат даты и времени",
+    "delete": "Удалить",
+    "dialogOptionBackButtonActionDoNothing": "Ничего не делать",
+    "dialogOptionBackButtonActionShowScreensaver": "Показать заставку",
+    "dialogOptionBackButtonActionShowClock": "Показать часы",
+    "dialogTextNoFileExplorer": "Установите файловый менеджер, чтобы выбрать изображение.",
+    "dialogTitleBackButtonAction": "Выберите действие кнопки «Назад»",
+    "disambiguateCategoryTitle": "{title} (Категория)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Форматированная дата: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Форматированное время: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Градиент",
+    "grid": "Сетка",
+    "height": "Высота",
+    "hide": "Скрыть",
+    "hiddenApplications": "Скрытые приложения",
+    "launcherSections": "Разделы",
+    "layout": "Макет",
+    "loading": "Загрузка",
+    "manual": "Вручную",
+    "modifySection": "Изменить раздел",
+    "mustNotBeEmpty": "Не должно быть пустым",
+    "name": "Название",
+    "newSection": "Новый раздел",
+    "noDateFormatSpecified": "Формат даты не указан",
+    "noTimeFormatSpecified": "Формат времени не указан",
+    "nonTvApplications": "Не телевизионные приложения",
+    "open": "Открыть",
+    "orSelectFormatSpecifiers": "Или выберите спецификаторы формата",
+    "picture": "Изображение",
+    "removeFrom": "Удалить из {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Переименовать категорию",
+    "reorder": "Переупорядочить",
+    "row": "Строка",
+    "rowHeight": "Высота строки",
+    "save": "Сохранить",
+    "spacer": "Разделитель",
+    "spacerMaxHeightRequirement": "Должно быть больше 0 и меньше или равно 500",
+    "statusBar": "Строка состояния",
+    "settings": "Настройки",
+    "show": "Показать",
+    "showCategoryTitles": "Показывать заголовки категорий",
+    "sort": "Сортировать",
+    "systemSettings": "Системные настройки",
+    "textAboutDialog": "FLauncher — это альтернативный лаунчер с открытым исходным кодом для Android TV.\nИсходный код доступен на {repoUrl}.\n\nЛоготип от Katie (@fureturoe), дизайн от @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Эта категория пуста.",
+    "time": "Время",
+    "titleStatusBarSettingsPage": "Выберите, что отображать в строке состояния",
+    "tvApplications": "ТВ-приложения",
+    "type": "Тип",
+    "typeInTheDateFormat": "Введите формат даты",
+    "typeInTheHourFormat": "Введите формат часов",
+    "uninstall": "Удалить",
+    "wallpaper": "Обои",
+    "withEllipsisAddTo": "Добавить в..."
+}

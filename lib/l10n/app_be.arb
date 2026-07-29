@@ -1,0 +1,105 @@
+{
+    "aboutFlauncher": "Пра FLauncher",
+    "addCategory": "Дадаць катэгорыю",
+    "addSection": "Дадаць раздзел",
+    "alphabetical": "Алфавітны",
+    "appCardHighlightAnimation": "Анімацыя вылучэння карткі праграмы",
+    "appInfo": "Інфармацыя пра праграму",
+    "appKeyClick": "Гук націску клавішы",
+    "applications": "Праграмы",
+    "autoHideAppBar": "Аўтаматычна хаваць панэль стану",
+    "backButtonAction": "Дзеянне кнопкі назад",
+    "category": "Катэгорыя",
+    "categories": "Катэгорыі",
+    "columnCount": "Колькасць слупкоў",
+    "date": "Дата",
+    "dateAndTimeFormat": "Фармат даты і часу",
+    "delete": "Выдаліць",
+    "dialogOptionBackButtonActionDoNothing": "Нічога не рабіць",
+    "dialogOptionBackButtonActionShowScreensaver": "Паказаць застаўку",
+    "dialogOptionBackButtonActionShowClock": "Паказаць гадзіннік",
+    "dialogTextNoFileExplorer": "Калі ласка, усталюйце файлавы менеджар, каб выбраць малюнак.",
+    "dialogTitleBackButtonAction": "Выберыце дзеянне кнопкі назад",
+    "disambiguateCategoryTitle": "{title} (Катэгорыя)",
+    "@disambiguateCategoryTitle": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedDate": "Фарматаваная дата: {dateString}",
+    "@formattedDate": {
+        "placeholders": {
+            "dateString": {
+                "type": "String"
+            }
+        }
+    },
+    "formattedTime": "Фарматаваны час: {timeString}",
+    "@formattedTime": {
+        "placeholders": {
+            "timeString": {
+                "type": "String"
+            }
+        }
+    },
+    "gradient": "Градыент",
+    "grid": "Сетка",
+    "height": "Вышыня",
+    "hide": "Схаваць",
+    "hiddenApplications": "Схаваныя праграмы",
+    "launcherSections": "Раздзелы",
+    "layout": "Макет",
+    "loading": "Загрузка",
+    "manual": "Уручную",
+    "modifySection": "Змяніць раздзел",
+    "mustNotBeEmpty": "Не павінна быць пустым",
+    "name": "Назва",
+    "newSection": "Новы раздзел",
+    "noDateFormatSpecified": "Не зададзены фармат даты",
+    "noTimeFormatSpecified": "Не зададзены фармат часу",
+    "nonTvApplications": "Не-тэлевізійныя праграмы",
+    "open": "Адкрыць",
+    "orSelectFormatSpecifiers": "Або выберыце спецыфікатары фармату",
+    "picture": "Малюнак",
+    "removeFrom": "Выдаліць з {name}",
+    "@removeFrom": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "renameCategory": "Перайменаваць катэгорыю",
+    "reorder": "Пераставіць",
+    "row": "Радок",
+    "rowHeight": "Вышыня радка",
+    "save": "Захаваць",
+    "spacer": "Прамежак",
+    "spacerMaxHeightRequirement": "Павінна быць больш за 0 і менш або роўна 500",
+    "statusBar": "Панэль стану",
+    "settings": "Налады",
+    "show": "Паказаць",
+    "showCategoryTitles": "Паказаць назвы катэгорый",
+    "sort": "Сартаваць",
+    "systemSettings": "Сістэмныя налады",
+    "textAboutDialog": "FLauncher - гэта альтэрнатыўны лаўнчар з адкрытым зыходным кодам для Android TV.\nЗыходны код даступны на {repoUrl}.\n\nЛагатып: Katie (@fureturoe), дызайн: @FXCostanzo.",
+    "@textAboutDialog": {
+        "placeholders": {
+            "repoUrl": {
+                "type": "String"
+            }
+        }
+    },
+    "textEmptyCategory": "Гэтая катэгорыя пустая.",
+    "time": "Час",
+    "titleStatusBarSettingsPage": "Выберыце, што паказваць у панэлі стану",
+    "tvApplications": "Тэлевізійныя праграмы",
+    "type": "Тып",
+    "typeInTheDateFormat": "Увядзіце фармат даты",
+    "typeInTheHourFormat": "Увядзіце фармат гадзін",
+    "uninstall": "Выдаліць",
+    "wallpaper": "Шпалеры",
+    "withEllipsisAddTo": "Дадаць у..."
+}
